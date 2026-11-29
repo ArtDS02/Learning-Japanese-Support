@@ -1,0 +1,4734 @@
+{
+  "examSets": [
+    {
+      "id": "MOCK1",
+      "short": "Chuẩn 1",
+      "title": "Đề thi thử chuẩn format JLPT N5 — Đề 1",
+      "sections": [
+        {
+          "id": "MOCK1-V1",
+          "title": "もんだい1 · Đọc kanji (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 8,
+          "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn cách đọc (hiragana) đúng của từ được gạch chân.",
+          "questions": [
+            {
+              "id": "MOCK1-V1-1",
+              "question": "まいにち 七時に おきます。",
+              "underline": "七時",
+              "choices": [
+                "ななじ",
+                "しちじい",
+                "しちじ",
+                "なのじ"
+              ],
+              "answer": "しちじ",
+              "explanation": "七時 đọc là しちじ. Giờ 7 không đọc ななじ trong đề thi (4時=よじ, 9時=くじ cũng là bẫy hay gặp).",
+              "translation": "Mỗi ngày tôi dậy lúc 7 giờ.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-2",
+              "question": "この 川で およぎました。",
+              "underline": "川",
+              "choices": [
+                "やま",
+                "かわ",
+                "いけ",
+                "うみ"
+              ],
+              "answer": "かわ",
+              "explanation": "川(かわ)=sông. 山=やま núi, 池=いけ ao, 海=うみ biển.",
+              "translation": "Tôi đã bơi ở con sông này.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-3",
+              "question": "あの 男の ひとは だれですか。",
+              "underline": "男",
+              "choices": [
+                "おとこ",
+                "おんな",
+                "おどこ",
+                "おっと"
+              ],
+              "answer": "おとこ",
+              "explanation": "男(おとこ)=nam. 女=おんな. Không có âm đục: おとこ chứ không phải おどこ.",
+              "translation": "Người đàn ông kia là ai vậy?",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-4",
+              "question": "にほんごの 本を かいました。",
+              "underline": "本",
+              "choices": [
+                "ぼん",
+                "ぽん",
+                "もと",
+                "ほん"
+              ],
+              "answer": "ほん",
+              "explanation": "本 đứng một mình đọc là ほん. ぼん/ぽん chỉ xuất hiện khi đếm: 三本(さんぼん), 一本(いっぽん).",
+              "translation": "Tôi đã mua sách tiếng Nhật.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-5",
+              "question": "えきの 北に こうえんが あります。",
+              "underline": "北",
+              "choices": [
+                "みなみ",
+                "にし",
+                "きた",
+                "ひがし"
+              ],
+              "answer": "きた",
+              "explanation": "北(きた)=phía bắc. 南=みなみ, 西=にし, 東=ひがし.",
+              "translation": "Ở phía bắc nhà ga có công viên.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-6",
+              "question": "らいしゅう 友だちと りょこうします。",
+              "underline": "友",
+              "choices": [
+                "とも",
+                "ども",
+                "ゆう",
+                "とう"
+              ],
+              "answer": "とも",
+              "explanation": "友だち đọc ともだち. ゆう là âm On (友人=ゆうじん), không dùng trong 友だち.",
+              "translation": "Tuần sau tôi đi du lịch với bạn.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-7",
+              "question": "その みせの くつは 安いです。",
+              "underline": "安い",
+              "choices": [
+                "たかい",
+                "やすい",
+                "やさしい",
+                "ひくい"
+              ],
+              "answer": "やすい",
+              "explanation": "安い(やすい)=rẻ. 高い=たかい đắt/cao, 低い=ひくい thấp.",
+              "translation": "Giày ở cửa hàng đó rẻ.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-8",
+              "question": "つくえの 上に ペンが あります。",
+              "underline": "上",
+              "choices": [
+                "した",
+                "よこ",
+                "まえ",
+                "うえ"
+              ],
+              "answer": "うえ",
+              "explanation": "上(うえ)=trên. 下=した dưới, 横=よこ bên cạnh, 前=まえ trước.",
+              "translation": "Trên bàn có cây bút.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-9",
+              "question": "きのう 雨が ふりました。",
+              "underline": "雨",
+              "choices": [
+                "ゆき",
+                "かぜ",
+                "あめ",
+                "くも"
+              ],
+              "answer": "あめ",
+              "explanation": "雨(あめ)=mưa. 雪=ゆき tuyết, 風=かぜ gió, 雲=くも mây.",
+              "translation": "Hôm qua trời đã mưa.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-10",
+              "question": "この 花は きれいですね。",
+              "underline": "花",
+              "choices": [
+                "はこ",
+                "はし",
+                "はた",
+                "はな"
+              ],
+              "answer": "はな",
+              "explanation": "花(はな)=hoa. はこ=hộp, はし=cầu/đũa.",
+              "translation": "Bông hoa này đẹp nhỉ.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-11",
+              "question": "でんしゃで 会社に いきます。",
+              "underline": "会社",
+              "choices": [
+                "がいしゃ",
+                "かいしゃ",
+                "かいしや",
+                "かしゃ"
+              ],
+              "answer": "かいしゃ",
+              "explanation": "会社(かいしゃ)=công ty. Chú ý しゃ là âm ghép nhỏ (ゃ), không phải しや.",
+              "translation": "Tôi đi làm ở công ty bằng tàu điện.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-V1-12",
+              "question": "デパートで くつを 買いました。",
+              "underline": "買いました",
+              "choices": [
+                "かいました",
+                "あいました",
+                "はいました",
+                "まいました"
+              ],
+              "answer": "かいました",
+              "explanation": "買う(かう)=mua → 買いました=かいました. Đừng nhầm 会いました(あいました)=đã gặp.",
+              "translation": "Tôi đã mua giày ở trung tâm thương mại.",
+              "noSpeak": true
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-V2",
+          "title": "もんだい2 · Cách viết (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 5,
+          "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn cách viết đúng (kanji hoặc katakana) của từ được gạch chân.",
+          "questions": [
+            {
+              "id": "MOCK1-V2-1",
+              "question": "らいしゅう てすとが あります。",
+              "underline": "てすと",
+              "choices": [
+                "テヌト",
+                "デスト",
+                "テスソ",
+                "テスト"
+              ],
+              "answer": "テスト",
+              "explanation": "テスト=bài kiểm tra. Phân biệt ス/ヌ, ト/ソ; テ không có dấu đục.",
+              "translation": "Tuần sau có bài kiểm tra."
+            },
+            {
+              "id": "MOCK1-V2-2",
+              "question": "あたらしい くるまを かいました。",
+              "underline": "くるま",
+              "choices": [
+                "車",
+                "東",
+                "事",
+                "軍"
+              ],
+              "answer": "車",
+              "explanation": "車(くるま)=xe ô tô. 東=hướng đông, 事=việc, 軍=quân (không phải N5).",
+              "translation": "Tôi đã mua xe ô tô mới."
+            },
+            {
+              "id": "MOCK1-V2-3",
+              "question": "ここに なまえを かいて ください。",
+              "underline": "なまえ",
+              "choices": [
+                "名先",
+                "各前",
+                "名前",
+                "石前"
+              ],
+              "answer": "名前",
+              "explanation": "名前(なまえ)=tên. 名 khác 各; 前 khác 先.",
+              "translation": "Hãy viết tên vào đây."
+            },
+            {
+              "id": "MOCK1-V2-4",
+              "question": "あには ぎんこうで はたらいて います。",
+              "underline": "ぎんこう",
+              "choices": [
+                "金行",
+                "銀行",
+                "銀校",
+                "金校"
+              ],
+              "answer": "銀行",
+              "explanation": "銀行(ぎんこう)=ngân hàng. 校 là 'trường' (学校), không dùng ở đây.",
+              "translation": "Anh trai tôi làm việc ở ngân hàng."
+            },
+            {
+              "id": "MOCK1-V2-5",
+              "question": "まいにち しんぶんを よみます。",
+              "underline": "しんぶん",
+              "choices": [
+                "親聞",
+                "新問",
+                "新間",
+                "新聞"
+              ],
+              "answer": "新聞",
+              "explanation": "新聞(しんぶん)=báo. 聞 có bộ 耳 (tai) bên trong; 問, 間 là bẫy hình giống.",
+              "translation": "Mỗi ngày tôi đọc báo."
+            },
+            {
+              "id": "MOCK1-V2-6",
+              "question": "つぎの かどを ひだりに まがって ください。",
+              "underline": "ひだり",
+              "choices": [
+                "右",
+                "石",
+                "左",
+                "在"
+              ],
+              "answer": "左",
+              "explanation": "左(ひだり)=bên trái. 右(みぎ)=bên phải — hai chữ dễ nhầm: 左 có 工, 右 có 口.",
+              "translation": "Hãy rẽ trái ở góc tiếp theo."
+            },
+            {
+              "id": "MOCK1-V2-7",
+              "question": "この みずは つめたいです。",
+              "underline": "みず",
+              "choices": [
+                "氷",
+                "水",
+                "永",
+                "木"
+              ],
+              "answer": "水",
+              "explanation": "水(みず)=nước. 氷=băng đá, 永=vĩnh (bẫy hình), 木=cây.",
+              "translation": "Nước này lạnh."
+            },
+            {
+              "id": "MOCK1-V2-8",
+              "question": "ごごから あめが ふります。",
+              "underline": "ごご",
+              "choices": [
+                "午後",
+                "牛後",
+                "午前",
+                "干後"
+              ],
+              "answer": "午後",
+              "explanation": "午後(ごご)=buổi chiều. 午前(ごぜん)=buổi sáng. 午 khác 牛 (con bò).",
+              "translation": "Từ chiều trời sẽ mưa."
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-V3",
+          "title": "もんだい3 · Chọn từ hợp ngữ cảnh (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 8,
+          "instruction": "（　　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn từ thích hợp nhất để điền vào chỗ trống.",
+          "questions": [
+            {
+              "id": "MOCK1-V3-1",
+              "sentence": "さむいですから、まどを （　　） ください。",
+              "choices": [
+                "しめて",
+                "あけて",
+                "つけて",
+                "けして"
+              ],
+              "answer": "しめて",
+              "explanation": "Trời lạnh → đóng cửa sổ: まどをしめる. あける=mở, つける/けす dùng cho điện, TV.",
+              "translation": "Vì lạnh nên hãy đóng cửa sổ lại."
+            },
+            {
+              "id": "MOCK1-V3-2",
+              "sentence": "わたしは まいばん おふろに （　　）。",
+              "choices": [
+                "あびます",
+                "いれます",
+                "はいります",
+                "でます"
+              ],
+              "answer": "はいります",
+              "explanation": "おふろにはいる=tắm bồn. シャワーをあびる mới dùng あびる.",
+              "translation": "Tối nào tôi cũng tắm bồn."
+            },
+            {
+              "id": "MOCK1-V3-3",
+              "sentence": "この りんごは ひとつ （　　） ですか。",
+              "choices": [
+                "いくつ",
+                "いくら",
+                "どれ",
+                "なに"
+              ],
+              "answer": "いくら",
+              "explanation": "Hỏi giá: いくら. いくつ=mấy cái/bao nhiêu tuổi.",
+              "translation": "Táo này một quả bao nhiêu tiền?"
+            },
+            {
+              "id": "MOCK1-V3-4",
+              "sentence": "きのうは あたまが （　　）、がっこうを やすみました。",
+              "choices": [
+                "ひろくて",
+                "おもくて",
+                "まるくて",
+                "いたくて"
+              ],
+              "answer": "いたくて",
+              "explanation": "あたまがいたい=đau đầu → nghỉ học. Dạng て nối câu chỉ lý do.",
+              "translation": "Hôm qua tôi đau đầu nên đã nghỉ học."
+            },
+            {
+              "id": "MOCK1-V3-5",
+              "sentence": "ここは としょかんですから、（　　） して ください。",
+              "choices": [
+                "しずかに",
+                "にぎやかに",
+                "げんきに",
+                "じょうずに"
+              ],
+              "answer": "しずかに",
+              "explanation": "Thư viện → giữ yên lặng: しずかにする.",
+              "translation": "Đây là thư viện nên hãy giữ yên lặng."
+            },
+            {
+              "id": "MOCK1-V3-6",
+              "sentence": "わたしは まいにち （　　） で かいしゃへ いきます。",
+              "choices": [
+                "れいぞうこ",
+                "とけい",
+                "せんたくき",
+                "じてんしゃ"
+              ],
+              "answer": "じてんしゃ",
+              "explanation": "Phương tiện + で: じてんしゃで (bằng xe đạp). れいぞうこ=tủ lạnh, せんたくき=máy giặt.",
+              "translation": "Mỗi ngày tôi đi làm bằng xe đạp."
+            },
+            {
+              "id": "MOCK1-V3-7",
+              "sentence": "テーブルの うえに おさらを 3（　　） おいて ください。",
+              "choices": [
+                "ほん",
+                "まい",
+                "さつ",
+                "だい"
+              ],
+              "answer": "まい",
+              "explanation": "Đĩa là vật mỏng, dẹt → đếm bằng まい. ほん: vật dài, さつ: sách, だい: máy móc/xe.",
+              "translation": "Hãy đặt 3 cái đĩa lên bàn."
+            },
+            {
+              "id": "MOCK1-V3-8",
+              "sentence": "いもうとは えを かくのが （　　） です。",
+              "choices": [
+                "げんき",
+                "ゆうめい",
+                "じょうず",
+                "たいへん"
+              ],
+              "answer": "じょうず",
+              "explanation": "〜のがじょうずです=giỏi làm gì.",
+              "translation": "Em gái tôi vẽ tranh giỏi."
+            },
+            {
+              "id": "MOCK1-V3-9",
+              "sentence": "くらいですから、でんきを （　　） ください。",
+              "choices": [
+                "つけて",
+                "けして",
+                "しめて",
+                "はって"
+              ],
+              "answer": "つけて",
+              "explanation": "Tối → bật đèn: でんきをつける. けす=tắt.",
+              "translation": "Vì tối nên hãy bật đèn lên."
+            },
+            {
+              "id": "MOCK1-V3-10",
+              "sentence": "（　　） を かぶって、そとへ でます。",
+              "choices": [
+                "めがね",
+                "くつ",
+                "スカート",
+                "ぼうし"
+              ],
+              "answer": "ぼうし",
+              "explanation": "かぶる dùng cho mũ: ぼうしをかぶる. めがねをかける, くつをはく, スカートをはく.",
+              "translation": "Tôi đội mũ rồi ra ngoài."
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-V4",
+          "title": "もんだい4 · Câu đồng nghĩa (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 4,
+          "instruction": "＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn câu có nghĩa gần giống nhất với câu được gạch chân.",
+          "questions": [
+            {
+              "id": "MOCK1-V4-1",
+              "question": "この へやは せまいです。",
+              "underline": "この へやは せまいです。",
+              "choices": [
+                "この へやは あかるくないです。",
+                "この へやは しずかではありません。",
+                "この へやは ひろくないです。",
+                "この へやは きれいではありません。"
+              ],
+              "answer": "この へやは ひろくないです。",
+              "explanation": "せまい (chật) = ひろくない (không rộng)."
+            },
+            {
+              "id": "MOCK1-V4-2",
+              "question": "おととい デパートへ いきました。",
+              "underline": "おととい デパートへ いきました。",
+              "choices": [
+                "きのう デパートへ いきました。",
+                "ふつかまえに デパートへ いきました。",
+                "みっかまえに デパートへ いきました。",
+                "いっしゅうかんまえに デパートへ いきました。"
+              ],
+              "answer": "ふつかまえに デパートへ いきました。",
+              "explanation": "おととい = hôm kia = ふつかまえ (2 ngày trước)."
+            },
+            {
+              "id": "MOCK1-V4-3",
+              "question": "あしたは しごとが ありません。",
+              "underline": "あしたは しごとが ありません。",
+              "choices": [
+                "あしたは いそがしいです。",
+                "あしたは かいしゃへ いきます。",
+                "あしたは はやく おきます。",
+                "あしたは やすみです。"
+              ],
+              "answer": "あしたは やすみです。",
+              "explanation": "Không có việc = được nghỉ (やすみ)."
+            },
+            {
+              "id": "MOCK1-V4-4",
+              "question": "わたしは りょうりが へたです。",
+              "underline": "わたしは りょうりが へたです。",
+              "choices": [
+                "わたしは りょうりが じょうずではありません。",
+                "わたしは りょうりが すきです。",
+                "わたしは りょうりを よく つくります。",
+                "わたしは りょうりが きらいです。"
+              ],
+              "answer": "わたしは りょうりが じょうずではありません。",
+              "explanation": "へた (kém) = じょうずではない. Chú ý: きらい (ghét) là nghĩa khác."
+            },
+            {
+              "id": "MOCK1-V4-5",
+              "question": "この ひとは わたしの ちちの おかあさんです。",
+              "underline": "この ひとは わたしの ちちの おかあさんです。",
+              "choices": [
+                "この ひとは わたしの おばです。",
+                "この ひとは わたしの あねです。",
+                "この ひとは わたしの そぼです。",
+                "この ひとは わたしの そふです。"
+              ],
+              "answer": "この ひとは わたしの そぼです。",
+              "explanation": "Mẹ của bố = bà = そぼ. そふ = ông, おば = cô/dì."
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-G1",
+          "title": "もんだい1 · Chọn ngữ pháp (文法)",
+          "icon": "⚙️",
+          "color": "#a78bfa",
+          "timeLimit": 12,
+          "instruction": "（　　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Chọn trợ từ / mẫu ngữ pháp / dạng từ đúng để điền vào chỗ trống.",
+          "questions": [
+            {
+              "id": "MOCK1-G1-1",
+              "sentence": "きのう デパート（　　） くつを かいました。",
+              "choices": [
+                "に",
+                "で",
+                "を",
+                "へ"
+              ],
+              "answer": "で",
+              "explanation": "Nơi diễn ra hành động (mua) → で.",
+              "fullSentence": "きのう デパートで くつを かいました。",
+              "translation": "Hôm qua tôi đã mua giày ở trung tâm thương mại."
+            },
+            {
+              "id": "MOCK1-G1-2",
+              "sentence": "この みち（　　） まっすぐ いって ください。",
+              "choices": [
+                "に",
+                "が",
+                "を",
+                "で"
+              ],
+              "answer": "を",
+              "explanation": "を chỉ nơi đi qua/đi dọc theo: みちをまっすぐいく.",
+              "fullSentence": "この みちを まっすぐ いって ください。",
+              "translation": "Hãy đi thẳng theo con đường này."
+            },
+            {
+              "id": "MOCK1-G1-3",
+              "sentence": "わたしは にほんの まんが（　　） すきです。",
+              "choices": [
+                "が",
+                "を",
+                "に",
+                "で"
+              ],
+              "answer": "が",
+              "explanation": "〜がすきです: đối tượng của すき dùng が.",
+              "fullSentence": "わたしは にほんの まんがが すきです。",
+              "translation": "Tôi thích truyện tranh Nhật."
+            },
+            {
+              "id": "MOCK1-G1-4",
+              "sentence": "ともだち（　　） でんわを かけました。",
+              "choices": [
+                "を",
+                "に",
+                "で",
+                "が"
+              ],
+              "answer": "に",
+              "explanation": "Gọi điện CHO ai: 人にでんわをかける.",
+              "fullSentence": "ともだちに でんわを かけました。",
+              "translation": "Tôi đã gọi điện cho bạn."
+            },
+            {
+              "id": "MOCK1-G1-5",
+              "sentence": "あしたは たぶん はれる（　　）。",
+              "choices": [
+                "ましょう",
+                "ません",
+                "ください",
+                "でしょう"
+              ],
+              "answer": "でしょう",
+              "explanation": "たぶん〜でしょう = có lẽ ~ (dự đoán).",
+              "fullSentence": "あしたは たぶん はれるでしょう。",
+              "translation": "Ngày mai có lẽ trời sẽ nắng."
+            },
+            {
+              "id": "MOCK1-G1-6",
+              "sentence": "A「この かさは （　　） ですか。」\nB「わたしのです。」",
+              "choices": [
+                "どこの",
+                "なんの",
+                "だれの",
+                "いくらの"
+              ],
+              "answer": "だれの",
+              "explanation": "B trả lời 'của tôi' → hỏi sở hữu: だれの (của ai).",
+              "fullSentence": "この かさは だれのですか。",
+              "translation": "A: Cái ô này của ai? — B: Của tôi."
+            },
+            {
+              "id": "MOCK1-G1-7",
+              "sentence": "わたしは （　　） おさけを のみません。",
+              "choices": [
+                "よく",
+                "あまり",
+                "ときどき",
+                "たくさん"
+              ],
+              "answer": "あまり",
+              "explanation": "あまり + phủ định = không ~ lắm. よく/ときどき/たくさん đi với khẳng định.",
+              "fullSentence": "わたしは あまり おさけを のみません。",
+              "translation": "Tôi không uống rượu lắm."
+            },
+            {
+              "id": "MOCK1-G1-8",
+              "sentence": "へやを （　　） して ください。",
+              "choices": [
+                "きれいに",
+                "きれい",
+                "きれいな",
+                "きれいで"
+              ],
+              "answer": "きれいに",
+              "explanation": "Tính từ な + に + する = làm cho ~: きれいにする (dọn sạch).",
+              "fullSentence": "へやを きれいに して ください。",
+              "translation": "Hãy dọn phòng cho sạch."
+            },
+            {
+              "id": "MOCK1-G1-9",
+              "sentence": "この みせの ケーキは （　　） おいしいです。",
+              "choices": [
+                "やすい",
+                "やすいで",
+                "やすく",
+                "やすくて"
+              ],
+              "answer": "やすくて",
+              "explanation": "Nối hai tính từ い: bỏ い + くて → やすくて おいしい (rẻ và ngon).",
+              "fullSentence": "この みせの ケーキは やすくて おいしいです。",
+              "translation": "Bánh của tiệm này rẻ và ngon."
+            },
+            {
+              "id": "MOCK1-G1-10",
+              "sentence": "しゅくだいを （　　） から、あそびに いきます。",
+              "choices": [
+                "した",
+                "して",
+                "する",
+                "しない"
+              ],
+              "answer": "して",
+              "explanation": "Vて + から = sau khi làm ~ thì.",
+              "fullSentence": "しゅくだいを してから、あそびに いきます。",
+              "translation": "Làm bài tập xong rồi tôi đi chơi."
+            },
+            {
+              "id": "MOCK1-G1-11",
+              "sentence": "わたしは まだ ひるごはんを （　　）。",
+              "choices": [
+                "たべました",
+                "たべません",
+                "たべていません",
+                "たべませんでした"
+              ],
+              "answer": "たべていません",
+              "explanation": "まだ + Vていません = vẫn chưa làm (đến bây giờ).",
+              "fullSentence": "わたしは まだ ひるごはんを たべていません。",
+              "translation": "Tôi vẫn chưa ăn trưa."
+            },
+            {
+              "id": "MOCK1-G1-12",
+              "sentence": "いもうとは らいねん 二十さいに （　　）。",
+              "choices": [
+                "します",
+                "あります",
+                "います",
+                "なります"
+              ],
+              "answer": "なります",
+              "explanation": "Danh từ + に なる = trở thành.",
+              "fullSentence": "いもうとは らいねん 二十さいに なります。",
+              "translation": "Năm sau em gái tôi tròn 20 tuổi."
+            },
+            {
+              "id": "MOCK1-G1-13",
+              "sentence": "ここで しゃしんを （　　） も いいですか。",
+              "choices": [
+                "とって",
+                "とり",
+                "とる",
+                "とった"
+              ],
+              "answer": "とって",
+              "explanation": "Vて + も いいですか = làm ~ có được không?",
+              "fullSentence": "ここで しゃしんを とっても いいですか。",
+              "translation": "Tôi chụp ảnh ở đây có được không?"
+            },
+            {
+              "id": "MOCK1-G1-14",
+              "sentence": "さむいですね。まどを （　　） か。",
+              "choices": [
+                "しめて",
+                "しめましょう",
+                "しめる",
+                "しめた"
+              ],
+              "answer": "しめましょう",
+              "explanation": "Vましょうか = để tôi làm ~ nhé? (đề nghị giúp).",
+              "fullSentence": "さむいですね。まどを しめましょうか。",
+              "translation": "Lạnh nhỉ. Để tôi đóng cửa sổ nhé?"
+            },
+            {
+              "id": "MOCK1-G1-15",
+              "sentence": "A「いっしょに えいがを みませんか。」\nB「いいですね。（　　）。」",
+              "choices": [
+                "みません",
+                "みませんでした",
+                "みたいです",
+                "みましょう"
+              ],
+              "answer": "みましょう",
+              "explanation": "Đáp lại lời rủ 〜ませんか bằng 〜ましょう (cùng ~ nào).",
+              "fullSentence": "いいですね。みましょう。",
+              "translation": "A: Cùng xem phim không? — B: Hay đấy. Xem thôi."
+            },
+            {
+              "id": "MOCK1-G1-16",
+              "sentence": "ねる （　　）、はを みがきます。",
+              "choices": [
+                "あとで",
+                "まで",
+                "まえに",
+                "ながら"
+              ],
+              "answer": "まえに",
+              "explanation": "V(từ điển) + まえに = trước khi ~. あとで phải đi với thể た (ねたあとで).",
+              "fullSentence": "ねる まえに、はを みがきます。",
+              "translation": "Trước khi ngủ tôi đánh răng."
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-G2",
+          "title": "もんだい2 · Sắp xếp câu ★ (文法)",
+          "icon": "⚙️",
+          "color": "#a78bfa",
+          "timeLimit": 5,
+          "instruction": "＿★＿ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Sắp xếp 4 mảnh thành câu đúng, rồi chọn mảnh nằm ở vị trí ★.",
+          "questions": [
+            {
+              "id": "MOCK1-G2-1",
+              "sentence": "わたしは ＿＿ ＿＿ ＿★＿ ＿＿ すきです。",
+              "choices": [
+                "みる",
+                "のが",
+                "ひとりで",
+                "えいがを"
+              ],
+              "answer": "みる",
+              "explanation": "Thứ tự đúng: ひとりで → えいがを → みる → のが (★ là mảnh thứ 3: 「みる」). Mẫu 〜のが すきです: のが đứng ngay trước すき, động từ みる đứng trước のが.",
+              "fullSentence": "わたしは ひとりで えいがを みるのが すきです。",
+              "translation": "Tôi thích xem phim một mình.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-G2-2",
+              "sentence": "あそこで ＿＿ ＿★＿ ＿＿ ＿＿ やまださんです。",
+              "choices": [
+                "ひとは",
+                "いる",
+                "しんぶんを",
+                "よんで"
+              ],
+              "answer": "よんで",
+              "explanation": "Thứ tự đúng: しんぶんを → よんで → いる → ひとは (★ là mảnh thứ 2: 「よんで」). Cụm 'đang đọc báo' (しんぶんを よんで いる) bổ nghĩa cho ひと.",
+              "fullSentence": "あそこで しんぶんを よんで いる ひとは やまださんです。",
+              "translation": "Người đang đọc báo ở đằng kia là anh Yamada.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-G2-3",
+              "sentence": "あした としょかんへ ＿＿ ＿＿ ＿★＿ ＿＿。",
+              "choices": [
+                "かえしに",
+                "いきます",
+                "ともだちと",
+                "ほんを"
+              ],
+              "answer": "かえしに",
+              "explanation": "Thứ tự đúng: ともだちと → ほんを → かえしに → いきます (★ là mảnh thứ 3: 「かえしに」). Vます(bỏ ます) + に いきます = đi để làm gì: かえしに いきます.",
+              "fullSentence": "あした としょかんへ ともだちと ほんを かえしに いきます。",
+              "translation": "Ngày mai tôi cùng bạn đến thư viện để trả sách.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-G2-4",
+              "sentence": "A「それは ＿＿ ＿＿ ＿★＿ ＿＿ か。」\nB「ははに もらった とけいです。」",
+              "choices": [
+                "です",
+                "だれに",
+                "とけい",
+                "もらった"
+              ],
+              "answer": "とけい",
+              "explanation": "Thứ tự đúng: だれに → もらった → とけい → です (★ là mảnh thứ 3: 「とけい」). だれに もらった bổ nghĩa cho とけい.",
+              "fullSentence": "それは だれに もらった とけいですか。",
+              "translation": "A: Đó là chiếc đồng hồ bạn nhận từ ai vậy? — B: Đồng hồ tôi nhận từ mẹ.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK1-G2-5",
+              "sentence": "わたしの ＿＿ ＿★＿ ＿＿ ＿＿ です。",
+              "choices": [
+                "こと",
+                "ギターを",
+                "ひく",
+                "しゅみは"
+              ],
+              "answer": "ギターを",
+              "explanation": "Thứ tự đúng: しゅみは → ギターを → ひく → こと (★ là mảnh thứ 2: 「ギターを」). しゅみは + V(từ điển) + ことです = sở thích là ~.",
+              "fullSentence": "わたしの しゅみは ギターを ひく ことです。",
+              "translation": "Sở thích của tôi là chơi đàn ghi-ta.",
+              "noSpeak": true
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-G3",
+          "title": "もんだい3 · Điền vào đoạn văn (文法)",
+          "icon": "⚙️",
+          "color": "#a78bfa",
+          "timeLimit": 6,
+          "instruction": "［１］から［５］に 何を 入れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc cả đoạn văn, chọn từ / cụm từ phù hợp cho từng chỗ trống ［１］〜［５］.",
+          "passages": [
+            {
+              "id": "MOCK1-G3-P1",
+              "title": "わたしの せいかつ",
+              "text": "　わたしは せんげつ にほんへ きました。いま、とうきょうの にほんごがっこうで べんきょうして います。がっこうは うち［１］ あるいて 10ぷんです。じゅぎょうは 9じから 12じまでです。\n　ごごは スーパーで アルバイトを して います。アルバイトは たいへんですが、みせの ひとが みんな しんせつです［２］、たのしいです。しゅうまつは ともだちと こうえんへ いったり、えいがを ［３］ します。\n　にほんの せいかつは たのしいです。でも、ときどき かぞくに あいたく なります。らいげつ ははが にほんへ ［４］。わたしは ははと いっしょに きょうとへ ［５］。",
+              "translation": "Tháng trước tôi đến Nhật. Bây giờ tôi đang học ở một trường tiếng Nhật tại Tokyo. Trường cách nhà 10 phút đi bộ. Giờ học từ 9 giờ đến 12 giờ. Buổi chiều tôi làm thêm ở siêu thị. Việc làm thêm vất vả nhưng mọi người trong cửa hàng đều tốt bụng nên rất vui. Cuối tuần tôi cùng bạn đi công viên, xem phim... Cuộc sống ở Nhật vui. Nhưng thỉnh thoảng tôi nhớ gia đình. Tháng sau mẹ tôi sẽ sang Nhật. Tôi muốn cùng mẹ đi Kyoto.",
+              "questions": [
+                {
+                  "id": "MOCK1-G3-1",
+                  "question": "［１］に 入る ものは どれですか。",
+                  "choices": [
+                    "に",
+                    "から",
+                    "を",
+                    "で"
+                  ],
+                  "answer": "から",
+                  "explanation": "Khoảng cách tính từ đâu: AからB… → うちから あるいて 10ぷん (đi bộ 10 phút từ nhà)."
+                },
+                {
+                  "id": "MOCK1-G3-2",
+                  "question": "［２］に 入る ものは どれですか。",
+                  "choices": [
+                    "でも",
+                    "まで",
+                    "から",
+                    "のに"
+                  ],
+                  "answer": "から",
+                  "explanation": "Câu trước là lý do (mọi người tốt bụng) → câu sau là kết quả (vui) → から."
+                },
+                {
+                  "id": "MOCK1-G3-3",
+                  "question": "［３］に 入る ものは どれですか。",
+                  "choices": [
+                    "みて",
+                    "みる",
+                    "みた",
+                    "みたり"
+                  ],
+                  "answer": "みたり",
+                  "explanation": "Mẫu Vたり、Vたり します: liệt kê hành động. Đã có いったり nên dùng みたり."
+                },
+                {
+                  "id": "MOCK1-G3-4",
+                  "question": "［４］に 入る ものは どれですか。",
+                  "choices": [
+                    "きます",
+                    "きました",
+                    "きません",
+                    "きませんでした"
+                  ],
+                  "answer": "きます",
+                  "explanation": "らいげつ (tháng sau) → thì tương lai: きます."
+                },
+                {
+                  "id": "MOCK1-G3-5",
+                  "question": "［５］に 入る ものは どれですか。",
+                  "choices": [
+                    "いきました",
+                    "いきたいです",
+                    "いって いました",
+                    "いきませんでした"
+                  ],
+                  "answer": "いきたいです",
+                  "explanation": "Mẹ chưa sang (tháng sau mới sang) → là mong muốn: いきたいです."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-R4",
+          "title": "もんだい4 · Đoạn văn ngắn (読解)",
+          "icon": "📰",
+          "color": "#34d399",
+          "timeLimit": 8,
+          "instruction": "つぎの （1）から （3）の ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc 3 đoạn văn ngắn (khoảng 80 chữ), mỗi đoạn trả lời 1 câu hỏi.",
+          "passages": [
+            {
+              "id": "MOCK1-R4-P1",
+              "title": "（1）",
+              "text": "　きょうは がっこうが やすみでした。あさ、へやを そうじして、それから せんたくを しました。ごごは ともだちと としょかんで べんきょうしました。よる、うちで テレビを みました。",
+              "translation": "Hôm nay trường nghỉ. Buổi sáng tôi dọn phòng, sau đó giặt đồ. Buổi chiều tôi học ở thư viện với bạn. Buổi tối tôi xem TV ở nhà.",
+              "questions": [
+                {
+                  "id": "MOCK1-R4-1",
+                  "question": "この ひとは きょうの ごご、なにを しましたか。",
+                  "choices": [
+                    "としょかんで べんきょうしました。",
+                    "へやを そうじしました。",
+                    "せんたくを しました。",
+                    "テレビを みました。"
+                  ],
+                  "answer": "としょかんで べんきょうしました。",
+                  "explanation": "ごご (buổi chiều) → としょかんで べんきょう. Dọn phòng và giặt đồ là buổi sáng, TV là buổi tối."
+                }
+              ]
+            },
+            {
+              "id": "MOCK1-R4-P2",
+              "title": "（2）",
+              "text": "（かいしゃで、マリアさんの つくえの うえに この メモが あります。）\n\nマリアさん\n　3じに ゆうびんきょくへ いきますから、じむしょに いません。4じに もどります。たなかさんから でんわが あったら、4じに もどりますと いって ください。\n　　　　　　　　　　　　　　　　　山下",
+              "translation": "Gửi chị Maria: 3 giờ tôi đi bưu điện nên không có ở văn phòng. 4 giờ tôi về. Nếu anh Tanaka gọi điện thì hãy nói là 4 giờ tôi sẽ về. — Yamashita",
+              "questions": [
+                {
+                  "id": "MOCK1-R4-2",
+                  "question": "マリアさんは たなかさんから でんわが あったら、どう しますか。",
+                  "choices": [
+                    "3じに でんわを かけます。",
+                    "ゆうびんきょくへ いきます。",
+                    "4じに もどりますと いいます。",
+                    "山下さんに てがみを かきます。"
+                  ],
+                  "answer": "4じに もどりますと いいます。",
+                  "explanation": "Mẩu ghi chú dặn: nếu anh Tanaka gọi thì nói 「4じに もどります」."
+                }
+              ]
+            },
+            {
+              "id": "MOCK1-R4-P3",
+              "title": "（3）",
+              "text": "　わたしの うちには ねこが 2ひき います。くろい ねこは ミミで、しろい ねこは タマです。ミミは よく ねますが、タマは あまり ねません。タマは いつも にわで あそんで います。",
+              "translation": "Nhà tôi có 2 con mèo. Con mèo đen là Mimi, con mèo trắng là Tama. Mimi hay ngủ nhưng Tama thì ít ngủ. Tama lúc nào cũng chơi ngoài vườn.",
+              "questions": [
+                {
+                  "id": "MOCK1-R4-3",
+                  "question": "いつも にわで あそんで いるのは どれですか。",
+                  "choices": [
+                    "くろい ねこの ミミ",
+                    "くろい ねこの タマ",
+                    "しろい ねこの ミミ",
+                    "しろい ねこの タマ"
+                  ],
+                  "answer": "しろい ねこの タマ",
+                  "explanation": "Tama là mèo trắng (しろい ねこは タマ) và luôn chơi ngoài vườn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-R5",
+          "title": "もんだい5 · Đoạn văn vừa (読解)",
+          "icon": "📰",
+          "color": "#34d399",
+          "timeLimit": 10,
+          "instruction": "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc một đoạn văn dài hơn (khoảng 250 chữ) và trả lời 2 câu hỏi.",
+          "passages": [
+            {
+              "id": "MOCK1-R5-P1",
+              "title": "はじめての ふじさん",
+              "text": "　わたしは ベトナムから きた リンです。にほんに きて 1ねんに なります。\n　せんしゅうの どようび、はじめて ふじさんに のぼりました。にほんごがっこうの ともだち 4にんと いっしょに いきました。あさ 5じに えきに あつまって、バスで やまの ちかくまで いきました。\n　やまの うえは とても さむかったです。わたしは あつい ふくを もって いきませんでしたから、ともだちの セーターを かりました。うえから みた けしきは とても きれいでした。\n　こんどは なつに かぞくと いっしょに のぼりたいです。",
+              "translation": "Tôi là Linh đến từ Việt Nam. Tôi đến Nhật được 1 năm. Thứ bảy tuần trước lần đầu tiên tôi leo núi Phú Sĩ, đi cùng 4 người bạn ở trường tiếng Nhật. 5 giờ sáng chúng tôi tập trung ở ga rồi đi xe buýt tới gần núi. Trên đỉnh núi rất lạnh. Tôi không mang quần áo dày nên đã mượn áo len của bạn. Phong cảnh nhìn từ trên cao rất đẹp. Lần tới tôi muốn leo vào mùa hè cùng gia đình.",
+              "questions": [
+                {
+                  "id": "MOCK1-R5-1",
+                  "question": "リンさんは ふじさんへ なんにんで いきましたか。",
+                  "choices": [
+                    "ひとり",
+                    "4にん",
+                    "5にん",
+                    "6にん"
+                  ],
+                  "answer": "5にん",
+                  "explanation": "Bẫy số: đi cùng 4 người bạn + Linh = 5 người."
+                },
+                {
+                  "id": "MOCK1-R5-2",
+                  "question": "リンさんは どうして ともだちの セーターを かりましたか。",
+                  "choices": [
+                    "やまの うえが さむくて、あつい ふくを もって いなかったから",
+                    "バスの なかが さむかったから",
+                    "ともだちの セーターが きれいだったから",
+                    "じぶんの セーターが ちいさかったから"
+                  ],
+                  "answer": "やまの うえが さむくて、あつい ふくを もって いなかったから",
+                  "explanation": "Trên núi rất lạnh và Linh không mang quần áo dày (あつい ふくを もって いきませんでした)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-R6",
+          "title": "もんだい6 · Tìm thông tin (読解)",
+          "icon": "📰",
+          "color": "#34d399",
+          "timeLimit": 9,
+          "instruction": "つぎの おしらせを 見て、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc thông báo / bảng giá / lịch, tìm đúng thông tin câu hỏi cần (dạng 情報検索).",
+          "passages": [
+            {
+              "id": "MOCK1-R6-P1",
+              "title": "みどりスポーツセンター",
+              "text": "みどりスポーツセンター　クラスの あんない\n\n①　プール（はじめての 人）\n　　げつようび・もくようび　18:00〜19:00　1かい 500えん\n②　プール（およげる 人）\n　　すいようび　10:00〜11:00　1かい 500えん\n③　プール（およげる 人）\n　　どようび　14:00〜15:30　1かい 600えん\n④　テニス\n　　すいようび・どようび　15:00〜17:00　1かい 800えん\n\n※ はじめての 人は ①の クラスに 入って ください。",
+              "translation": "Trung tâm thể thao Midori — giới thiệu lớp: ① Bơi (người mới) thứ 2, thứ 5, 18:00–19:00, 500 yên/buổi. ② Bơi (người biết bơi) thứ 4, 10:00–11:00, 500 yên. ③ Bơi (người biết bơi) thứ 7, 14:00–15:30, 600 yên. ④ Tennis thứ 4, thứ 7, 15:00–17:00, 800 yên. ※ Người mới hãy vào lớp ①.",
+              "questions": [
+                {
+                  "id": "MOCK1-R6-1",
+                  "question": "キムさんは すいようびと どようびの ごごが ひまです。すこし およげます。プールの クラスに 入りたいです。どの クラスが いいですか。",
+                  "choices": [
+                    "①",
+                    "②",
+                    "③",
+                    "④"
+                  ],
+                  "answer": "③",
+                  "explanation": "Kim biết bơi → lớp ② hoặc ③. ② là sáng thứ 4 (10:00) — Kim chỉ rảnh buổi chiều. ③ chiều thứ 7 → đúng. ④ là tennis."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-L1",
+          "title": "もんだい1 · Hiểu yêu cầu (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 8,
+          "type": "listening",
+          "instruction": "はじめに しつもんを きいて ください。それから はなしを きいて、1から4の なかから いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Nghe câu hỏi trước, rồi nghe hội thoại: người đó sẽ LÀM GÌ / CHỌN GÌ. Chú ý chỗ người nói đổi ý.",
+          "questions": [
+            {
+              "id": "MOCK1-L1-1",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おとこの ひとは なにを かいますか。",
+                "おんな：すみません、スーパーで ぎゅうにゅうと たまごを かって きて ください。",
+                "おとこ：パンは？",
+                "おんな：パンは きのう かいましたから、いいです。あ、りんごも おねがいします。",
+                "おとこ：わかりました。",
+                "ナレーター：おとこの ひとは なにを かいますか。"
+              ],
+              "question": "おとこの ひとは なにを かいますか。",
+              "choices": [
+                "ぎゅうにゅうと たまご",
+                "ぎゅうにゅうと たまごと りんご",
+                "パンと りんご",
+                "ぎゅうにゅうと パンと たまご"
+              ],
+              "answer": "ぎゅうにゅうと たまごと りんご",
+              "explanation": "Sữa + trứng, bánh mì thì không cần (hôm qua mua rồi), sau đó thêm táo (りんごも).",
+              "translation": "Nữ: Anh mua giúp sữa và trứng ở siêu thị nhé. — Nam: Bánh mì thì sao? — Nữ: Bánh mì hôm qua mua rồi, không cần. À, mua cả táo nữa nhé."
+            },
+            {
+              "id": "MOCK1-L1-2",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おんなの ひとと おとこの ひとが でんわで はなして います。ふたりは なんじに あいますか。",
+                "おんな：あしたの えいがは 2じからですね。1じはんに えきで あいましょうか。",
+                "おとこ：すみません、ごぜんちゅう しごとが ありますから、1じはんは ちょっと…。",
+                "おんな：じゃあ、1じ45ふんは どうですか。",
+                "おとこ：はい、だいじょうぶです。",
+                "ナレーター：ふたりは なんじに あいますか。"
+              ],
+              "question": "ふたりは なんじに あいますか。",
+              "choices": [
+                "1じ",
+                "1じはん",
+                "1じ45ふん",
+                "2じ"
+              ],
+              "answer": "1じ45ふん",
+              "explanation": "1 rưỡi thì nam không được → đổi sang 1 giờ 45 và nam đồng ý. 2 giờ là giờ phim bắt đầu.",
+              "translation": "Nữ: Phim ngày mai bắt đầu 2 giờ nhỉ. Gặp ở ga lúc 1 rưỡi nhé? — Nam: Xin lỗi, buổi sáng tôi có việc nên 1 rưỡi thì hơi… — Nữ: Vậy 1 giờ 45 thì sao? — Nam: Được."
+            },
+            {
+              "id": "MOCK1-L1-3",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：せんせいが がくせいに はなして います。がくせいは きょう うちで なにを しますか。",
+                "せんせい：きょうの しゅくだいは きょうかしょの 25ページです。26ページは あした クラスで します。それから、らいしゅうの テストの かんじも べんきょうして ください。",
+                "ナレーター：がくせいは きょう うちで なにを しますか。"
+              ],
+              "question": "がくせいは きょう うちで なにを しますか。",
+              "choices": [
+                "25ページと 26ページ",
+                "26ページと かんじの べんきょう",
+                "かんじの べんきょうだけ",
+                "25ページと かんじの べんきょう"
+              ],
+              "answer": "25ページと かんじの べんきょう",
+              "explanation": "Bài tập về nhà là trang 25; trang 26 làm ở lớp ngày mai; thêm học kanji cho bài kiểm tra.",
+              "translation": "Giáo viên: Bài tập hôm nay là trang 25 sách giáo khoa. Trang 26 ngày mai làm trên lớp. Ngoài ra hãy học kanji cho bài kiểm tra tuần sau."
+            },
+            {
+              "id": "MOCK1-L1-4",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おとこの ひとは はこを どこに おきますか。",
+                "おとこ：この はこ、どこに おきましょうか。つくえの うえですか。",
+                "おんな：つくえの うえは いっぱいですから、いすの したに おいて ください。",
+                "おとこ：いすの したですね。",
+                "おんな：あ、ちょっと まって ください。それは おもいですから、ドアの よこに おいて ください。",
+                "おとこ：はい。",
+                "ナレーター：おとこの ひとは はこを どこに おきますか。"
+              ],
+              "question": "おとこの ひとは はこを どこに おきますか。",
+              "choices": [
+                "ドアの よこ",
+                "つくえの うえ",
+                "いすの した",
+                "ドアの まえ"
+              ],
+              "answer": "ドアの よこ",
+              "explanation": "Người nữ đổi ý (ちょっと まって) → cuối cùng đặt cạnh cửa (ドアの よこ). Dạng 課題理解 hay có 'đổi ý' như vậy.",
+              "translation": "Nam: Cái hộp này đặt đâu ạ? Trên bàn à? — Nữ: Trên bàn đầy rồi, đặt dưới ghế đi. … À khoan, nó nặng nên đặt cạnh cửa nhé."
+            },
+            {
+              "id": "MOCK1-L1-5",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おとこの ひとが えきで きっぷを かいます。おとこの ひとは きっぷを ぜんぶで なんまい かいますか。",
+                "おとこ：すみません、おおさかまで おとな 2まいと こども 1まい ください。",
+                "えきいん：はい。",
+                "おとこ：あ、すみません。こどもは もう ひとり います。こどもも 2まいに して ください。",
+                "ナレーター：おとこの ひとは きっぷを ぜんぶで なんまい かいますか。"
+              ],
+              "question": "おとこの ひとは きっぷを ぜんぶで なんまい かいますか。",
+              "choices": [
+                "2まい",
+                "3まい",
+                "4まい",
+                "5まい"
+              ],
+              "answer": "4まい",
+              "explanation": "2 vé người lớn + 2 vé trẻ em (sửa từ 1 lên 2) = 4 vé.",
+              "translation": "Nam: Cho tôi 2 vé người lớn và 1 vé trẻ em đi Osaka. … À xin lỗi, còn một đứa nữa. Cho 2 vé trẻ em nhé."
+            },
+            {
+              "id": "MOCK1-L1-6",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：せんせいが はなして います。がくせいは あした なにを もって いきますか。",
+                "せんせい：あしたは こうえんで えを かきます。えんぴつと かみは がっこうに ありますから、いりません。おべんとうと のみものを もって きて ください。",
+                "ナレーター：がくせいは あした なにを もって いきますか。"
+              ],
+              "question": "がくせいは あした なにを もって いきますか。",
+              "choices": [
+                "えんぴつと かみ",
+                "えんぴつと おべんとう",
+                "かみと のみもの",
+                "おべんとうと のみもの"
+              ],
+              "answer": "おべんとうと のみもの",
+              "explanation": "Bút chì và giấy trường có sẵn (không cần mang); cần mang cơm hộp và đồ uống.",
+              "translation": "Giáo viên: Ngày mai chúng ta vẽ tranh ở công viên. Bút chì và giấy trường có nên không cần mang. Hãy mang cơm hộp và đồ uống."
+            },
+            {
+              "id": "MOCK1-L1-7",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おんなの ひとが おとこの ひとに みちを きいて います。おんなの ひとは なんばんの バスに のりますか。",
+                "おんな：すみません、としょかんへ いきたいんですが…。",
+                "おとこ：としょかんですか。3ばんの バスは としょかんの まえを とおりませんから、5ばんか 7ばんに のって ください。7ばんの ほうが はやいですよ。",
+                "おんな：ありがとうございます。じゃあ、はやい バスに のります。",
+                "ナレーター：おんなの ひとは なんばんの バスに のりますか。"
+              ],
+              "question": "おんなの ひとは なんばんの バスに のりますか。",
+              "choices": [
+                "3ばん",
+                "5ばん",
+                "7ばん",
+                "8ばん"
+              ],
+              "answer": "7ばん",
+              "explanation": "Xe số 3 không đi qua thư viện; số 5 hoặc 7 đều được nhưng số 7 nhanh hơn → chị ấy chọn xe nhanh = số 7.",
+              "translation": "Nữ: Tôi muốn đến thư viện… — Nam: Xe số 3 không qua thư viện, hãy đi số 5 hoặc 7. Số 7 nhanh hơn đấy. — Nữ: Vậy tôi đi xe nhanh."
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-L2",
+          "title": "もんだい2 · Nắm điểm chính (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 8,
+          "type": "listening",
+          "instruction": "はじめに しつもんを きいて ください。それから はなしを きいて、1から4の なかから いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Nghe câu hỏi trước, rồi bắt đúng thông tin được hỏi (số, giờ, lý do, người…). Coi chừng bẫy.",
+          "questions": [
+            {
+              "id": "MOCK1-L2-1",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おんなの ひとは きのう なにを しましたか。",
+                "おとこ：きのうは なにを しましたか。",
+                "おんな：ともだちと かいものに いきたかったですが、ともだちが びょうきでしたから、うちで ほんを よみました。",
+                "おとこ：そうですか。",
+                "ナレーター：おんなの ひとは きのう なにを しましたか。"
+              ],
+              "question": "おんなの ひとは きのう なにを しましたか。",
+              "choices": [
+                "ともだちと かいものに いきました",
+                "うちで ほんを よみました",
+                "ともだちの うちへ いきました",
+                "びょういんへ いきました"
+              ],
+              "answer": "うちで ほんを よみました",
+              "explanation": "Muốn đi mua sắm (いきたかった) nhưng bạn ốm nên ở nhà đọc sách.",
+              "translation": "Nam: Hôm qua chị làm gì? — Nữ: Tôi muốn đi mua sắm với bạn nhưng bạn bị ốm nên tôi ở nhà đọc sách."
+            },
+            {
+              "id": "MOCK1-L2-2",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：テレビで てんきよほうを いって います。あしたの ごごは どんな てんきですか。",
+                "おんな：あしたの あさは くもりですが、ひるから あめが ふるでしょう。よるは かぜも つよく なるでしょう。",
+                "ナレーター：あしたの ごごは どんな てんきですか。"
+              ],
+              "question": "あしたの ごごは どんな てんきですか。",
+              "choices": [
+                "あめ",
+                "はれ",
+                "くもり",
+                "ゆき"
+              ],
+              "answer": "あめ",
+              "explanation": "Sáng: nhiều mây (くもり); từ trưa (ひるから) có mưa → buổi chiều mưa.",
+              "translation": "Sáng mai trời nhiều mây, từ trưa sẽ có mưa. Buổi tối gió cũng sẽ mạnh lên."
+            },
+            {
+              "id": "MOCK1-L2-3",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おとこの ひとは どうして おくれましたか。",
+                "おんな：たなかさん、どう しましたか。もう 10じですよ。",
+                "おとこ：すみません。けさは はやく おきましたが、でんしゃが とまって いました。それで、バスで きました。",
+                "ナレーター：おとこの ひとは どうして おくれましたか。"
+              ],
+              "question": "おとこの ひとは どうして おくれましたか。",
+              "choices": [
+                "おそく おきたから",
+                "バスが こなかったから",
+                "みちが わからなかったから",
+                "でんしゃが とまって いたから"
+              ],
+              "answer": "でんしゃが とまって いたから",
+              "explanation": "Anh ấy dậy sớm (はやく おきました) nhưng tàu ngừng chạy → phải đi xe buýt nên trễ.",
+              "translation": "Nữ: Anh Tanaka, sao vậy? 10 giờ rồi đấy. — Nam: Xin lỗi. Sáng nay tôi dậy sớm nhưng tàu bị dừng. Vì thế tôi đi xe buýt."
+            },
+            {
+              "id": "MOCK1-L2-4",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おんなの ひとが しゃしんを みせて います。おんなの ひとの いもうとは どの ひとですか。",
+                "おんな：これは かぞくの しゃしんです。いもうとは わたしの となりに いる、めがねを かけて いる ひとです。",
+                "おとこ：ぼうしを かぶって いる ひとですか。",
+                "おんな：いいえ、ぼうしの ひとは あねです。",
+                "ナレーター：おんなの ひとの いもうとは どの ひとですか。"
+              ],
+              "question": "おんなの ひとの いもうとは どの ひとですか。",
+              "choices": [
+                "ぼうしを かぶって いる ひと",
+                "めがねを かけて いる ひと",
+                "かみが ながい ひと",
+                "ネクタイを して いる ひと"
+              ],
+              "answer": "めがねを かけて いる ひと",
+              "explanation": "Em gái là người đeo kính; người đội mũ là chị gái.",
+              "translation": "Nữ: Đây là ảnh gia đình. Em gái tôi là người đứng cạnh tôi, đeo kính. — Nam: Người đội mũ à? — Nữ: Không, người đội mũ là chị tôi."
+            },
+            {
+              "id": "MOCK1-L2-5",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと みせの ひとが はなして います。おとこの ひとは いくら はらいますか。",
+                "おとこ：この Tシャツは いくらですか。",
+                "みせのひと：1まい 1,500えんです。2まいで 2,500えんです。",
+                "おとこ：じゃあ、2まい ください。",
+                "ナレーター：おとこの ひとは いくら はらいますか。"
+              ],
+              "question": "おとこの ひとは いくら はらいますか。",
+              "choices": [
+                "1,500えん",
+                "2,500えん",
+                "3,000えん",
+                "3,500えん"
+              ],
+              "answer": "2,500えん",
+              "explanation": "Mua 2 cái được giá 2,500 yên (không phải 1,500 × 2 = 3,000).",
+              "translation": "Nam: Áo phông này bao nhiêu? — Nhân viên: 1 cái 1,500 yên, 2 cái 2,500 yên. — Nam: Vậy cho tôi 2 cái."
+            },
+            {
+              "id": "MOCK1-L2-6",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おんなの ひとと おとこの ひとが はなして います。おとこの ひとは どんな スポーツが いちばん すきですか。",
+                "おんな：やまださんは どんな スポーツが すきですか。",
+                "おとこ：テニスも サッカーも すきですが、いちばん すきなのは すいえいです。",
+                "おんな：そうですか。わたしは やきゅうが すきです。",
+                "ナレーター：おとこの ひとは どんな スポーツが いちばん すきですか。"
+              ],
+              "question": "おとこの ひとは どんな スポーツが いちばん すきですか。",
+              "choices": [
+                "すいえい",
+                "テニス",
+                "サッカー",
+                "やきゅう"
+              ],
+              "answer": "すいえい",
+              "explanation": "Thích tennis và bóng đá, nhưng thích NHẤT là bơi (すいえい). Bóng chày là của người nữ.",
+              "translation": "Nữ: Anh Yamada thích môn thể thao nào? — Nam: Tennis và bóng đá tôi đều thích, nhưng thích nhất là bơi. — Nữ: Vậy à. Tôi thích bóng chày."
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-L3",
+          "title": "もんだい3 · Chọn câu nói (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 6,
+          "type": "listening",
+          "instruction": "ばめんの せつめいを きいて ください。その ひとは なんと いいますか。1から3の なかから いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Đề thật có tranh; ở đây tình huống được mô tả bằng lời. Chọn câu nói phù hợp.",
+          "questions": [
+            {
+              "id": "MOCK1-L3-1",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：ともだちの うちへ あそびに きました。うちに 入ります。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "おじゃまします。",
+                "いってきます。",
+                "ただいま。"
+              ],
+              "answer": "おじゃまします。",
+              "explanation": "Vào nhà người khác: おじゃまします. ただいま là khi về nhà mình, いってきます khi ra khỏi nhà mình.",
+              "translation": "Bạn đến chơi nhà bạn và bước vào nhà. Bạn nói gì?"
+            },
+            {
+              "id": "MOCK1-L3-2",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：せんせいの へやに 入ります。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "おやすみなさい。",
+                "しつれいします。",
+                "いただきます。"
+              ],
+              "answer": "しつれいします。",
+              "explanation": "Vào phòng giáo viên/cấp trên: しつれいします.",
+              "translation": "Bạn vào phòng giáo viên. Bạn nói gì?"
+            },
+            {
+              "id": "MOCK1-L3-3",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：みちが わかりません。ちかくの ひとに ききます。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "えきへ いきましょう。",
+                "すみません、えきは どこですか。",
+                "えきは あそこです。"
+              ],
+              "answer": "すみません、えきは どこですか。",
+              "explanation": "Hỏi đường: すみません + câu hỏi. 'えきは あそこです' là câu trả lời, không phải câu hỏi.",
+              "translation": "Bạn không biết đường và hỏi người gần đó. Bạn nói gì?"
+            },
+            {
+              "id": "MOCK1-L3-4",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：ともだちの ペンを つかいたいです。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "ペンを かりて ください。",
+                "ペンを かしましょうか。",
+                "ペンを かして ください。"
+              ],
+              "answer": "ペンを かして ください。",
+              "explanation": "Muốn mượn: (bạn) かして ください = cho tôi mượn. かりる = mình mượn; かしましょうか = để tôi cho bạn mượn nhé.",
+              "translation": "Bạn muốn dùng bút của bạn mình. Bạn nói gì?"
+            },
+            {
+              "id": "MOCK1-L3-5",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：あさ、かいしゃで しゃちょうに あいました。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "おはようございます。",
+                "こんばんは。",
+                "さようなら。"
+              ],
+              "answer": "おはようございます。",
+              "explanation": "Buổi sáng, với cấp trên: おはようございます (lịch sự).",
+              "translation": "Buổi sáng bạn gặp giám đốc ở công ty. Bạn nói gì?"
+            }
+          ]
+        },
+        {
+          "id": "MOCK1-L4",
+          "title": "もんだい4 · Phản xạ đáp lời (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 8,
+          "type": "listening",
+          "instruction": "えなどが ありません。ぶんを きいて、1から3の なかから いちばん いい へんじを ひとつ えらんで ください。",
+          "instructionVi": "Nghe một câu ngắn, chọn câu đáp lại tự nhiên nhất.",
+          "questions": [
+            {
+              "id": "MOCK1-L4-1",
+              "kind": "即時応答",
+              "script": [
+                "おとこ：おげんきですか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "はい、おねがいします。",
+                "いいえ、どういたしまして。",
+                "はい、げんきです。"
+              ],
+              "answer": "はい、げんきです。",
+              "explanation": "Được hỏi 'khỏe không?' → はい、げんきです.",
+              "translation": "Nam: Bạn khỏe không?"
+            },
+            {
+              "id": "MOCK1-L4-2",
+              "kind": "即時応答",
+              "script": [
+                "おんな：コーヒーと こうちゃと、どちらが いいですか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "コーヒーを おねがいします。",
+                "はい、そうです。",
+                "どちらも ありません。"
+              ],
+              "answer": "コーヒーを おねがいします。",
+              "explanation": "Câu hỏi chọn A hay B → nói rõ thứ mình chọn.",
+              "translation": "Nữ: Cà phê và trà, bạn dùng cái nào?"
+            },
+            {
+              "id": "MOCK1-L4-3",
+              "kind": "即時応答",
+              "script": [
+                "おとこ：きのうの テストは どうでしたか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "あしたです。",
+                "あまり できませんでした。",
+                "テストを しましょう。"
+              ],
+              "answer": "あまり できませんでした。",
+              "explanation": "どうでしたか hỏi cảm nhận về việc đã qua → trả lời bằng thì quá khứ.",
+              "translation": "Nam: Bài kiểm tra hôm qua thế nào?"
+            },
+            {
+              "id": "MOCK1-L4-4",
+              "kind": "即時応答",
+              "script": [
+                "おんな：あした いっしょに こうえんへ いきませんか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "はい、いきませんでした。",
+                "いいですね。いきましょう。",
+                "こうえんは きれいでした。"
+              ],
+              "answer": "いいですね。いきましょう。",
+              "explanation": "Lời rủ 〜ませんか → đồng ý bằng いいですね + 〜ましょう.",
+              "translation": "Nữ: Ngày mai cùng đi công viên không?"
+            },
+            {
+              "id": "MOCK1-L4-5",
+              "kind": "即時応答",
+              "script": [
+                "おとこ：すみません、この せき、あいて いますか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "いいえ、ありがとう。",
+                "はい、すわりました。",
+                "はい、どうぞ。"
+              ],
+              "answer": "はい、どうぞ。",
+              "explanation": "Hỏi 'ghế này trống không?' → はい、どうぞ (mời ngồi).",
+              "translation": "Nam: Xin lỗi, ghế này còn trống không?"
+            },
+            {
+              "id": "MOCK1-L4-6",
+              "kind": "即時応答",
+              "script": [
+                "おんな：しゅうまつは なにを しましたか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "かぞくと うみへ いきました。",
+                "しゅうまつに します。",
+                "はい、しました。"
+              ],
+              "answer": "かぞくと うみへ いきました。",
+              "explanation": "Câu hỏi なにを → phải nói làm gì; không trả lời はい/いいえ.",
+              "translation": "Nữ: Cuối tuần bạn đã làm gì?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MOCK2",
+      "short": "Chuẩn 2",
+      "title": "Đề thi thử chuẩn format JLPT N5 — Đề 2",
+      "sections": [
+        {
+          "id": "MOCK2-V1",
+          "title": "もんだい1 · Đọc kanji (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 8,
+          "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn cách đọc (hiragana) đúng của từ được gạch chân.",
+          "questions": [
+            {
+              "id": "MOCK2-V1-1",
+              "question": "いま 三時 十分です。",
+              "underline": "十分",
+              "choices": [
+                "じゅうぶん",
+                "じゅっぷん",
+                "じゅうふん",
+                "とおふん"
+              ],
+              "answer": "じゅっぷん",
+              "explanation": "Phút: 十分 = じゅっぷん (hoặc じっぷん). じゅうぶん là 'đủ' — nghĩa khác.",
+              "translation": "Bây giờ là 3 giờ 10 phút.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-2",
+              "question": "たまごを 六つ ください。",
+              "underline": "六つ",
+              "choices": [
+                "ろくつ",
+                "むつ",
+                "むっつ",
+                "ろっつ"
+              ],
+              "answer": "むっつ",
+              "explanation": "Đếm cái kiểu Nhật: ひとつ, ふたつ… むっつ (6). Có っ nhỏ.",
+              "translation": "Cho tôi 6 quả trứng.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-3",
+              "question": "この まちの 南に うみが あります。",
+              "underline": "南",
+              "choices": [
+                "ひがし",
+                "にし",
+                "きた",
+                "みなみ"
+              ],
+              "answer": "みなみ",
+              "explanation": "南(みなみ)=phía nam.",
+              "translation": "Phía nam thị trấn này có biển.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-4",
+              "question": "先週 きょうとへ いきました。",
+              "underline": "先週",
+              "choices": [
+                "せんしゅう",
+                "さきしゅう",
+                "せんしゅ",
+                "せんじゅう"
+              ],
+              "answer": "せんしゅう",
+              "explanation": "先週(せんしゅう)=tuần trước. しゅう có う dài; không có âm đục.",
+              "translation": "Tuần trước tôi đã đi Kyoto.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-5",
+              "question": "この へやは 古いです。",
+              "underline": "古い",
+              "choices": [
+                "ふかい",
+                "ふるい",
+                "ふろい",
+                "くろい"
+              ],
+              "answer": "ふるい",
+              "explanation": "古い(ふるい)=cũ. ふかい=sâu, くろい=đen.",
+              "translation": "Căn phòng này cũ.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-6",
+              "question": "父は ぎんこうで はたらいて います。",
+              "underline": "父",
+              "choices": [
+                "はは",
+                "あに",
+                "ちちう",
+                "ちち"
+              ],
+              "answer": "ちち",
+              "explanation": "父(ちち)=bố (của mình). 母=はは, 兄=あに.",
+              "translation": "Bố tôi làm việc ở ngân hàng.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-7",
+              "question": "あした 学校を やすみます。",
+              "underline": "学校",
+              "choices": [
+                "がこう",
+                "かっこう",
+                "がっこう",
+                "がくこう"
+              ],
+              "answer": "がっこう",
+              "explanation": "学校(がっこう): 学(がく) + 校(こう) → がっこう (âm ku thành っ).",
+              "translation": "Ngày mai tôi nghỉ học.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-8",
+              "question": "にわに 木が 三本 あります。",
+              "underline": "木",
+              "choices": [
+                "き",
+                "け",
+                "こ",
+                "もく"
+              ],
+              "answer": "き",
+              "explanation": "木 đứng một mình đọc き. もく là âm On (木よう日=もくようび).",
+              "translation": "Trong vườn có 3 cái cây.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-9",
+              "question": "来年 外国へ いきたいです。",
+              "underline": "外国",
+              "choices": [
+                "かいこく",
+                "がいこく",
+                "がいごく",
+                "そとこく"
+              ],
+              "answer": "がいこく",
+              "explanation": "外国(がいこく)=nước ngoài. がい có âm đục, こく không đục.",
+              "translation": "Năm sau tôi muốn đi nước ngoài.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-10",
+              "question": "えきまで 歩いて いきます。",
+              "underline": "歩いて",
+              "choices": [
+                "あるいて",
+                "はしって",
+                "あゆいて",
+                "ほいて"
+              ],
+              "answer": "あるいて",
+              "explanation": "歩く(あるく)=đi bộ → 歩いて. はしって=chạy (走って).",
+              "translation": "Tôi đi bộ đến ga.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-11",
+              "question": "ケーキを 半分 たべました。",
+              "underline": "半分",
+              "choices": [
+                "はんふん",
+                "はんぷん",
+                "はんぶん",
+                "はぶん"
+              ],
+              "answer": "はんぶん",
+              "explanation": "半分(はんぶん)=một nửa. Chú ý: ぶ (không phải ぷ).",
+              "translation": "Tôi đã ăn một nửa cái bánh.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-V1-12",
+              "question": "きのう ジュースを 飲みました。",
+              "underline": "飲みました",
+              "choices": [
+                "よみました",
+                "すみました",
+                "かみました",
+                "のみました"
+              ],
+              "answer": "のみました",
+              "explanation": "飲む(のむ)=uống. よみました=đã đọc (読みました).",
+              "translation": "Hôm qua tôi đã uống nước ép.",
+              "noSpeak": true
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-V2",
+          "title": "もんだい2 · Cách viết (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 5,
+          "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn cách viết đúng (kanji hoặc katakana) của từ được gạch chân.",
+          "questions": [
+            {
+              "id": "MOCK2-V2-1",
+              "question": "えれべーたーで 5かいへ いきます。",
+              "underline": "えれべーたー",
+              "choices": [
+                "エレベーター",
+                "エレベーダー",
+                "エレペーター",
+                "エラベーター"
+              ],
+              "answer": "エレベーター",
+              "explanation": "エレベーター=thang máy. Chú ý ベ (không phải ペ) và タ (không đục).",
+              "translation": "Tôi đi thang máy lên tầng 5."
+            },
+            {
+              "id": "MOCK2-V2-2",
+              "question": "あの みせは やすいです。",
+              "underline": "やすい",
+              "choices": [
+                "女い",
+                "安い",
+                "案い",
+                "宝い"
+              ],
+              "answer": "安い",
+              "explanation": "安い(やすい)=rẻ. 安 = mái nhà 宀 + 女.",
+              "translation": "Cửa hàng kia rẻ."
+            },
+            {
+              "id": "MOCK2-V2-3",
+              "question": "なつやすみに やまに のぼりました。",
+              "underline": "やま",
+              "choices": [
+                "川",
+                "出",
+                "山",
+                "止"
+              ],
+              "answer": "山",
+              "explanation": "山(やま)=núi. 出 (ra) là bẫy hình giống.",
+              "translation": "Kỳ nghỉ hè tôi đã leo núi."
+            },
+            {
+              "id": "MOCK2-V2-4",
+              "question": "らいねん だいがくに はいります。",
+              "underline": "だいがく",
+              "choices": [
+                "太学",
+                "大字",
+                "犬学",
+                "大学"
+              ],
+              "answer": "大学",
+              "explanation": "大学(だいがく)=đại học. 太, 犬 khác 大 một dấu chấm; 字 khác 学.",
+              "translation": "Năm sau tôi vào đại học."
+            },
+            {
+              "id": "MOCK2-V2-5",
+              "question": "ともだちと でんわで はなしました。",
+              "underline": "はなしました",
+              "choices": [
+                "話しました",
+                "語しました",
+                "読しました",
+                "言しました"
+              ],
+              "answer": "話しました",
+              "explanation": "話す(はなす)=nói chuyện → 話しました.",
+              "translation": "Tôi đã nói chuyện điện thoại với bạn."
+            },
+            {
+              "id": "MOCK2-V2-6",
+              "question": "ひがしの そらが あかるく なりました。",
+              "underline": "ひがし",
+              "choices": [
+                "車",
+                "束",
+                "東",
+                "西"
+              ],
+              "answer": "東",
+              "explanation": "東(ひがし)=phía đông. 西=にし, 束 là bẫy hình.",
+              "translation": "Bầu trời phía đông đã sáng lên."
+            },
+            {
+              "id": "MOCK2-V2-7",
+              "question": "この かばんは おおきいです。",
+              "underline": "おおきい",
+              "choices": [
+                "太きい",
+                "大きい",
+                "犬きい",
+                "天きい"
+              ],
+              "answer": "大きい",
+              "explanation": "大きい(おおきい)=to, lớn.",
+              "translation": "Cái cặp này to."
+            },
+            {
+              "id": "MOCK2-V2-8",
+              "question": "こーひーを のみませんか。",
+              "underline": "こーひー",
+              "choices": [
+                "コーヒ",
+                "ユーヒー",
+                "コーピー",
+                "コーヒー"
+              ],
+              "answer": "コーヒー",
+              "explanation": "コーヒー=cà phê: 2 trường âm ー, ヒ không có dấu.",
+              "translation": "Uống cà phê không?"
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-V3",
+          "title": "もんだい3 · Chọn từ hợp ngữ cảnh (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 8,
+          "instruction": "（　　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn từ thích hợp nhất để điền vào chỗ trống.",
+          "questions": [
+            {
+              "id": "MOCK2-V3-1",
+              "sentence": "てを （　　） から、ごはんを たべます。",
+              "choices": [
+                "あびて",
+                "みがいて",
+                "すって",
+                "あらって"
+              ],
+              "answer": "あらって",
+              "explanation": "てをあらう=rửa tay. はをみがく=đánh răng, シャワーをあびる=tắm vòi sen.",
+              "translation": "Tôi rửa tay rồi mới ăn cơm."
+            },
+            {
+              "id": "MOCK2-V3-2",
+              "sentence": "わたしは まいあさ シャワーを （　　）。",
+              "choices": [
+                "はいります",
+                "あらいます",
+                "あびます",
+                "つけます"
+              ],
+              "answer": "あびます",
+              "explanation": "シャワーをあびる=tắm vòi sen. おふろにはいる=tắm bồn.",
+              "translation": "Mỗi sáng tôi tắm vòi sen."
+            },
+            {
+              "id": "MOCK2-V3-3",
+              "sentence": "この しゅくだいは （　　） ですから、すぐ おわりました。",
+              "choices": [
+                "むずかしい",
+                "やさしい",
+                "ながい",
+                "おもい"
+              ],
+              "answer": "やさしい",
+              "explanation": "Xong ngay → bài dễ: やさしい (dễ).",
+              "translation": "Bài tập này dễ nên tôi làm xong ngay."
+            },
+            {
+              "id": "MOCK2-V3-4",
+              "sentence": "ぎんこうは 9じに （　　）、3じに しまります。",
+              "choices": [
+                "あいて",
+                "あけて",
+                "しめて",
+                "はじめて"
+              ],
+              "answer": "あいて",
+              "explanation": "Tự động từ: ぎんこうが あく (mở cửa) ↔ しまる. あける là tha động từ (ai đó mở cái gì).",
+              "translation": "Ngân hàng mở cửa lúc 9 giờ và đóng cửa lúc 3 giờ."
+            },
+            {
+              "id": "MOCK2-V3-5",
+              "sentence": "きょうは （　　） ですから、コートを きて いきます。",
+              "choices": [
+                "あつい",
+                "あたたかい",
+                "あかるい",
+                "さむい"
+              ],
+              "answer": "さむい",
+              "explanation": "Mặc áo khoác → trời lạnh: さむい.",
+              "translation": "Hôm nay lạnh nên tôi mặc áo khoác đi."
+            },
+            {
+              "id": "MOCK2-V3-6",
+              "sentence": "わたしの うちは えきから （　　） です。あるいて 2ふんです。",
+              "choices": [
+                "とおい",
+                "ちかい",
+                "ひろい",
+                "おそい"
+              ],
+              "answer": "ちかい",
+              "explanation": "Đi bộ 2 phút → gần: ちかい.",
+              "translation": "Nhà tôi gần ga. Đi bộ 2 phút."
+            },
+            {
+              "id": "MOCK2-V3-7",
+              "sentence": "えんぴつを 2（　　） かいました。",
+              "choices": [
+                "まい",
+                "さつ",
+                "ほん",
+                "ひき"
+              ],
+              "answer": "ほん",
+              "explanation": "Bút chì là vật dài → đếm bằng ほん (2本=にほん).",
+              "translation": "Tôi đã mua 2 cây bút chì."
+            },
+            {
+              "id": "MOCK2-V3-8",
+              "sentence": "この みちを まっすぐ いって、つぎの かどを みぎに （　　） ください。",
+              "choices": [
+                "まがって",
+                "わたって",
+                "のぼって",
+                "とまって"
+              ],
+              "answer": "まがって",
+              "explanation": "かどをまがる=rẽ ở góc phố.",
+              "translation": "Đi thẳng đường này rồi rẽ phải ở góc tiếp theo."
+            },
+            {
+              "id": "MOCK2-V3-9",
+              "sentence": "ははの たんじょうびに はなを （　　）。",
+              "choices": [
+                "うりました",
+                "かりました",
+                "とりました",
+                "あげました"
+              ],
+              "answer": "あげました",
+              "explanation": "Tặng cho mẹ: あげる.",
+              "translation": "Tôi đã tặng hoa vào sinh nhật mẹ."
+            },
+            {
+              "id": "MOCK2-V3-10",
+              "sentence": "この へやは くらいですね。（　　） を つけましょう。",
+              "choices": [
+                "まど",
+                "でんき",
+                "ドア",
+                "いす"
+              ],
+              "answer": "でんき",
+              "explanation": "Phòng tối → bật đèn: でんきをつける.",
+              "translation": "Phòng này tối nhỉ. Bật đèn lên nào."
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-V4",
+          "title": "もんだい4 · Câu đồng nghĩa (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 4,
+          "instruction": "＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn câu có nghĩa gần giống nhất với câu được gạch chân.",
+          "questions": [
+            {
+              "id": "MOCK2-V4-1",
+              "question": "わたしは きのう ひまでした。",
+              "underline": "わたしは きのう ひまでした。",
+              "choices": [
+                "わたしは きのう いそがしくなかったです。",
+                "わたしは きのう げんきでした。",
+                "わたしは きのう しごとを しました。",
+                "わたしは きのう でかけました。"
+              ],
+              "answer": "わたしは きのう いそがしくなかったです。",
+              "explanation": "ひま (rảnh) = いそがしくない (không bận)."
+            },
+            {
+              "id": "MOCK2-V4-2",
+              "question": "この ほんは ふるいです。",
+              "underline": "この ほんは ふるいです。",
+              "choices": [
+                "この ほんは たかくないです。",
+                "この ほんは おもくないです。",
+                "この ほんは あたらしくないです。",
+                "この ほんは ながくないです。"
+              ],
+              "answer": "この ほんは あたらしくないです。",
+              "explanation": "ふるい (cũ) = あたらしくない (không mới)."
+            },
+            {
+              "id": "MOCK2-V4-3",
+              "question": "まいばん 11じに ねます。",
+              "underline": "まいばん 11じに ねます。",
+              "choices": [
+                "まいあさ 11じに ねます。",
+                "ときどき 11じに ねます。",
+                "まいにち よる 11じに ねます。",
+                "まいしゅう 11じに ねます。"
+              ],
+              "answer": "まいにち よる 11じに ねます。",
+              "explanation": "まいばん (mỗi tối) = まいにち よる."
+            },
+            {
+              "id": "MOCK2-V4-4",
+              "question": "あの ひとは ははの あにです。",
+              "underline": "あの ひとは ははの あにです。",
+              "choices": [
+                "あの ひとは わたしの おばです。",
+                "あの ひとは わたしの そふです。",
+                "あの ひとは わたしの あにです。",
+                "あの ひとは わたしの おじです。"
+              ],
+              "answer": "あの ひとは わたしの おじです。",
+              "explanation": "Anh trai của mẹ = cậu/bác = おじ. おば là phụ nữ."
+            },
+            {
+              "id": "MOCK2-V4-5",
+              "question": "ここは いりぐちです。",
+              "underline": "ここは いりぐちです。",
+              "choices": [
+                "ここから はいります。",
+                "ここから でます。",
+                "ここで まちます。",
+                "ここで かいます。"
+              ],
+              "answer": "ここから はいります。",
+              "explanation": "いりぐち = lối vào → vào từ đây. でぐち mới là lối ra."
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-G1",
+          "title": "もんだい1 · Chọn ngữ pháp (文法)",
+          "icon": "⚙️",
+          "color": "#a78bfa",
+          "timeLimit": 12,
+          "instruction": "（　　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Chọn trợ từ / mẫu ngữ pháp / dạng từ đúng để điền vào chỗ trống.",
+          "questions": [
+            {
+              "id": "MOCK2-G1-1",
+              "sentence": "まいばん 10じ（　　） ねます。",
+              "choices": [
+                "で",
+                "に",
+                "を",
+                "が"
+              ],
+              "answer": "に",
+              "explanation": "Thời điểm cụ thể (giờ) + に.",
+              "fullSentence": "まいばん 10じに ねます。",
+              "translation": "Mỗi tối tôi ngủ lúc 10 giờ."
+            },
+            {
+              "id": "MOCK2-G1-2",
+              "sentence": "わたしは ともだち（　　） プレゼントを もらいました。",
+              "choices": [
+                "を",
+                "に",
+                "が",
+                "で"
+              ],
+              "answer": "に",
+              "explanation": "Nhận TỪ ai: 人に もらう (cũng có thể dùng から).",
+              "fullSentence": "わたしは ともだちに プレゼントを もらいました。",
+              "translation": "Tôi đã nhận quà từ bạn."
+            },
+            {
+              "id": "MOCK2-G1-3",
+              "sentence": "ナイフ（　　） パンを きります。",
+              "choices": [
+                "に",
+                "を",
+                "と",
+                "で"
+              ],
+              "answer": "で",
+              "explanation": "Công cụ, phương tiện + で.",
+              "fullSentence": "ナイフで パンを きります。",
+              "translation": "Tôi cắt bánh mì bằng dao."
+            },
+            {
+              "id": "MOCK2-G1-4",
+              "sentence": "きょうは きのう（　　） さむいです。",
+              "choices": [
+                "ほど",
+                "まで",
+                "より",
+                "から"
+              ],
+              "answer": "より",
+              "explanation": "So sánh: A は B より ~. ほど phải đi với phủ định.",
+              "fullSentence": "きょうは きのうより さむいです。",
+              "translation": "Hôm nay lạnh hơn hôm qua."
+            },
+            {
+              "id": "MOCK2-G1-5",
+              "sentence": "A「あの かたは （　　） ですか。」\nB「やまださんです。」",
+              "choices": [
+                "どなた",
+                "どれ",
+                "どこ",
+                "いつ"
+              ],
+              "answer": "どなた",
+              "explanation": "Hỏi người một cách lịch sự: どなた (= だれ).",
+              "fullSentence": "あの かたは どなたですか。",
+              "translation": "A: Vị kia là ai vậy? — B: Là anh Yamada."
+            },
+            {
+              "id": "MOCK2-G1-6",
+              "sentence": "にほんへ きて （　　）、もう 2ねんに なります。",
+              "choices": [
+                "まで",
+                "から",
+                "あとで",
+                "まえに"
+              ],
+              "answer": "から",
+              "explanation": "Vて + から: kể từ khi ~.",
+              "fullSentence": "にほんへ きてから、もう 2ねんに なります。",
+              "translation": "Từ khi đến Nhật đã được 2 năm rồi."
+            },
+            {
+              "id": "MOCK2-G1-7",
+              "sentence": "この へやは あまり （　　）。",
+              "choices": [
+                "ひろくないです",
+                "ひろいです",
+                "ひろかったです",
+                "ひろくて"
+              ],
+              "answer": "ひろくないです",
+              "explanation": "あまり + phủ định: あまり ひろくないです (không rộng lắm).",
+              "fullSentence": "この へやは あまり ひろくないです。",
+              "translation": "Căn phòng này không rộng lắm."
+            },
+            {
+              "id": "MOCK2-G1-8",
+              "sentence": "わたしは （　　） ひとが すきです。",
+              "choices": [
+                "しずかに",
+                "しずかだ",
+                "しずかで",
+                "しずかな"
+              ],
+              "answer": "しずかな",
+              "explanation": "Tính từ な bổ nghĩa cho danh từ: しずかな ひと.",
+              "fullSentence": "わたしは しずかな ひとが すきです。",
+              "translation": "Tôi thích người trầm tính."
+            },
+            {
+              "id": "MOCK2-G1-9",
+              "sentence": "あついですから、なにか つめたい ものが （　　） です。",
+              "choices": [
+                "のみ",
+                "のむ",
+                "のみたい",
+                "のんで"
+              ],
+              "answer": "のみたい",
+              "explanation": "Vます(bỏ ます) + たい: muốn ~. Đối tượng có thể dùng が.",
+              "fullSentence": "あついですから、なにか つめたい ものが のみたいです。",
+              "translation": "Nóng quá, tôi muốn uống gì đó lạnh."
+            },
+            {
+              "id": "MOCK2-G1-10",
+              "sentence": "ここに くるまを （　　） ください。",
+              "choices": [
+                "とめないで",
+                "とめなくて",
+                "とめない",
+                "とめません"
+              ],
+              "answer": "とめないで",
+              "explanation": "Vないで ください = xin đừng ~.",
+              "fullSentence": "ここに くるまを とめないで ください。",
+              "translation": "Xin đừng đỗ xe ở đây."
+            },
+            {
+              "id": "MOCK2-G1-11",
+              "sentence": "まいあさ コーヒーを （　　） ながら、しんぶんを よみます。",
+              "choices": [
+                "のむ",
+                "のんで",
+                "のんだ",
+                "のみ"
+              ],
+              "answer": "のみ",
+              "explanation": "Vます(bỏ ます) + ながら: vừa ~ vừa ~.",
+              "fullSentence": "まいあさ コーヒーを のみながら、しんぶんを よみます。",
+              "translation": "Mỗi sáng tôi vừa uống cà phê vừa đọc báo."
+            },
+            {
+              "id": "MOCK2-G1-12",
+              "sentence": "やまださんは いま へやで ねて （　　）。",
+              "choices": [
+                "あります",
+                "います",
+                "おきます",
+                "みます"
+              ],
+              "answer": "います",
+              "explanation": "Vて います: đang ~ (hành động đang diễn ra).",
+              "fullSentence": "やまださんは いま へやで ねて います。",
+              "translation": "Anh Yamada bây giờ đang ngủ trong phòng."
+            },
+            {
+              "id": "MOCK2-G1-13",
+              "sentence": "A「もう しゅくだいを しましたか。」\nB「いいえ、（　　）。」",
+              "choices": [
+                "もうです",
+                "まだ しました",
+                "まだです",
+                "もう しません"
+              ],
+              "answer": "まだです",
+              "explanation": "Trả lời phủ định cho もう〜ましたか: いいえ、まだです.",
+              "fullSentence": "いいえ、まだです。",
+              "translation": "A: Bạn làm bài tập chưa? — B: Chưa."
+            },
+            {
+              "id": "MOCK2-G1-14",
+              "sentence": "はやく げんきに （　　） ください。",
+              "choices": [
+                "なって",
+                "して",
+                "あって",
+                "いて"
+              ],
+              "answer": "なって",
+              "explanation": "げんきに なる = khỏe lại. Vて ください.",
+              "fullSentence": "はやく げんきに なって ください。",
+              "translation": "Mau khỏe lại nhé."
+            },
+            {
+              "id": "MOCK2-G1-15",
+              "sentence": "A「すみません。その しおを （　　）。」\nB「はい、どうぞ。」",
+              "choices": [
+                "とりましょう",
+                "とって ください",
+                "とりませんか",
+                "とりたいです"
+              ],
+              "answer": "とって ください",
+              "explanation": "Nhờ người khác lấy giúp: とって ください. B đáp はい、どうぞ (đưa cho).",
+              "fullSentence": "すみません。その しおを とって ください。",
+              "translation": "A: Xin lỗi, lấy giúp tôi lọ muối. — B: Đây ạ."
+            },
+            {
+              "id": "MOCK2-G1-16",
+              "sentence": "この みせは 日よう日（　　） やすみです。",
+              "choices": [
+                "を",
+                "で",
+                "は",
+                "へ"
+              ],
+              "answer": "は",
+              "explanation": "Chủ đề 'chủ nhật thì…' → は: 日よう日は やすみです.",
+              "fullSentence": "この みせは 日よう日は やすみです。",
+              "translation": "Cửa hàng này nghỉ vào chủ nhật."
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-G2",
+          "title": "もんだい2 · Sắp xếp câu ★ (文法)",
+          "icon": "⚙️",
+          "color": "#a78bfa",
+          "timeLimit": 5,
+          "instruction": "＿★＿ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Sắp xếp 4 mảnh thành câu đúng, rồi chọn mảnh nằm ở vị trí ★.",
+          "questions": [
+            {
+              "id": "MOCK2-G2-1",
+              "sentence": "これは ＿＿ ＿＿ ＿★＿ ＿＿ です。",
+              "choices": [
+                "とけい",
+                "たんじょうびに",
+                "ははが",
+                "かった"
+              ],
+              "answer": "かった",
+              "explanation": "Thứ tự đúng: たんじょうびに → ははが → かった → とけい (★ là mảnh thứ 3: 「かった」). かった đứng ngay trước とけい để bổ nghĩa. Đổi chỗ たんじょうびに/ははが thì ★ vẫn là かった.",
+              "fullSentence": "これは たんじょうびに ははが かった とけいです。",
+              "translation": "Đây là chiếc đồng hồ mẹ mua vào dịp sinh nhật.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-G2-2",
+              "sentence": "わたしは ＿＿ ＿＿ ＿★＿ ＿＿ に すんで います。",
+              "choices": [
+                "ある",
+                "アパート",
+                "まえに",
+                "えきの"
+              ],
+              "answer": "ある",
+              "explanation": "Thứ tự đúng: えきの → まえに → ある → アパート (★ là mảnh thứ 3: 「ある」). えきの まえに ある (ở trước ga) bổ nghĩa cho アパート.",
+              "fullSentence": "わたしは えきの まえに ある アパートに すんで います。",
+              "translation": "Tôi sống ở căn hộ ở trước nhà ga.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-G2-3",
+              "sentence": "A「＿＿ ＿＿ ＿★＿ ＿＿ か。」\nB「6じに おきます。」",
+              "choices": [
+                "なんじ",
+                "に",
+                "おきます",
+                "まいあさ"
+              ],
+              "answer": "に",
+              "explanation": "Thứ tự đúng: まいあさ → なんじ → に → おきます (★ là mảnh thứ 3: 「に」).",
+              "fullSentence": "まいあさ なんじに おきますか。",
+              "translation": "A: Mỗi sáng bạn dậy lúc mấy giờ? — B: Tôi dậy lúc 6 giờ.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-G2-4",
+              "sentence": "＿＿ ＿＿ ＿★＿ ＿＿ いきます。",
+              "choices": [
+                "あそびに",
+                "しゅくだいを",
+                "から",
+                "して"
+              ],
+              "answer": "から",
+              "explanation": "Thứ tự đúng: しゅくだいを → して → から → あそびに (★ là mảnh thứ 3: 「から」). Vて + から (sau khi), あそびに いきます (đi chơi).",
+              "fullSentence": "しゅくだいを してから あそびに いきます。",
+              "translation": "Tôi làm bài tập xong rồi đi chơi.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK2-G2-5",
+              "sentence": "この ＿＿ ＿★＿ ＿＿ ＿＿ ですか。",
+              "choices": [
+                "いくら",
+                "かばんと",
+                "ぜんぶで",
+                "くつは"
+              ],
+              "answer": "くつは",
+              "explanation": "Thứ tự đúng: かばんと → くつは → ぜんぶで → いくら (★ là mảnh thứ 2: 「くつは」). この phải đi liền danh từ: この かばんと くつは…",
+              "fullSentence": "この かばんと くつは ぜんぶで いくらですか。",
+              "translation": "Cái cặp này và đôi giày tổng cộng bao nhiêu tiền?",
+              "noSpeak": true
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-G3",
+          "title": "もんだい3 · Điền vào đoạn văn (文法)",
+          "icon": "⚙️",
+          "color": "#a78bfa",
+          "timeLimit": 6,
+          "instruction": "［１］から［５］に 何を 入れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc cả đoạn văn, chọn từ / cụm từ phù hợp cho từng chỗ trống ［１］〜［５］.",
+          "passages": [
+            {
+              "id": "MOCK2-G3-P1",
+              "title": "わたしの すきな ところ",
+              "text": "　わたしは うちの ［１］ こうえんが すきです。うちから あるいて 5ふんぐらいです。こうえんには おおきい いけが あって、さかなが たくさん います。\n　はるは さくらが とても きれいです。たくさんの ひとが さくらを みに きます。わたし［２］ まいとし かぞくと いっしょに いきます。\n　なつは あついですが、こうえんの なかは 木が おおいですから、すこし すずしいです。わたしは よく 木の したで ほんを ［３］。\n　［４］、さいきん こうえんの まえの みちに くるまが おおく なりました。すこし うるさく なりましたが、わたしは いまも この こうえんが すきです。みなさんも こんど ［５］。",
+              "translation": "Tôi thích công viên gần nhà. Đi bộ từ nhà khoảng 5 phút. Trong công viên có cái hồ lớn, nhiều cá. Mùa xuân hoa anh đào rất đẹp. Nhiều người đến ngắm hoa. Tôi cũng năm nào cũng đi cùng gia đình. Mùa hè nóng nhưng trong công viên nhiều cây nên hơi mát. Tôi hay đọc sách dưới gốc cây. Nhưng gần đây đường trước công viên nhiều xe hơn. Hơi ồn hơn, nhưng đến giờ tôi vẫn thích công viên này. Lần tới các bạn cũng hãy đến nhé.",
+              "questions": [
+                {
+                  "id": "MOCK2-G3-1",
+                  "question": "［１］に 入る ものは どれですか。",
+                  "choices": [
+                    "ちかくに",
+                    "ちかい",
+                    "ちかくの",
+                    "ちかくで"
+                  ],
+                  "answer": "ちかくの",
+                  "explanation": "Danh từ + の + danh từ: うちの ちかくの こうえん (công viên gần nhà)."
+                },
+                {
+                  "id": "MOCK2-G3-2",
+                  "question": "［２］に 入る ものは どれですか。",
+                  "choices": [
+                    "を",
+                    "も",
+                    "に",
+                    "が"
+                  ],
+                  "answer": "も",
+                  "explanation": "Nhiều người đến ngắm hoa; 'tôi CŨNG' đi → も."
+                },
+                {
+                  "id": "MOCK2-G3-3",
+                  "question": "［３］に 入る ものは どれですか。",
+                  "choices": [
+                    "よんで います",
+                    "よんで ください",
+                    "よみましょう",
+                    "よみませんか"
+                  ],
+                  "answer": "よんで います",
+                  "explanation": "よく + Vて います: thói quen thường làm."
+                },
+                {
+                  "id": "MOCK2-G3-4",
+                  "question": "［４］に 入る ものは どれですか。",
+                  "choices": [
+                    "それから",
+                    "だから",
+                    "そして",
+                    "でも"
+                  ],
+                  "answer": "でも",
+                  "explanation": "Đoạn trước khen công viên, đoạn sau nói điểm không tốt (nhiều xe, ồn) → でも (nhưng)."
+                },
+                {
+                  "id": "MOCK2-G3-5",
+                  "question": "［５］に 入る ものは どれですか。",
+                  "choices": [
+                    "きました",
+                    "いきません",
+                    "きて ください",
+                    "きて いました"
+                  ],
+                  "answer": "きて ください",
+                  "explanation": "Lời mời người đọc ở cuối bài: みなさんも こんど きて ください."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-R4",
+          "title": "もんだい4 · Đoạn văn ngắn (読解)",
+          "icon": "📰",
+          "color": "#34d399",
+          "timeLimit": 8,
+          "instruction": "つぎの （1）から （3）の ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc 3 đoạn văn ngắn (khoảng 80 chữ), mỗi đoạn trả lời 1 câu hỏi.",
+          "passages": [
+            {
+              "id": "MOCK2-R4-P1",
+              "title": "（1）",
+              "text": "（がっこうの けいじばんに この おしらせが あります。）\n\nがくせいの みなさんへ\n　あしたの テストは 9じからです。8じ50ぷんまでに きょうしつに きて ください。えんぴつと けしゴムを もって きて ください。じしょは つかっては いけません。",
+              "translation": "Gửi các bạn sinh viên: Bài kiểm tra ngày mai bắt đầu lúc 9 giờ. Hãy có mặt ở lớp trước 8 giờ 50. Hãy mang bút chì và cục tẩy. Không được dùng từ điển.",
+              "questions": [
+                {
+                  "id": "MOCK2-R4-1",
+                  "question": "テストの とき、つかっては いけない ものは どれですか。",
+                  "choices": [
+                    "えんぴつ",
+                    "じしょ",
+                    "けしゴム",
+                    "とけい"
+                  ],
+                  "answer": "じしょ",
+                  "explanation": "じしょは つかっては いけません = không được dùng từ điển."
+                }
+              ]
+            },
+            {
+              "id": "MOCK2-R4-P2",
+              "title": "（2）",
+              "text": "　わたしは まいにち 7じに おきます。でも、きょうは にちようびですから、9じに おきました。それから、あさごはんを たべないで、こうえんへ さんぽに いきました。うちへ かえって きてから、10じはんに あさごはんを たべました。",
+              "translation": "Mỗi ngày tôi dậy lúc 7 giờ. Nhưng hôm nay là chủ nhật nên tôi dậy lúc 9 giờ. Sau đó tôi không ăn sáng mà đi dạo công viên. Về nhà xong, 10 rưỡi tôi mới ăn sáng.",
+              "questions": [
+                {
+                  "id": "MOCK2-R4-2",
+                  "question": "きょう この ひとは どう しましたか。",
+                  "choices": [
+                    "7じに おきて、さんぽに いきました。",
+                    "9じに おきて、すぐ あさごはんを たべました。",
+                    "あさごはんを たべてから、さんぽに いきました。",
+                    "さんぽの あとで、あさごはんを たべました。"
+                  ],
+                  "answer": "さんぽの あとで、あさごはんを たべました。",
+                  "explanation": "Dậy 9 giờ → đi dạo (chưa ăn sáng: たべないで) → về nhà ăn sáng lúc 10 rưỡi."
+                }
+              ]
+            },
+            {
+              "id": "MOCK2-R4-P3",
+              "title": "（3）",
+              "text": "キムさん\n　あしたの パーティーの ことですが、わたしの うちは ちょっと せまいですから、えきの まえの レストラン「さくら」で しましょう。じかんは 6じからです。のみものは わたしが かいますから、キムさんは ケーキを おねがいします。\n　　　　　　　　　　　　　　　　　ゆみ",
+              "translation": "Gửi Kim: Về bữa tiệc ngày mai, nhà mình hơi chật nên tổ chức ở nhà hàng 'Sakura' trước ga nhé. Bắt đầu từ 6 giờ. Đồ uống mình mua, Kim lo bánh kem nhé. — Yumi",
+              "questions": [
+                {
+                  "id": "MOCK2-R4-3",
+                  "question": "キムさんは あした なにを しますか。",
+                  "choices": [
+                    "ケーキを かって、レストランへ いきます。",
+                    "のみものを かって、ゆみさんの うちへ いきます。",
+                    "ケーキを かって、ゆみさんの うちへ いきます。",
+                    "のみものを かって、レストランへ いきます。"
+                  ],
+                  "answer": "ケーキを かって、レストランへ いきます。",
+                  "explanation": "Tiệc ở nhà hàng (không phải nhà Yumi); đồ uống Yumi mua, Kim lo bánh kem."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-R5",
+          "title": "もんだい5 · Đoạn văn vừa (読解)",
+          "icon": "📰",
+          "color": "#34d399",
+          "timeLimit": 10,
+          "instruction": "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc một đoạn văn dài hơn (khoảng 250 chữ) và trả lời 2 câu hỏi.",
+          "passages": [
+            {
+              "id": "MOCK2-R5-P1",
+              "title": "わたしの しごと",
+              "text": "　わたしは ホテルで はたらいて います。しごとは あさ 7じから ごご 4じまでです。ホテルには いろいろな くにの ひとが きますから、えいごや ちゅうごくごを つかいます。\n　しごとは いそがしいですが、とても おもしろいです。きのう、フランスから きた おきゃくさんが「ちかくに おいしい すしの みせは ありますか。」と ききました。わたしは ホテルの ちかくの みせを おしえました。きょう、その おきゃくさんが「すしは とても おいしかったです。ありがとう。」と いいました。わたしは とても うれしかったです。\n　らいねんは フランスごも べんきょうしたいです。",
+              "translation": "Tôi làm việc ở khách sạn, từ 7 giờ sáng đến 4 giờ chiều. Khách từ nhiều nước đến nên tôi dùng tiếng Anh, tiếng Trung. Công việc bận nhưng rất thú vị. Hôm qua một vị khách từ Pháp hỏi: 'Gần đây có quán sushi ngon không?'. Tôi đã chỉ quán gần khách sạn. Hôm nay vị khách đó nói: 'Sushi rất ngon. Cảm ơn.' Tôi rất vui. Năm sau tôi muốn học cả tiếng Pháp.",
+              "questions": [
+                {
+                  "id": "MOCK2-R5-1",
+                  "question": "この ひとは しごとで なにごを つかいますか。",
+                  "choices": [
+                    "フランスご",
+                    "えいごと ちゅうごくご",
+                    "えいごと フランスご",
+                    "ちゅうごくごだけ"
+                  ],
+                  "answer": "えいごと ちゅうごくご",
+                  "explanation": "えいごや ちゅうごくごを つかいます. Tiếng Pháp là thứ muốn học năm sau (chưa dùng)."
+                },
+                {
+                  "id": "MOCK2-R5-2",
+                  "question": "この ひとは どうして うれしかったですか。",
+                  "choices": [
+                    "フランスへ いったから",
+                    "すしを たべたから",
+                    "しごとが はやく おわったから",
+                    "おきゃくさんが ありがとうと いったから"
+                  ],
+                  "answer": "おきゃくさんが ありがとうと いったから",
+                  "explanation": "Vị khách quay lại cảm ơn vì quán sushi ngon → người viết vui."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-R6",
+          "title": "もんだい6 · Tìm thông tin (読解)",
+          "icon": "📰",
+          "color": "#34d399",
+          "timeLimit": 9,
+          "instruction": "つぎの おしらせを 見て、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc thông báo / bảng giá / lịch, tìm đúng thông tin câu hỏi cần (dạng 情報検索).",
+          "passages": [
+            {
+              "id": "MOCK2-R6-P1",
+              "title": "レストラン「あおば」",
+              "text": "レストラン「あおば」　ランチメニュー（11:00〜14:00）\n\nA　サンドイッチ　　　　　　　　　　 650えん\nB　ハンバーグ（ごはん つき）　　　　 850えん\nC　さかな ていしょく\n　　（ごはん・みそしる つき）　　　　 900えん\nD　スパゲッティ（サラダ つき）　　　 950えん\n\n※ のみもの（コーヒー・こうちゃ）は ＋150えんです。",
+              "translation": "Nhà hàng Aoba — thực đơn trưa (11:00–14:00): A Bánh sandwich 650 yên. B Hamburger (kèm cơm) 850 yên. C Suất cá (kèm cơm, súp miso) 900 yên. D Mì Ý (kèm salad) 950 yên. ※ Đồ uống (cà phê, trà) thêm 150 yên.",
+              "questions": [
+                {
+                  "id": "MOCK2-R6-1",
+                  "question": "マイさんは ランチを たべます。ごはんが たべたいです。のみものも のみたいです。おかねは 1,000えん あります。マイさんは どれを たべますか。",
+                  "choices": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                  ],
+                  "answer": "B",
+                  "explanation": "Muốn có cơm → B hoặc C. Cộng thêm đồ uống 150 yên: B = 1,000 yên (vừa đủ), C = 1,050 yên (thiếu)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-L1",
+          "title": "もんだい1 · Hiểu yêu cầu (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 8,
+          "type": "listening",
+          "instruction": "はじめに しつもんを きいて ください。それから はなしを きいて、1から4の なかから いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Nghe câu hỏi trước, rồi nghe hội thoại: người đó sẽ LÀM GÌ / CHỌN GÌ. Chú ý chỗ người nói đổi ý.",
+          "questions": [
+            {
+              "id": "MOCK2-L1-1",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：かいしゃで おんなの ひとと おとこの ひとが はなして います。おとこの ひとは まず なにを しますか。",
+                "おんな：やまださん、この てがみを ゆうびんきょくへ だして きて ください。",
+                "おとこ：はい。いま すぐ いきますか。",
+                "おんな：その まえに、この メールを たなかさんに おくって ください。",
+                "おとこ：わかりました。",
+                "ナレーター：おとこの ひとは まず なにを しますか。"
+              ],
+              "question": "おとこの ひとは まず なにを しますか。",
+              "choices": [
+                "ゆうびんきょくへ いく",
+                "てがみを かく",
+                "メールを おくる",
+                "たなかさんに あう"
+              ],
+              "answer": "メールを おくる",
+              "explanation": "その まえに (trước đó) → gửi email cho anh Tanaka trước, rồi mới đi bưu điện.",
+              "translation": "Nữ: Anh Yamada, gửi giúp lá thư này ở bưu điện nhé. — Nam: Vâng, đi ngay bây giờ ạ? — Nữ: Trước đó, gửi email này cho anh Tanaka đã."
+            },
+            {
+              "id": "MOCK2-L1-2",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おとこの ひとは なにを かいますか。",
+                "おとこ：ははの たんじょうびに なにを あげましょうか。はなは どうですか。",
+                "おんな：はなは きょねん あげましたね。ことしは かばんは どうですか。",
+                "おとこ：かばんは たかいですから…。ハンカチに します。",
+                "ナレーター：おとこの ひとは なにを かいますか。"
+              ],
+              "question": "おとこの ひとは なにを かいますか。",
+              "choices": [
+                "ハンカチ",
+                "はな",
+                "かばん",
+                "ケーキ"
+              ],
+              "answer": "ハンカチ",
+              "explanation": "Hoa đã tặng năm ngoái, cặp thì đắt → chọn khăn tay (〜に します = quyết định chọn).",
+              "translation": "Nam: Sinh nhật mẹ tặng gì nhỉ? Hoa thì sao? — Nữ: Hoa năm ngoái tặng rồi. Năm nay tặng cặp thì sao? — Nam: Cặp đắt lắm… Tôi chọn khăn tay."
+            },
+            {
+              "id": "MOCK2-L1-3",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。ふたりは いつ えいがを みに いきますか。",
+                "おとこ：こんしゅうの どようびに えいがを みに いきませんか。",
+                "おんな：どようびは アルバイトが あります。にちようびは どうですか。",
+                "おとこ：にちようびは ちょっと…。らいしゅうの どようびは どうですか。",
+                "おんな：はい、だいじょうぶです。",
+                "ナレーター：ふたりは いつ えいがを みに いきますか。"
+              ],
+              "question": "ふたりは いつ えいがを みに いきますか。",
+              "choices": [
+                "らいしゅうの どようび",
+                "こんしゅうの どようび",
+                "こんしゅうの にちようび",
+                "らいしゅうの にちようび"
+              ],
+              "answer": "らいしゅうの どようび",
+              "explanation": "Thứ 7 tuần này nữ bận, chủ nhật nam bận → thứ 7 tuần sau.",
+              "translation": "Nam: Thứ 7 tuần này đi xem phim không? — Nữ: Thứ 7 tôi làm thêm. Chủ nhật thì sao? — Nam: Chủ nhật thì hơi… Thứ 7 tuần sau thì sao? — Nữ: Được."
+            },
+            {
+              "id": "MOCK2-L1-4",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：せんせいが はなして います。がくせいは なんページを ひらきますか。",
+                "せんせい：じゃ、きょうかしょを ひらいて ください。きょうは 30ページから…。あ、すみません、まちがえました。32ページからです。",
+                "ナレーター：がくせいは なんページを ひらきますか。"
+              ],
+              "question": "がくせいは なんページを ひらきますか。",
+              "choices": [
+                "30ページ",
+                "31ページ",
+                "32ページ",
+                "33ページ"
+              ],
+              "answer": "32ページ",
+              "explanation": "Giáo viên nói nhầm 30 rồi sửa (まちがえました) → trang 32.",
+              "translation": "Giáo viên: Nào, mở sách ra. Hôm nay từ trang 30… À xin lỗi, tôi nhầm. Từ trang 32."
+            },
+            {
+              "id": "MOCK2-L1-5",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：レストランで おとこの ひとと おんなの ひとが はなして います。おんなの ひとは なにを たべますか。",
+                "おとこ：なにに しますか。わたしは カレーに します。",
+                "おんな：わたしも カレーが すきですが、きのう たべましたから…。サンドイッチと サラダに します。",
+                "おとこ：のみものは？",
+                "おんな：きょうは いいです。",
+                "ナレーター：おんなの ひとは なにを たべますか。"
+              ],
+              "question": "おんなの ひとは なにを たべますか。",
+              "choices": [
+                "カレー",
+                "サンドイッチと のみもの",
+                "カレーと サラダ",
+                "サンドイッチと サラダ"
+              ],
+              "answer": "サンドイッチと サラダ",
+              "explanation": "Hôm qua ăn cà ri rồi → chọn sandwich và salad; đồ uống thì không (きょうは いいです = thôi, không cần).",
+              "translation": "Nam: Chị gọi gì? Tôi chọn cà ri. — Nữ: Tôi cũng thích cà ri nhưng hôm qua ăn rồi… Tôi lấy sandwich và salad. — Nam: Đồ uống? — Nữ: Hôm nay thôi."
+            },
+            {
+              "id": "MOCK2-L1-6",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おんなの ひとと おとこの ひとが はなして います。おんなの ひとは なんで くうこうへ いきますか。",
+                "おんな：あした くうこうへ いきます。タクシーで いくと、いくらぐらいですか。",
+                "おとこ：8,000えんぐらいです。バスなら 1,200えんですよ。でんしゃは えきから とおいですから、たいへんです。",
+                "おんな：そうですか。じゃあ、やすいのに します。",
+                "ナレーター：おんなの ひとは なんで くうこうへ いきますか。"
+              ],
+              "question": "おんなの ひとは なんで くうこうへ いきますか。",
+              "choices": [
+                "タクシー",
+                "でんしゃ",
+                "バス",
+                "くるま"
+              ],
+              "answer": "バス",
+              "explanation": "Chọn cái rẻ (やすいの): xe buýt 1,200 yên rẻ hơn taxi 8,000 yên.",
+              "translation": "Nữ: Mai tôi ra sân bay. Đi taxi khoảng bao nhiêu? — Nam: Khoảng 8,000 yên. Xe buýt thì 1,200 yên. Tàu điện thì xa ga nên vất vả. — Nữ: Vậy tôi chọn cái rẻ."
+            },
+            {
+              "id": "MOCK2-L1-7",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おかあさんと おとこの こが はなして います。おとこの こは まず なにを しますか。",
+                "おかあさん：ひろし、へやの そうじは おわりましたか。",
+                "おとこのこ：まだです。いまから しゅくだいを します。",
+                "おかあさん：しゅくだいは あとで いいですから、さきに そうじを して ください。それから、いぬの さんぽも おねがいします。",
+                "おとこのこ：わかりました。",
+                "ナレーター：おとこの こは まず なにを しますか。"
+              ],
+              "question": "おとこの こは まず なにを しますか。",
+              "choices": [
+                "しゅくだいを する",
+                "へやの そうじを する",
+                "いぬの さんぽを する",
+                "かいものに いく"
+              ],
+              "answer": "へやの そうじを する",
+              "explanation": "さきに (trước) dọn phòng; bài tập để sau; dắt chó đi dạo là việc tiếp theo.",
+              "translation": "Mẹ: Hiroshi, dọn phòng xong chưa? — Con: Chưa ạ. Bây giờ con làm bài tập. — Mẹ: Bài tập để sau cũng được, dọn phòng trước đi. Sau đó dắt chó đi dạo nữa nhé."
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-L2",
+          "title": "もんだい2 · Nắm điểm chính (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 8,
+          "type": "listening",
+          "instruction": "はじめに しつもんを きいて ください。それから はなしを きいて、1から4の なかから いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Nghe câu hỏi trước, rồi bắt đúng thông tin được hỏi (số, giờ, lý do, người…). Coi chừng bẫy.",
+          "questions": [
+            {
+              "id": "MOCK2-L2-1",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おんなの ひとの へやは なんがいですか。",
+                "おとこ：すずきさんの へやは 3がいですか。",
+                "おんな：いいえ、3がいは ともだちの へやです。わたしの へやは その うえです。",
+                "ナレーター：おんなの ひとの へやは なんがいですか。"
+              ],
+              "question": "おんなの ひとの へやは なんがいですか。",
+              "choices": [
+                "2かい",
+                "3がい",
+                "4かい",
+                "5かい"
+              ],
+              "answer": "4かい",
+              "explanation": "Tầng 3 là phòng của bạn; phòng chị ấy ở trên đó (その うえ) → tầng 4.",
+              "translation": "Nam: Phòng chị Suzuki ở tầng 3 à? — Nữ: Không, tầng 3 là phòng bạn tôi. Phòng tôi ở tầng trên."
+            },
+            {
+              "id": "MOCK2-L2-2",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おとこの ひとは きのう なんじかん ねましたか。",
+                "おんな：げんきが ありませんね。",
+                "おとこ：ええ、きのうは しごとが おそくまで ありましたから、2じに ねました。けさは 6じに おきました。",
+                "ナレーター：おとこの ひとは きのう なんじかん ねましたか。"
+              ],
+              "question": "おとこの ひとは きのう なんじかん ねましたか。",
+              "choices": [
+                "2じかん",
+                "4じかん",
+                "6じかん",
+                "8じかん"
+              ],
+              "answer": "4じかん",
+              "explanation": "Ngủ lúc 2 giờ, dậy lúc 6 giờ → 4 tiếng. Câu hỏi buộc phải tính.",
+              "translation": "Nữ: Trông anh mệt nhỉ. — Nam: Ừ, hôm qua làm việc đến khuya nên 2 giờ mới ngủ. Sáng nay 6 giờ đã dậy."
+            },
+            {
+              "id": "MOCK2-L2-3",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おんなの ひとが はなして います。おんなの ひとは いま なにで がっこうへ きますか。",
+                "おんな：わたしの うちは がっこうから とおいです。まえは バスで きて いましたが、いまは じてんしゃで えきまで いって、でんしゃで きます。",
+                "ナレーター：おんなの ひとは いま なにで がっこうへ きますか。"
+              ],
+              "question": "おんなの ひとは いま なにで がっこうへ きますか。",
+              "choices": [
+                "じてんしゃと でんしゃ",
+                "バス",
+                "じてんしゃだけ",
+                "バスと でんしゃ"
+              ],
+              "answer": "じてんしゃと でんしゃ",
+              "explanation": "まえは (trước đây) xe buýt; いまは (bây giờ) xe đạp ra ga + tàu điện.",
+              "translation": "Nữ: Nhà tôi xa trường. Trước đây tôi đi xe buýt, nhưng bây giờ đạp xe ra ga rồi đi tàu điện."
+            },
+            {
+              "id": "MOCK2-L2-4",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おとこの ひとの かぞくは なんにんですか。",
+                "おんな：たなかさんは なんにん かぞくですか。",
+                "おとこ：ちちと ははと あねと わたしです。あ、それから いもうとも います。",
+                "ナレーター：おとこの ひとの かぞくは なんにんですか。"
+              ],
+              "question": "おとこの ひとの かぞくは なんにんですか。",
+              "choices": [
+                "3にん",
+                "4にん",
+                "5にん",
+                "6にん"
+              ],
+              "answer": "5にん",
+              "explanation": "Bố, mẹ, chị, tôi = 4, thêm em gái (いもうとも) = 5 người.",
+              "translation": "Nữ: Nhà anh Tanaka có mấy người? — Nam: Bố, mẹ, chị gái và tôi. À, còn có em gái nữa."
+            },
+            {
+              "id": "MOCK2-L2-5",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おんなの ひとは なにが いちばん たのしかったですか。",
+                "おとこ：きょうとりょこうは どうでしたか。",
+                "おんな：おてらも きれいでした。たべものも おいしかったです。でも、いちばん たのしかったのは きものを きて あるいた ことです。",
+                "ナレーター：おんなの ひとは なにが いちばん たのしかったですか。"
+              ],
+              "question": "おんなの ひとは なにが いちばん たのしかったですか。",
+              "choices": [
+                "おてらを みた こと",
+                "たべものを たべた こと",
+                "しゃしんを とった こと",
+                "きものを きて あるいた こと"
+              ],
+              "answer": "きものを きて あるいた こと",
+              "explanation": "でも + いちばん → vui nhất là mặc kimono đi dạo.",
+              "translation": "Nam: Chuyến đi Kyoto thế nào? — Nữ: Chùa đẹp, đồ ăn cũng ngon. Nhưng vui nhất là mặc kimono đi dạo."
+            },
+            {
+              "id": "MOCK2-L2-6",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：みせで おんなの ひとと みせの ひとが はなして います。おんなの ひとは どの セーターを かいますか。",
+                "おんな：その あかい セーターを みせて ください。",
+                "みせのひと：はい、どうぞ。",
+                "おんな：ちょっと おおきいですね。もう すこし ちいさいのは ありますか。",
+                "みせのひと：あかは これだけです。しろと くろなら ちいさいのが あります。",
+                "おんな：じゃあ、しろいのを ください。",
+                "ナレーター：おんなの ひとは どの セーターを かいますか。"
+              ],
+              "question": "おんなの ひとは どの セーターを かいますか。",
+              "choices": [
+                "おおきい あかい セーター",
+                "ちいさい あかい セーター",
+                "ちいさい くろい セーター",
+                "ちいさい しろい セーター"
+              ],
+              "answer": "ちいさい しろい セーター",
+              "explanation": "Màu đỏ chỉ có cỡ to; cỡ nhỏ có trắng và đen → chị ấy chọn trắng (しろいの).",
+              "translation": "Nữ: Cho tôi xem cái áo len đỏ. … Hơi to nhỉ. Có cái nhỏ hơn không? — NV: Màu đỏ chỉ có cái này. Trắng và đen thì có cỡ nhỏ. — Nữ: Vậy cho tôi cái trắng."
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-L3",
+          "title": "もんだい3 · Chọn câu nói (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 6,
+          "type": "listening",
+          "instruction": "ばめんの せつめいを きいて ください。その ひとは なんと いいますか。1から3の なかから いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Đề thật có tranh; ở đây tình huống được mô tả bằng lời. Chọn câu nói phù hợp.",
+          "questions": [
+            {
+              "id": "MOCK2-L3-1",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：ごはんを たべる まえです。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "いただきます。",
+                "ごちそうさまでした。",
+                "おやすみなさい。"
+              ],
+              "answer": "いただきます。",
+              "explanation": "Trước khi ăn: いただきます. Ăn xong: ごちそうさまでした.",
+              "translation": "Trước khi ăn cơm. Bạn nói gì?"
+            },
+            {
+              "id": "MOCK2-L3-2",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：ともだちが かぜを ひきました。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "おだいじに。",
+                "おめでとう。",
+                "おかえりなさい。"
+              ],
+              "answer": "おだいじに。",
+              "explanation": "Người khác bị ốm: おだいじに (giữ gìn sức khỏe nhé).",
+              "translation": "Bạn của bạn bị cảm. Bạn nói gì?"
+            },
+            {
+              "id": "MOCK2-L3-3",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：みせで、たなの うえの かばんが みたいです。みせの ひとに なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "あの かばんを みましょう。",
+                "あの かばんを みせて ください。",
+                "あの かばんを みて います。"
+              ],
+              "answer": "あの かばんを みせて ください。",
+              "explanation": "Nhờ cho xem: みせて ください (みせる = cho xem).",
+              "translation": "Ở cửa hàng, bạn muốn xem cái cặp trên kệ. Bạn nói gì với nhân viên?"
+            },
+            {
+              "id": "MOCK2-L3-4",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：あさ、うちを でます。かぞくに なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "ただいま。",
+                "いってらっしゃい。",
+                "いってきます。"
+              ],
+              "answer": "いってきます。",
+              "explanation": "Người đi ra khỏi nhà nói いってきます; người ở nhà đáp いってらっしゃい.",
+              "translation": "Buổi sáng bạn ra khỏi nhà. Bạn nói gì với gia đình?"
+            },
+            {
+              "id": "MOCK2-L3-5",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：ともだちと いっしょに えいがを みたいです。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "あした えいがを みましたか。",
+                "あした いっしょに えいがを みませんか。",
+                "あした えいがを みて いますか。"
+              ],
+              "answer": "あした いっしょに えいがを みませんか。",
+              "explanation": "Rủ rê: いっしょに 〜ませんか.",
+              "translation": "Bạn muốn xem phim cùng bạn. Bạn nói gì?"
+            }
+          ]
+        },
+        {
+          "id": "MOCK2-L4",
+          "title": "もんだい4 · Phản xạ đáp lời (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 8,
+          "type": "listening",
+          "instruction": "えなどが ありません。ぶんを きいて、1から3の なかから いちばん いい へんじを ひとつ えらんで ください。",
+          "instructionVi": "Nghe một câu ngắn, chọn câu đáp lại tự nhiên nhất.",
+          "questions": [
+            {
+              "id": "MOCK2-L4-1",
+              "kind": "即時応答",
+              "script": [
+                "おんな：はじめまして。どうぞ よろしく。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "こちらこそ、よろしく おねがいします。",
+                "いいえ、けっこうです。",
+                "どういたしまして。"
+              ],
+              "answer": "こちらこそ、よろしく おねがいします。",
+              "explanation": "Đáp lại lời chào làm quen: こちらこそ (chính tôi mới phải) よろしく.",
+              "translation": "Nữ: Rất vui được gặp. Mong được giúp đỡ."
+            },
+            {
+              "id": "MOCK2-L4-2",
+              "kind": "即時応答",
+              "script": [
+                "おとこ：ここで たばこを すっても いいですか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "すみません、ここは ちょっと…。",
+                "はい、すいませんでした。",
+                "いいえ、すいます。"
+              ],
+              "answer": "すみません、ここは ちょっと…。",
+              "explanation": "Từ chối khéo: すみません、ちょっと… (ở đây thì hơi…).",
+              "translation": "Nam: Tôi hút thuốc ở đây có được không?"
+            },
+            {
+              "id": "MOCK2-L4-3",
+              "kind": "即時応答",
+              "script": [
+                "おんな：おさきに しつれいします。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "いってらっしゃい。",
+                "おつかれさまでした。",
+                "いらっしゃいませ。"
+              ],
+              "answer": "おつかれさまでした。",
+              "explanation": "Đồng nghiệp về trước (おさきに しつれいします) → đáp おつかれさまでした.",
+              "translation": "Nữ: Tôi xin phép về trước."
+            },
+            {
+              "id": "MOCK2-L4-4",
+              "kind": "即時応答",
+              "script": [
+                "おとこ：この ペン、だれのですか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "ペンです。",
+                "あそこです。",
+                "わたしのです。"
+              ],
+              "answer": "わたしのです。",
+              "explanation": "だれの (của ai) → わたしのです (của tôi).",
+              "translation": "Nam: Cây bút này của ai vậy?"
+            },
+            {
+              "id": "MOCK2-L4-5",
+              "kind": "即時応答",
+              "script": [
+                "おんな：どんな スポーツが すきですか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "はい、すきです。",
+                "サッカーが すきです。",
+                "スポーツを します。"
+              ],
+              "answer": "サッカーが すきです。",
+              "explanation": "Câu hỏi どんな (loại nào) → phải nêu tên môn thể thao.",
+              "translation": "Nữ: Bạn thích môn thể thao nào?"
+            },
+            {
+              "id": "MOCK2-L4-6",
+              "kind": "即時応答",
+              "script": [
+                "おとこ：おそく なって、すみません。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "はい、おそいです。",
+                "いいえ、はやく ありません。",
+                "いいえ、だいじょうぶですよ。"
+              ],
+              "answer": "いいえ、だいじょうぶですよ。",
+              "explanation": "Người khác xin lỗi vì đến muộn → いいえ、だいじょうぶです (không sao).",
+              "translation": "Nam: Xin lỗi vì tôi đến muộn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MOCK3",
+      "short": "Chuẩn 3",
+      "title": "Đề thi thử chuẩn format JLPT N5 — Đề 3",
+      "sections": [
+        {
+          "id": "MOCK3-V1",
+          "title": "もんだい1 · Đọc kanji (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 8,
+          "instruction": "＿＿＿の ことばは ひらがなで どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn cách đọc (hiragana) đúng của từ được gạch chân.",
+          "questions": [
+            {
+              "id": "MOCK3-V1-1",
+              "question": "こんしゅうの 金よう日に テストが あります。",
+              "underline": "金よう日",
+              "choices": [
+                "きんようび",
+                "かようび",
+                "もくようび",
+                "どようび"
+              ],
+              "answer": "きんようび",
+              "explanation": "金よう日(きんようび)=thứ sáu. 火=か (thứ 3), 木=もく (thứ 5), 土=ど (thứ 7).",
+              "translation": "Thứ sáu tuần này có bài kiểm tra.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-2",
+              "question": "りんごを 八つ かいました。",
+              "underline": "八つ",
+              "choices": [
+                "はっつ",
+                "やっつ",
+                "やつ",
+                "はちつ"
+              ],
+              "answer": "やっつ",
+              "explanation": "八つ(やっつ)=8 cái. Có っ nhỏ.",
+              "translation": "Tôi đã mua 8 quả táo.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-3",
+              "question": "あの 人は せんせいです。",
+              "underline": "人",
+              "choices": [
+                "じん",
+                "にん",
+                "ひと",
+                "びと"
+              ],
+              "answer": "ひと",
+              "explanation": "人 đứng một mình đọc ひと. じん (日本人), にん (三人) là âm khi ghép.",
+              "translation": "Người kia là giáo viên.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-4",
+              "question": "わたしの 母は りょうりが じょうずです。",
+              "underline": "母",
+              "choices": [
+                "ちち",
+                "あね",
+                "はわ",
+                "はは"
+              ],
+              "answer": "はは",
+              "explanation": "母(はは)=mẹ (của mình). Khi nói mẹ người khác: おかあさん.",
+              "translation": "Mẹ tôi nấu ăn giỏi.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-5",
+              "question": "ドアの 前に いぬが います。",
+              "underline": "前",
+              "choices": [
+                "まえ",
+                "うしろ",
+                "よこ",
+                "となり"
+              ],
+              "answer": "まえ",
+              "explanation": "前(まえ)=phía trước. 後ろ=うしろ phía sau.",
+              "translation": "Trước cửa có con chó.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-6",
+              "question": "この みちを 左に まがって ください。",
+              "underline": "左",
+              "choices": [
+                "みぎ",
+                "ひたり",
+                "ひだい",
+                "ひだり"
+              ],
+              "answer": "ひだり",
+              "explanation": "左(ひだり)=bên trái. Không phải ひたり (thiếu dấu đục).",
+              "translation": "Hãy rẽ trái ở con đường này.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-7",
+              "question": "毎日 にほんごを べんきょうします。",
+              "underline": "毎日",
+              "choices": [
+                "まいひ",
+                "まいにち",
+                "まいび",
+                "まえにち"
+              ],
+              "answer": "まいにち",
+              "explanation": "毎日(まいにち)=mỗi ngày. 毎朝=まいあさ, 毎晩=まいばん.",
+              "translation": "Mỗi ngày tôi học tiếng Nhật.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-8",
+              "question": "この 電車は きょうとへ いきます。",
+              "underline": "電車",
+              "choices": [
+                "でんき",
+                "てんしゃ",
+                "でんしゃ",
+                "でんしや"
+              ],
+              "answer": "でんしゃ",
+              "explanation": "電車(でんしゃ)=tàu điện. 電気(でんき)=điện.",
+              "translation": "Tàu điện này đi Kyoto.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-9",
+              "question": "ちちは まいあさ 新聞を よみます。",
+              "underline": "新聞",
+              "choices": [
+                "しんぶん",
+                "しんもん",
+                "しんぷん",
+                "じんぶん"
+              ],
+              "answer": "しんぶん",
+              "explanation": "新聞(しんぶん)=báo.",
+              "translation": "Bố tôi đọc báo mỗi sáng.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-10",
+              "question": "こうえんで 子どもが あそんで います。",
+              "underline": "子ども",
+              "choices": [
+                "ことも",
+                "こうども",
+                "こども",
+                "しども"
+              ],
+              "answer": "こども",
+              "explanation": "子ども(こども)=trẻ em.",
+              "translation": "Bọn trẻ đang chơi ở công viên.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-11",
+              "question": "この みせは 何時までですか。",
+              "underline": "何時",
+              "choices": [
+                "なにじ",
+                "いつ",
+                "なんどき",
+                "なんじ"
+              ],
+              "answer": "なんじ",
+              "explanation": "何時(なんじ)=mấy giờ. 何 trước đơn vị đếm đọc なん.",
+              "translation": "Cửa hàng này mở đến mấy giờ?",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-V1-12",
+              "question": "まどの 外を みて ください。",
+              "underline": "外",
+              "choices": [
+                "なか",
+                "そと",
+                "うち",
+                "がい"
+              ],
+              "answer": "そと",
+              "explanation": "外(そと)=bên ngoài. がい là âm On (外国=がいこく).",
+              "translation": "Hãy nhìn ra ngoài cửa sổ.",
+              "noSpeak": true
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-V2",
+          "title": "もんだい2 · Cách viết (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 5,
+          "instruction": "＿＿＿の ことばは どう かきますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn cách viết đúng (kanji hoặc katakana) của từ được gạch chân.",
+          "questions": [
+            {
+              "id": "MOCK3-V2-1",
+              "question": "わたしは まいにち じゅーすを のみます。",
+              "underline": "じゅーす",
+              "choices": [
+                "ジェース",
+                "ジュース",
+                "シュース",
+                "ジューヌ"
+              ],
+              "answer": "ジュース",
+              "explanation": "ジュース: ジュ (ュ nhỏ) + trường âm ー + ス.",
+              "translation": "Mỗi ngày tôi uống nước ép."
+            },
+            {
+              "id": "MOCK3-V2-2",
+              "question": "かぜで みみが いたいです。",
+              "underline": "みみ",
+              "choices": [
+                "耳",
+                "目",
+                "自",
+                "口"
+              ],
+              "answer": "耳",
+              "explanation": "耳(みみ)=tai. 目=mắt, 口=miệng, 自 là bẫy hình giống 目.",
+              "translation": "Vì cảm nên tôi bị đau tai."
+            },
+            {
+              "id": "MOCK3-V2-3",
+              "question": "つくえの うえに ほんが あります。",
+              "underline": "うえ",
+              "choices": [
+                "土",
+                "止",
+                "下",
+                "上"
+              ],
+              "answer": "上",
+              "explanation": "上(うえ)=trên, 下(した)=dưới.",
+              "translation": "Trên bàn có quyển sách."
+            },
+            {
+              "id": "MOCK3-V2-4",
+              "question": "ちちは まいばん ほんを よみます。",
+              "underline": "よみます",
+              "choices": [
+                "続みます",
+                "説みます",
+                "読みます",
+                "語みます"
+              ],
+              "answer": "読みます",
+              "explanation": "読む(よむ)=đọc. Các chữ cùng bộ 言 là bẫy hình.",
+              "translation": "Tối nào bố tôi cũng đọc sách."
+            },
+            {
+              "id": "MOCK3-V2-5",
+              "question": "ともだちと ひるごはんを たべました。",
+              "underline": "たべました",
+              "choices": [
+                "良べました",
+                "食べました",
+                "飲べました",
+                "養べました"
+              ],
+              "answer": "食べました",
+              "explanation": "食べる(たべる)=ăn. 良 thiếu nét trên; 飲 là uống.",
+              "translation": "Tôi đã ăn trưa với bạn."
+            },
+            {
+              "id": "MOCK3-V2-6",
+              "question": "らいしゅうの げつようびに あいましょう。",
+              "underline": "げつようび",
+              "choices": [
+                "目よう日",
+                "円よう日",
+                "肉よう日",
+                "月よう日"
+              ],
+              "answer": "月よう日",
+              "explanation": "月よう日(げつようび)=thứ hai.",
+              "translation": "Gặp nhau vào thứ hai tuần sau nhé."
+            },
+            {
+              "id": "MOCK3-V2-7",
+              "question": "デパートで すかーとを かいました。",
+              "underline": "すかーと",
+              "choices": [
+                "スカード",
+                "ヌカート",
+                "スカート",
+                "スカーと"
+              ],
+              "answer": "スカート",
+              "explanation": "スカート=váy. ト không đục; ス khác ヌ.",
+              "translation": "Tôi đã mua váy ở trung tâm thương mại."
+            },
+            {
+              "id": "MOCK3-V2-8",
+              "question": "えきの にしがわに ぎんこうが あります。",
+              "underline": "にし",
+              "choices": [
+                "西",
+                "四",
+                "酉",
+                "東"
+              ],
+              "answer": "西",
+              "explanation": "西(にし)=phía tây. 四 (bốn) và 酉 là bẫy hình.",
+              "translation": "Phía tây nhà ga có ngân hàng."
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-V3",
+          "title": "もんだい3 · Chọn từ hợp ngữ cảnh (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 8,
+          "instruction": "（　　）に なにを いれますか。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn từ thích hợp nhất để điền vào chỗ trống.",
+          "questions": [
+            {
+              "id": "MOCK3-V3-1",
+              "sentence": "あめが ふって いますから、（　　） を もって いきましょう。",
+              "choices": [
+                "とけい",
+                "さいふ",
+                "かさ",
+                "ぼうし"
+              ],
+              "answer": "かさ",
+              "explanation": "Trời mưa → mang ô (かさ).",
+              "translation": "Trời đang mưa nên hãy mang ô theo."
+            },
+            {
+              "id": "MOCK3-V3-2",
+              "sentence": "この にもつは とても （　　） です。ひとりでは もてません。",
+              "choices": [
+                "かるい",
+                "おもい",
+                "ちいさい",
+                "やすい"
+              ],
+              "answer": "おもい",
+              "explanation": "Một mình không mang được → nặng (おもい).",
+              "translation": "Hành lý này rất nặng. Một mình không mang được."
+            },
+            {
+              "id": "MOCK3-V3-3",
+              "sentence": "えいがは 7じに （　　）、9じに おわります。",
+              "choices": [
+                "はじまって",
+                "はじめて",
+                "でて",
+                "あって"
+              ],
+              "answer": "はじまって",
+              "explanation": "Tự động từ: えいがが はじまる (phim bắt đầu) ↔ おわる. はじめる là tha động từ.",
+              "translation": "Phim bắt đầu lúc 7 giờ và kết thúc lúc 9 giờ."
+            },
+            {
+              "id": "MOCK3-V3-4",
+              "sentence": "わたしは まいあさ はを （　　）。",
+              "choices": [
+                "あらいます",
+                "あびます",
+                "きります",
+                "みがきます"
+              ],
+              "answer": "みがきます",
+              "explanation": "はを みがく=đánh răng.",
+              "translation": "Mỗi sáng tôi đánh răng."
+            },
+            {
+              "id": "MOCK3-V3-5",
+              "sentence": "くすりを （　　）、はやく ねて ください。",
+              "choices": [
+                "たべて",
+                "かんで",
+                "のんで",
+                "いれて"
+              ],
+              "answer": "のんで",
+              "explanation": "Uống thuốc tiếng Nhật dùng のむ: くすりを のむ.",
+              "translation": "Hãy uống thuốc rồi đi ngủ sớm."
+            },
+            {
+              "id": "MOCK3-V3-6",
+              "sentence": "この シャツは すこし （　　） ですから、もっと おおきいのを ください。",
+              "choices": [
+                "ながい",
+                "ひろい",
+                "あつい",
+                "ちいさい"
+              ],
+              "answer": "ちいさい",
+              "explanation": "Muốn cái to hơn → cái này hơi nhỏ (ちいさい).",
+              "translation": "Áo sơ mi này hơi nhỏ, cho tôi cái to hơn."
+            },
+            {
+              "id": "MOCK3-V3-7",
+              "sentence": "としょかんで ほんを 3（　　） かりました。",
+              "choices": [
+                "さつ",
+                "まい",
+                "ほん",
+                "こ"
+              ],
+              "answer": "さつ",
+              "explanation": "Sách, vở → đếm bằng さつ.",
+              "translation": "Tôi đã mượn 3 quyển sách ở thư viện."
+            },
+            {
+              "id": "MOCK3-V3-8",
+              "sentence": "おきゃくさんが きますから、へやを （　　） します。",
+              "choices": [
+                "せんたく",
+                "そうじ",
+                "りょうり",
+                "さんぽ"
+              ],
+              "answer": "そうじ",
+              "explanation": "Khách đến → dọn dẹp phòng: へやを そうじする.",
+              "translation": "Vì có khách đến nên tôi dọn phòng."
+            },
+            {
+              "id": "MOCK3-V3-9",
+              "sentence": "この みせは いつも ひとが おおくて、（　　） です。",
+              "choices": [
+                "しずか",
+                "ひま",
+                "にぎやか",
+                "べんり"
+              ],
+              "answer": "にぎやか",
+              "explanation": "Đông người → nhộn nhịp (にぎやか).",
+              "translation": "Cửa hàng này lúc nào cũng đông người, nhộn nhịp."
+            },
+            {
+              "id": "MOCK3-V3-10",
+              "sentence": "ゆうびんきょくで （　　） を かいました。",
+              "choices": [
+                "きっぷ",
+                "きって",
+                "くすり",
+                "やさい"
+              ],
+              "answer": "きって",
+              "explanation": "Bưu điện bán tem (きって). きっぷ = vé tàu (dễ nhầm!).",
+              "translation": "Tôi đã mua tem ở bưu điện."
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-V4",
+          "title": "もんだい4 · Câu đồng nghĩa (文字・語彙)",
+          "icon": "📖",
+          "color": "#22d3ee",
+          "timeLimit": 4,
+          "instruction": "＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。1・2・3・4から いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Chọn câu có nghĩa gần giống nhất với câu được gạch chân.",
+          "questions": [
+            {
+              "id": "MOCK3-V4-1",
+              "question": "この まちは にぎやかです。",
+              "underline": "この まちは にぎやかです。",
+              "choices": [
+                "この まちは しずかです。",
+                "この まちは ひとが すくないです。",
+                "この まちは きれいです。",
+                "この まちは ひとが おおいです。"
+              ],
+              "answer": "この まちは ひとが おおいです。",
+              "explanation": "にぎやか (nhộn nhịp) ≈ đông người."
+            },
+            {
+              "id": "MOCK3-V4-2",
+              "question": "あさって テストが あります。",
+              "underline": "あさって テストが あります。",
+              "choices": [
+                "あしたの つぎの ひに テストが あります。",
+                "あした テストが あります。",
+                "きのう テストが ありました。",
+                "らいしゅう テストが あります。"
+              ],
+              "answer": "あしたの つぎの ひに テストが あります。",
+              "explanation": "あさって (ngày kia) = ngày sau ngày mai."
+            },
+            {
+              "id": "MOCK3-V4-3",
+              "question": "わたしは この うたが きらいです。",
+              "underline": "わたしは この うたが きらいです。",
+              "choices": [
+                "わたしは この うたが じょうずではありません。",
+                "わたしは この うたが すきではありません。",
+                "わたしは この うたを よく うたいます。",
+                "わたしは この うたを しりません。"
+              ],
+              "answer": "わたしは この うたが すきではありません。",
+              "explanation": "きらい (ghét) = すきではない. Chú ý じょうずではない là 'không giỏi'."
+            },
+            {
+              "id": "MOCK3-V4-4",
+              "question": "やまださんは りょうしんと すんで います。",
+              "underline": "やまださんは りょうしんと すんで います。",
+              "choices": [
+                "やまださんは あにと あねと すんで います。",
+                "やまださんは そふと そぼと すんで います。",
+                "やまださんは おとうとと いもうとと すんで います。",
+                "やまださんは ちちと ははと すんで います。"
+              ],
+              "answer": "やまださんは ちちと ははと すんで います。",
+              "explanation": "りょうしん (bố mẹ, song thân) = bố và mẹ."
+            },
+            {
+              "id": "MOCK3-V4-5",
+              "question": "この へやは でんきが ついて いません。",
+              "underline": "この へやは でんきが ついて いません。",
+              "choices": [
+                "この へやは あかるいです。",
+                "この へやは さむいです。",
+                "この へやは くらいです。",
+                "この へやは ひろいです。"
+              ],
+              "answer": "この へやは くらいです。",
+              "explanation": "Đèn không bật → phòng tối (くらい)."
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-G1",
+          "title": "もんだい1 · Chọn ngữ pháp (文法)",
+          "icon": "⚙️",
+          "color": "#a78bfa",
+          "timeLimit": 12,
+          "instruction": "（　　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Chọn trợ từ / mẫu ngữ pháp / dạng từ đúng để điền vào chỗ trống.",
+          "questions": [
+            {
+              "id": "MOCK3-G1-1",
+              "sentence": "わたしは まいにち でんしゃ（　　） かいしゃへ いきます。",
+              "choices": [
+                "で",
+                "に",
+                "を",
+                "が"
+              ],
+              "answer": "で",
+              "explanation": "Phương tiện đi lại + で.",
+              "fullSentence": "わたしは まいにち でんしゃで かいしゃへ いきます。",
+              "translation": "Mỗi ngày tôi đi làm bằng tàu điện."
+            },
+            {
+              "id": "MOCK3-G1-2",
+              "sentence": "つくえの うえ（　　） ほんが あります。",
+              "choices": [
+                "に",
+                "で",
+                "を",
+                "へ"
+              ],
+              "answer": "に",
+              "explanation": "Nơi tồn tại (あります/います) + に.",
+              "fullSentence": "つくえの うえに ほんが あります。",
+              "translation": "Trên bàn có quyển sách."
+            },
+            {
+              "id": "MOCK3-G1-3",
+              "sentence": "きのう ともだち（　　） えいがを みました。",
+              "choices": [
+                "を",
+                "へ",
+                "が",
+                "と"
+              ],
+              "answer": "と",
+              "explanation": "Làm cùng ai: 人と.",
+              "fullSentence": "きのう ともだちと えいがを みました。",
+              "translation": "Hôm qua tôi xem phim cùng bạn."
+            },
+            {
+              "id": "MOCK3-G1-4",
+              "sentence": "わたしは いぬ（　　） ねこも すきです。",
+              "choices": [
+                "は",
+                "も",
+                "を",
+                "や"
+              ],
+              "answer": "も",
+              "explanation": "AもBも: cả A và B. Câu đã có ねこも → いぬも.",
+              "fullSentence": "わたしは いぬも ねこも すきです。",
+              "translation": "Tôi thích cả chó lẫn mèo."
+            },
+            {
+              "id": "MOCK3-G1-5",
+              "sentence": "うちから えきまで どのくらい （　　） か。",
+              "choices": [
+                "あります",
+                "します",
+                "かかります",
+                "います"
+              ],
+              "answer": "かかります",
+              "explanation": "Hỏi mất bao lâu: どのくらい かかりますか.",
+              "fullSentence": "うちから えきまで どのくらい かかりますか。",
+              "translation": "Từ nhà đến ga mất khoảng bao lâu?"
+            },
+            {
+              "id": "MOCK3-G1-6",
+              "sentence": "A「にほんの たべものの なかで （　　） が いちばん すきですか。」\nB「すしです。」",
+              "choices": [
+                "なに",
+                "だれ",
+                "どこ",
+                "いつ"
+              ],
+              "answer": "なに",
+              "explanation": "Hỏi món gì: なにが いちばん すきですか.",
+              "fullSentence": "にほんの たべものの なかで なにが いちばん すきですか。",
+              "translation": "A: Trong các món Nhật bạn thích món gì nhất? — B: Sushi."
+            },
+            {
+              "id": "MOCK3-G1-7",
+              "sentence": "やまださんは （　　）、あたまが いいです。",
+              "choices": [
+                "しんせつな",
+                "しんせつに",
+                "しんせつで",
+                "しんせつだ"
+              ],
+              "answer": "しんせつで",
+              "explanation": "Nối tính từ な: bỏ な + で → しんせつで (tốt bụng và…).",
+              "fullSentence": "やまださんは しんせつで、あたまが いいです。",
+              "translation": "Anh Yamada tốt bụng và thông minh."
+            },
+            {
+              "id": "MOCK3-G1-8",
+              "sentence": "きのうの パーティーは あまり （　　）。",
+              "choices": [
+                "たのしかったです",
+                "たのしくなかったです",
+                "たのしいです",
+                "たのしくて"
+              ],
+              "answer": "たのしくなかったです",
+              "explanation": "きのう (quá khứ) + あまり (phủ định) → たのしくなかったです.",
+              "fullSentence": "きのうの パーティーは あまり たのしくなかったです。",
+              "translation": "Bữa tiệc hôm qua không vui lắm."
+            },
+            {
+              "id": "MOCK3-G1-9",
+              "sentence": "こうえんへ さくらを （　　） に いきます。",
+              "choices": [
+                "みる",
+                "みて",
+                "みた",
+                "み"
+              ],
+              "answer": "み",
+              "explanation": "Vます(bỏ ます) + に いきます: đi để làm gì → みに いきます.",
+              "fullSentence": "こうえんへ さくらを みに いきます。",
+              "translation": "Tôi đi công viên ngắm hoa anh đào."
+            },
+            {
+              "id": "MOCK3-G1-10",
+              "sentence": "ここは びょういんですから、おおきい こえで （　　） ください。",
+              "choices": [
+                "はなして",
+                "はなす",
+                "はなさない",
+                "はなさないで"
+              ],
+              "answer": "はなさないで",
+              "explanation": "Bệnh viện → xin đừng nói to: Vないで ください.",
+              "fullSentence": "ここは びょういんですから、おおきい こえで はなさないで ください。",
+              "translation": "Đây là bệnh viện nên xin đừng nói to."
+            },
+            {
+              "id": "MOCK3-G1-11",
+              "sentence": "あには いま アメリカに （　　）。",
+              "choices": [
+                "すみます",
+                "すみました",
+                "すんで います",
+                "すんで ください"
+              ],
+              "answer": "すんで います",
+              "explanation": "Trạng thái đang sống ở đâu: すんで います.",
+              "fullSentence": "あには いま アメリカに すんで います。",
+              "translation": "Anh trai tôi hiện đang sống ở Mỹ."
+            },
+            {
+              "id": "MOCK3-G1-12",
+              "sentence": "ごはんを （　　） あとで、さらを あらいます。",
+              "choices": [
+                "たべる",
+                "たべた",
+                "たべて",
+                "たべ"
+              ],
+              "answer": "たべた",
+              "explanation": "Vた + あとで: sau khi ~.",
+              "fullSentence": "ごはんを たべた あとで、さらを あらいます。",
+              "translation": "Ăn cơm xong tôi rửa bát."
+            },
+            {
+              "id": "MOCK3-G1-13",
+              "sentence": "にほんごが すこし （　　） なりました。",
+              "choices": [
+                "じょうずに",
+                "じょうずな",
+                "じょうず",
+                "じょうずで"
+              ],
+              "answer": "じょうずに",
+              "explanation": "Tính từ な + に なる: trở nên ~.",
+              "fullSentence": "にほんごが すこし じょうずに なりました。",
+              "translation": "Tiếng Nhật của tôi đã giỏi lên một chút."
+            },
+            {
+              "id": "MOCK3-G1-14",
+              "sentence": "A「コーヒー、もう いっぱい いかがですか。」\nB「いいえ、（　　）。」",
+              "choices": [
+                "いただきます",
+                "おねがいします",
+                "どうぞ",
+                "けっこうです"
+              ],
+              "answer": "けっこうです",
+              "explanation": "Từ chối lịch sự: いいえ、けっこうです. いただきます/おねがいします là nhận lời.",
+              "fullSentence": "いいえ、けっこうです。",
+              "translation": "A: Thêm một tách cà phê nữa nhé? — B: Không, đủ rồi ạ."
+            },
+            {
+              "id": "MOCK3-G1-15",
+              "sentence": "すみません、この かんじの よみかたを （　　） ください。",
+              "choices": [
+                "おしえて",
+                "おしえ",
+                "おしえる",
+                "おしえた"
+              ],
+              "answer": "おしえて",
+              "explanation": "Vて ください: hãy ~ (nhờ vả).",
+              "fullSentence": "すみません、この かんじの よみかたを おしえて ください。",
+              "translation": "Xin lỗi, hãy chỉ tôi cách đọc chữ kanji này."
+            },
+            {
+              "id": "MOCK3-G1-16",
+              "sentence": "きのうは あたまが いたかった（　　）、はやく ねました。",
+              "choices": [
+                "が",
+                "けど",
+                "から",
+                "でも"
+              ],
+              "answer": "から",
+              "explanation": "Lý do → kết quả: いたかったから (vì đau).",
+              "fullSentence": "きのうは あたまが いたかったから、はやく ねました。",
+              "translation": "Hôm qua vì đau đầu nên tôi ngủ sớm."
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-G2",
+          "title": "もんだい2 · Sắp xếp câu ★ (文法)",
+          "icon": "⚙️",
+          "color": "#a78bfa",
+          "timeLimit": 5,
+          "instruction": "＿★＿ に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Sắp xếp 4 mảnh thành câu đúng, rồi chọn mảnh nằm ở vị trí ★.",
+          "questions": [
+            {
+              "id": "MOCK3-G2-1",
+              "sentence": "これは ＿＿ ＿＿ ＿★＿ ＿＿ です。",
+              "choices": [
+                "しゃしん",
+                "とった",
+                "で",
+                "きょうと"
+              ],
+              "answer": "とった",
+              "explanation": "Thứ tự đúng: きょうと → で → とった → しゃしん (★ là mảnh thứ 3: 「とった」). きょうとで とった (chụp ở Kyoto) bổ nghĩa cho しゃしん.",
+              "fullSentence": "これは きょうとで とった しゃしんです。",
+              "translation": "Đây là bức ảnh tôi chụp ở Kyoto.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-G2-2",
+              "sentence": "A「すみません、＿＿ ＿＿ ＿★＿ ＿＿ か。」\nB「あの しろい たてものです。」",
+              "choices": [
+                "です",
+                "どれ",
+                "ゆうびんきょく",
+                "は"
+              ],
+              "answer": "どれ",
+              "explanation": "Thứ tự đúng: ゆうびんきょく → は → どれ → です (★ là mảnh thứ 3: 「どれ」).",
+              "fullSentence": "すみません、ゆうびんきょくは どれですか。",
+              "translation": "A: Xin lỗi, bưu điện là tòa nhà nào? — B: Là tòa nhà màu trắng kia.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-G2-3",
+              "sentence": "この ＿＿ ＿★＿ ＿＿ ＿＿ ください。",
+              "choices": [
+                "きて",
+                "てがみを",
+                "だして",
+                "ゆうびんきょくで"
+              ],
+              "answer": "ゆうびんきょくで",
+              "explanation": "Thứ tự đúng: てがみを → ゆうびんきょくで → だして → きて (★ là mảnh thứ 2: 「ゆうびんきょくで」). この phải đi liền danh từ → てがみを đứng đầu. Vて きて ください = đi làm ~ rồi về.",
+              "fullSentence": "この てがみを ゆうびんきょくで だして きて ください。",
+              "translation": "Hãy đi gửi lá thư này ở bưu điện giúp tôi.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-G2-4",
+              "sentence": "あの ＿＿ ＿＿ ＿★＿ ＿＿ たなかさんです。",
+              "choices": [
+                "ひとが",
+                "かけて",
+                "いる",
+                "めがねを"
+              ],
+              "answer": "いる",
+              "explanation": "Thứ tự đúng: めがねを → かけて → いる → ひとが (★ là mảnh thứ 3: 「いる」). めがねを かけて いる (đang đeo kính) bổ nghĩa cho ひと.",
+              "fullSentence": "あの めがねを かけて いる ひとが たなかさんです。",
+              "translation": "Người đang đeo kính kia là anh Tanaka.",
+              "noSpeak": true
+            },
+            {
+              "id": "MOCK3-G2-5",
+              "sentence": "わたしは ＿＿ ＿★＿ ＿＿ ＿＿ が あります。",
+              "choices": [
+                "に",
+                "こと",
+                "ほっかいどう",
+                "いった"
+              ],
+              "answer": "に",
+              "explanation": "Thứ tự đúng: ほっかいどう → に → いった → こと (★ là mảnh thứ 2: 「に」). Vた ことが あります: đã từng ~.",
+              "fullSentence": "わたしは ほっかいどうに いった ことが あります。",
+              "translation": "Tôi đã từng đi Hokkaido.",
+              "noSpeak": true
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-G3",
+          "title": "もんだい3 · Điền vào đoạn văn (文法)",
+          "icon": "⚙️",
+          "color": "#a78bfa",
+          "timeLimit": 6,
+          "instruction": "［１］から［５］に 何を 入れますか。ぶんしょうの いみを かんがえて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc cả đoạn văn, chọn từ / cụm từ phù hợp cho từng chỗ trống ［１］〜［５］.",
+          "passages": [
+            {
+              "id": "MOCK3-G3-P1",
+              "title": "にほんの おみやげ",
+              "text": "　わたしは にほんに きて、おもしろいと おもった ことが あります。それは「おみやげ」です。にほんじんは りょこうに いった とき、かぞくや ともだち［１］ おみやげを かいます。\n　せんげつ、わたしは かいしゃの ひとと きょうとへ いきました。かいしゃの ひとは おかしを たくさん かいました。わたしは「だれに あげますか。」と ききました。かいしゃの ひとは「かぞくと ともだちに あげます。」と いいました。\n　わたしの くにでは、りょこうの とき、あまり おみやげを かいません。［２］、にほんの おみやげは ちいさくて ［３］ ものが おおいですから、みるのが たのしいです。\n　わたしも ははに おかしを かいました。らいげつ くにへ かえります。その とき、ははに ［４］。ははは きっと よろこぶ ［５］。",
+              "translation": "Đến Nhật tôi thấy có một điều thú vị. Đó là 'quà lưu niệm'. Người Nhật khi đi du lịch thường mua quà cho gia đình, bạn bè. Tháng trước tôi đi Kyoto với đồng nghiệp. Đồng nghiệp mua rất nhiều bánh kẹo. Tôi hỏi: 'Anh tặng ai vậy?'. Anh ấy nói: 'Tặng gia đình và bạn bè.' Ở nước tôi, khi đi du lịch người ta không mua quà mấy. Nhưng quà Nhật nhiều món nhỏ và đẹp nên ngắm cũng vui. Tôi cũng mua bánh cho mẹ. Tháng sau tôi về nước. Lúc đó tôi sẽ tặng mẹ. Chắc chắn mẹ sẽ vui.",
+              "questions": [
+                {
+                  "id": "MOCK3-G3-1",
+                  "question": "［１］に 入る ものは どれですか。",
+                  "choices": [
+                    "を",
+                    "で",
+                    "が",
+                    "に"
+                  ],
+                  "answer": "に",
+                  "explanation": "Mua quà CHO ai: 人に おみやげを かう."
+                },
+                {
+                  "id": "MOCK3-G3-2",
+                  "question": "［２］に 入る ものは どれですか。",
+                  "choices": [
+                    "それから",
+                    "だから",
+                    "でも",
+                    "では"
+                  ],
+                  "answer": "でも",
+                  "explanation": "Nước tôi ít mua quà ↔ quà Nhật đẹp, ngắm vui → ý đối lập: でも."
+                },
+                {
+                  "id": "MOCK3-G3-3",
+                  "question": "［３］に 入る ものは どれですか。",
+                  "choices": [
+                    "きれいに",
+                    "きれいな",
+                    "きれいだ",
+                    "きれいで"
+                  ],
+                  "answer": "きれいな",
+                  "explanation": "Tính từ な bổ nghĩa cho danh từ もの: きれいな もの."
+                },
+                {
+                  "id": "MOCK3-G3-4",
+                  "question": "［４］に 入る ものは どれですか。",
+                  "choices": [
+                    "あげます",
+                    "もらいます",
+                    "くれます",
+                    "かいます"
+                  ],
+                  "answer": "あげます",
+                  "explanation": "Mình tặng cho mẹ: ははに あげます. もらう là nhận."
+                },
+                {
+                  "id": "MOCK3-G3-5",
+                  "question": "［５］に 入る ものは どれですか。",
+                  "choices": [
+                    "でした",
+                    "ましょう",
+                    "ください",
+                    "でしょう"
+                  ],
+                  "answer": "でしょう",
+                  "explanation": "きっと 〜でしょう: chắc chắn sẽ ~ (dự đoán)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-R4",
+          "title": "もんだい4 · Đoạn văn ngắn (読解)",
+          "icon": "📰",
+          "color": "#34d399",
+          "timeLimit": 8,
+          "instruction": "つぎの （1）から （3）の ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc 3 đoạn văn ngắn (khoảng 80 chữ), mỗi đoạn trả lời 1 câu hỏi.",
+          "passages": [
+            {
+              "id": "MOCK3-R4-P1",
+              "title": "（1）",
+              "text": "　わたしは きのう デパートへ いきました。あたらしい くつが ほしかったですが、たかかったですから、かいませんでした。でも、ちちの たんじょうびの プレゼントに ネクタイを かいました。",
+              "translation": "Hôm qua tôi đi trung tâm thương mại. Tôi muốn mua giày mới nhưng đắt nên không mua. Nhưng tôi đã mua cà vạt làm quà sinh nhật cho bố.",
+              "questions": [
+                {
+                  "id": "MOCK3-R4-1",
+                  "question": "この ひとは きのう なにを かいましたか。",
+                  "choices": [
+                    "くつ",
+                    "くつと ネクタイ",
+                    "ネクタイ",
+                    "なにも かいませんでした"
+                  ],
+                  "answer": "ネクタイ",
+                  "explanation": "Giày đắt nên không mua (かいませんでした); mua cà vạt cho bố."
+                }
+              ]
+            },
+            {
+              "id": "MOCK3-R4-P2",
+              "title": "（2）",
+              "text": "（としょかんの いりぐちに この おしらせが あります。）\n\nとしょかんの おしらせ\n　10がつ 5か（きんようび）から 10がつ 9か（かようび）まで、としょかんは やすみです。10がつ 10か（すいようび）から また あきます。\n　やすみの あいだに ほんを かえす ときは、いりぐちの はこに いれて ください。",
+              "translation": "Thông báo của thư viện: Từ thứ sáu 5/10 đến thứ ba 9/10 thư viện nghỉ. Từ thứ tư 10/10 mở cửa lại. Nếu trả sách trong thời gian nghỉ, hãy bỏ vào hộp ở lối vào.",
+              "questions": [
+                {
+                  "id": "MOCK3-R4-2",
+                  "question": "10がつ 7かに ほんを かえしたい ひとは どう しますか。",
+                  "choices": [
+                    "いりぐちの はこに いれます。",
+                    "としょかんの なかで かえします。",
+                    "10がつ 10かに かえします。",
+                    "10がつ 5かに かえします。"
+                  ],
+                  "answer": "いりぐちの はこに いれます。",
+                  "explanation": "Ngày 7/10 nằm trong thời gian nghỉ (5–9/10) → bỏ sách vào hộp ở lối vào."
+                }
+              ]
+            },
+            {
+              "id": "MOCK3-R4-P3",
+              "title": "（3）",
+              "text": "　あしたは ちちの たんじょうびです。ははと あには ケーキを つくります。いもうとは ちちの えを かきます。わたしは はなを かいに いきます。",
+              "translation": "Ngày mai là sinh nhật bố. Mẹ và anh trai làm bánh kem. Em gái vẽ tranh bố. Tôi đi mua hoa.",
+              "questions": [
+                {
+                  "id": "MOCK3-R4-3",
+                  "question": "「わたし」は あした なにを しますか。",
+                  "choices": [
+                    "ケーキを つくります。",
+                    "はなを かいに いきます。",
+                    "ちちの えを かきます。",
+                    "プレゼントを かいます。"
+                  ],
+                  "answer": "はなを かいに いきます。",
+                  "explanation": "わたしは はなを かいに いきます. Bánh kem là mẹ và anh, tranh là em gái."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-R5",
+          "title": "もんだい5 · Đoạn văn vừa (読解)",
+          "icon": "📰",
+          "color": "#34d399",
+          "timeLimit": 10,
+          "instruction": "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc một đoạn văn dài hơn (khoảng 250 chữ) và trả lời 2 câu hỏi.",
+          "passages": [
+            {
+              "id": "MOCK3-R5-P1",
+              "title": "わたしの いちにち",
+              "text": "　わたしは だいがくせいです。まいあさ 6じに おきて、こうえんを 30ぷん はしります。それから シャワーを あびて、あさごはんを たべます。\n　だいがくの じゅぎょうは 9じから 3じまでです。ひるごはんは ともだちと だいがくの しょくどうで たべます。しょくどうの ごはんは やすくて おいしいです。\n　じゅぎょうの あとで、コンビニで アルバイトを します。アルバイトは げつようびと すいようびと きんようびです。アルバイトが ない ひは としょかんで べんきょうします。\n　よるは 11じに ねます。まいにち いそがしいですが、たのしいです。",
+              "translation": "Tôi là sinh viên đại học. Mỗi sáng tôi dậy lúc 6 giờ, chạy bộ 30 phút ở công viên. Sau đó tắm rồi ăn sáng. Giờ học ở trường từ 9 giờ đến 3 giờ. Bữa trưa tôi ăn ở căng tin trường với bạn. Đồ ăn căng tin rẻ và ngon. Sau giờ học tôi làm thêm ở cửa hàng tiện lợi vào thứ 2, 4, 6. Ngày không làm thêm tôi học ở thư viện. Tối tôi ngủ lúc 11 giờ. Ngày nào cũng bận nhưng vui.",
+              "questions": [
+                {
+                  "id": "MOCK3-R5-1",
+                  "question": "この ひとは かようびの じゅぎょうの あとで、なにを しますか。",
+                  "choices": [
+                    "としょかんで べんきょうします。",
+                    "アルバイトを します。",
+                    "こうえんを はしります。",
+                    "しょくどうで ごはんを たべます。"
+                  ],
+                  "answer": "としょかんで べんきょうします。",
+                  "explanation": "Làm thêm thứ 2, 4, 6 → thứ 3 (かようび) không làm thêm → học ở thư viện."
+                },
+                {
+                  "id": "MOCK3-R5-2",
+                  "question": "この ひとに ついて、ただしい ものは どれですか。",
+                  "choices": [
+                    "まいあさ こうえんを さんぽします。",
+                    "ひるごはんは うちで たべます。",
+                    "しょくどうの ごはんは やすいです。",
+                    "よる 12じに ねます。"
+                  ],
+                  "answer": "しょくどうの ごはんは やすいです。",
+                  "explanation": "しょくどうの ごはんは やすくて おいしい. Buổi sáng là CHẠY (はしります) chứ không phải đi dạo; ngủ lúc 11 giờ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-R6",
+          "title": "もんだい6 · Tìm thông tin (読解)",
+          "icon": "📰",
+          "color": "#34d399",
+          "timeLimit": 9,
+          "instruction": "つぎの おしらせを 見て、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "instructionVi": "Đọc thông báo / bảng giá / lịch, tìm đúng thông tin câu hỏi cần (dạng 情報検索).",
+          "passages": [
+            {
+              "id": "MOCK3-R6-P1",
+              "title": "さくら日本語学校の イベント",
+              "text": "さくらにほんごがっこう　こんげつの イベント\n\n①　10がつ 6か（どようび）10:00〜12:00\n　　すしを つくりましょう　　　　　1,000えん\n②　10がつ 13にち（どようび）13:00〜16:00\n　　ふじさんを みに いきましょう（バス）3,000えん\n③　10がつ 19にち（きんようび）18:00〜20:00\n　　カラオケ パーティー　　　　　　 500えん\n④　10がつ 20か（どようび）10:00〜15:00\n　　きものを きて みましょう　　　 2,000えん\n\n※ イベントの 3かまえまでに じむしょで なまえを かいて ください。",
+              "translation": "Trường Nhật ngữ Sakura — sự kiện tháng này: ① Thứ 7 ngày 6/10, 10:00–12:00, làm sushi, 1,000 yên. ② Thứ 7 ngày 13/10, 13:00–16:00, đi ngắm núi Phú Sĩ (xe buýt), 3,000 yên. ③ Thứ 6 ngày 19/10, 18:00–20:00, tiệc karaoke, 500 yên. ④ Thứ 7 ngày 20/10, 10:00–15:00, mặc thử kimono, 2,000 yên. ※ Hãy ghi tên ở văn phòng trước sự kiện 3 ngày.",
+              "questions": [
+                {
+                  "id": "MOCK3-R6-1",
+                  "question": "リーさんは どようびの ごぜんだけ ひまです。おかねは 2,000えんまで つかえます。リーさんが いける イベントは どれですか。",
+                  "choices": [
+                    "①",
+                    "②",
+                    "③",
+                    "④"
+                  ],
+                  "answer": "①",
+                  "explanation": "Chỉ rảnh SÁNG thứ 7, tối đa 2,000 yên. ① sáng thứ 7, 1,000 yên → được. ② buổi chiều và 3,000 yên. ③ tối thứ 6. ④ kéo dài đến 15:00 (quá buổi sáng)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-L1",
+          "title": "もんだい1 · Hiểu yêu cầu (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 8,
+          "type": "listening",
+          "instruction": "はじめに しつもんを きいて ください。それから はなしを きいて、1から4の なかから いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Nghe câu hỏi trước, rồi nghe hội thoại: người đó sẽ LÀM GÌ / CHỌN GÌ. Chú ý chỗ người nói đổi ý.",
+          "questions": [
+            {
+              "id": "MOCK3-L1-1",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おんなの ひとと おとこの ひとが はなして います。おとこの ひとは なにを もって いきますか。",
+                "おんな：あしたの ピクニック、おべんとうは わたしが つくります。",
+                "おとこ：じゃあ、ぼくは のみものを もって いきます。",
+                "おんな：のみものは やまださんが もって きますよ。くだものを おねがいします。",
+                "おとこ：わかりました。",
+                "ナレーター：おとこの ひとは なにを もって いきますか。"
+              ],
+              "question": "おとこの ひとは なにを もって いきますか。",
+              "choices": [
+                "おべんとう",
+                "くだもの",
+                "のみもの",
+                "おかし"
+              ],
+              "answer": "くだもの",
+              "explanation": "Đồ uống anh Yamada mang rồi → người nữ nhờ mang trái cây (くだもの).",
+              "translation": "Nữ: Buổi dã ngoại mai, cơm hộp tôi làm. — Nam: Vậy tôi mang đồ uống. — Nữ: Đồ uống anh Yamada mang rồi. Anh mang trái cây nhé."
+            },
+            {
+              "id": "MOCK3-L1-2",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。ふたりは どこで あいますか。",
+                "おとこ：あした 10じに えきの まえで あいましょう。",
+                "おんな：えきの まえは ひとが おおいですから、えきの なかの きっさてんは どうですか。",
+                "おとこ：いいですね。じゃあ、きっさてんで。",
+                "ナレーター：ふたりは どこで あいますか。"
+              ],
+              "question": "ふたりは どこで あいますか。",
+              "choices": [
+                "えきの まえ",
+                "こうえん",
+                "バスのりば",
+                "えきの なかの きっさてん"
+              ],
+              "answer": "えきの なかの きっさてん",
+              "explanation": "Trước ga đông người → đổi sang quán cà phê trong ga, nam đồng ý.",
+              "translation": "Nam: Mai 10 giờ gặp ở trước ga nhé. — Nữ: Trước ga đông người lắm, quán cà phê trong ga thì sao? — Nam: Được đấy. Vậy ở quán cà phê."
+            },
+            {
+              "id": "MOCK3-L1-3",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：せんせいが はなして います。がくせいは らいしゅうの げつようび、なんじに がっこうへ きますか。",
+                "せんせい：いつも じゅぎょうは 9じからですが、らいしゅうの げつようびは テストが ありますから、8じはんに きて ください。テストは 8じ45ふんから はじまります。",
+                "ナレーター：がくせいは らいしゅうの げつようび、なんじに がっこうへ きますか。"
+              ],
+              "question": "がくせいは らいしゅうの げつようび、なんじに がっこうへ きますか。",
+              "choices": [
+                "8じ",
+                "8じはん",
+                "8じ45ふん",
+                "9じ"
+              ],
+              "answer": "8じはん",
+              "explanation": "Câu hỏi là giờ ĐẾN trường: 8 rưỡi. 8:45 là giờ bắt đầu thi, 9 giờ là giờ học thường ngày.",
+              "translation": "Giáo viên: Bình thường học từ 9 giờ, nhưng thứ hai tuần sau có kiểm tra nên hãy đến lúc 8 rưỡi. Bài kiểm tra bắt đầu từ 8 giờ 45."
+            },
+            {
+              "id": "MOCK3-L1-4",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おとこの ひとが みせの ひとと はなして います。おとこの ひとは どれを かいますか。",
+                "おとこ：すみません、この あおい かさは いくらですか。",
+                "みせのひと：2,000えんです。こちらの くろいのは 1,000えんですよ。",
+                "おとこ：じゃあ、やすい ほうを ください。",
+                "ナレーター：おとこの ひとは どれを かいますか。"
+              ],
+              "question": "おとこの ひとは どれを かいますか。",
+              "choices": [
+                "あおい かさ",
+                "あおい かさと くろい かさ",
+                "しろい かさ",
+                "くろい かさ"
+              ],
+              "answer": "くろい かさ",
+              "explanation": "Chọn cái rẻ hơn (やすい ほう) → ô đen 1,000 yên.",
+              "translation": "Nam: Cái ô xanh này bao nhiêu? — NV: 2,000 yên. Cái màu đen này 1,000 yên thôi. — Nam: Vậy cho tôi cái rẻ hơn."
+            },
+            {
+              "id": "MOCK3-L1-5",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：えきで おとこの ひとと おんなの ひとが はなして います。おとこの ひとは なんじの でんしゃに のりますか。",
+                "おとこ：すみません、つぎの でんしゃは なんじですか。",
+                "おんな：3じ10ぷんです。でも、それは とっきゅうですから、きっぷが たかいですよ。3じ20ぷんの でんしゃは やすいです。",
+                "おとこ：そうですか。いそいで いませんから、やすいのに のります。",
+                "ナレーター：おとこの ひとは なんじの でんしゃに のりますか。"
+              ],
+              "question": "おとこの ひとは なんじの でんしゃに のりますか。",
+              "choices": [
+                "3じ",
+                "3じ10ぷん",
+                "3じ20ぷん",
+                "3じ30ぷん"
+              ],
+              "answer": "3じ20ぷん",
+              "explanation": "Chuyến 3:10 là tàu tốc hành, vé đắt; anh ấy không vội → đi chuyến rẻ 3:20.",
+              "translation": "Nam: Chuyến tàu tiếp theo mấy giờ? — Nữ: 3 giờ 10. Nhưng đó là tàu tốc hành nên vé đắt. Chuyến 3 giờ 20 thì rẻ. — Nam: Vậy à. Tôi không vội nên đi chuyến rẻ."
+            },
+            {
+              "id": "MOCK3-L1-6",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：かいしゃで おとこの ひとと おんなの ひとが はなして います。おんなの ひとは まず なにを しますか。",
+                "おとこ：すずきさん、かいぎの まえに この てがみを 3まい コピーして ください。",
+                "おんな：はい。",
+                "おとこ：あ、その まえに、かいぎしつの まどを あけて ください。",
+                "おんな：わかりました。",
+                "ナレーター：おんなの ひとは まず なにを しますか。"
+              ],
+              "question": "おんなの ひとは まず なにを しますか。",
+              "choices": [
+                "てがみを かく",
+                "コピーを する",
+                "かいぎに でる",
+                "まどを あける"
+              ],
+              "answer": "まどを あける",
+              "explanation": "その まえに → việc làm trước là mở cửa sổ phòng họp, sau đó mới photo.",
+              "translation": "Nam: Chị Suzuki, trước cuộc họp hãy photo lá thư này 3 bản. … À, trước đó hãy mở cửa sổ phòng họp."
+            },
+            {
+              "id": "MOCK3-L1-7",
+              "kind": "課題理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。ふたりは なにで コンサートへ いきますか。",
+                "おとこ：あしたの コンサート、くるまで いきましょうか。",
+                "おんな：あの へんは くるまを とめる ところが ありませんよ。",
+                "おとこ：じゃあ、ちかてつは？",
+                "おんな：ちかてつの えきから すこし とおいです。バスは コンサートの まえに とまりますから、バスに しましょう。",
+                "おとこ：そうですね。",
+                "ナレーター：ふたりは なにで コンサートへ いきますか。"
+              ],
+              "question": "ふたりは なにで コンサートへ いきますか。",
+              "choices": [
+                "バス",
+                "くるま",
+                "ちかてつ",
+                "タクシー"
+              ],
+              "answer": "バス",
+              "explanation": "Ô tô không có chỗ đỗ, tàu điện ngầm thì ga hơi xa → xe buýt dừng ngay trước nơi diễn.",
+              "translation": "Nam: Buổi hòa nhạc mai đi ô tô nhé? — Nữ: Khu đó không có chỗ đỗ xe đâu. — Nam: Vậy tàu điện ngầm? — Nữ: Hơi xa ga. Xe buýt dừng ngay trước, đi xe buýt nhé."
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-L2",
+          "title": "もんだい2 · Nắm điểm chính (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 8,
+          "type": "listening",
+          "instruction": "はじめに しつもんを きいて ください。それから はなしを きいて、1から4の なかから いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Nghe câu hỏi trước, rồi bắt đúng thông tin được hỏi (số, giờ, lý do, người…). Coi chừng bẫy.",
+          "questions": [
+            {
+              "id": "MOCK3-L2-1",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おんなの ひとと おとこの ひとが はなして います。おとこの ひとの しゅみは なんですか。",
+                "おんな：やまださんの しゅみは なんですか。",
+                "おとこ：まえは つりでしたが、いまは りょうりです。しゅうまつは いつも なにか つくって います。",
+                "ナレーター：おとこの ひとの しゅみは なんですか。"
+              ],
+              "question": "おとこの ひとの しゅみは なんですか。",
+              "choices": [
+                "つり",
+                "スポーツ",
+                "りょうり",
+                "りょこう"
+              ],
+              "answer": "りょうり",
+              "explanation": "まえは (trước đây) câu cá, いまは (bây giờ) nấu ăn.",
+              "translation": "Nữ: Sở thích của anh Yamada là gì? — Nam: Trước đây là câu cá, bây giờ là nấu ăn. Cuối tuần lúc nào tôi cũng nấu món gì đó."
+            },
+            {
+              "id": "MOCK3-L2-2",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おんなの ひとは なんさいですか。",
+                "おとこ：おとうとさんは なんさいですか。",
+                "おんな：18さいです。わたしより 3つ したです。",
+                "ナレーター：おんなの ひとは なんさいですか。"
+              ],
+              "question": "おんなの ひとは なんさいですか。",
+              "choices": [
+                "15さい",
+                "18さい",
+                "20さい",
+                "21さい"
+              ],
+              "answer": "21さい",
+              "explanation": "Em trai 18 tuổi, kém chị 3 tuổi → chị 21 tuổi. Câu hỏi về NGƯỜI NỮ, không phải em trai.",
+              "translation": "Nam: Em trai chị bao nhiêu tuổi? — Nữ: 18 tuổi. Kém tôi 3 tuổi."
+            },
+            {
+              "id": "MOCK3-L2-3",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。きょうは なんようびですか。",
+                "おとこ：テストは あさってですね。",
+                "おんな：いいえ、あしたですよ。きんようびです。",
+                "ナレーター：きょうは なんようびですか。"
+              ],
+              "question": "きょうは なんようびですか。",
+              "choices": [
+                "すいようび",
+                "もくようび",
+                "きんようび",
+                "どようび"
+              ],
+              "answer": "もくようび",
+              "explanation": "Kiểm tra là NGÀY MAI và là thứ sáu → hôm nay thứ năm (もくようび).",
+              "translation": "Nam: Bài kiểm tra là ngày kia nhỉ. — Nữ: Không, ngày mai đấy. Thứ sáu."
+            },
+            {
+              "id": "MOCK3-L2-4",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。おとこの ひとは どうして あさごはんを たべませんでしたか。",
+                "おんな：けさ、あさごはんを たべましたか。",
+                "おとこ：いいえ。じかんは ありましたが、おなかが いたかったですから…。",
+                "ナレーター：おとこの ひとは どうして あさごはんを たべませんでしたか。"
+              ],
+              "question": "おとこの ひとは どうして あさごはんを たべませんでしたか。",
+              "choices": [
+                "じかんが なかったから",
+                "たべものが なかったから",
+                "おなかが いたかったから",
+                "おいしくなかったから"
+              ],
+              "answer": "おなかが いたかったから",
+              "explanation": "Có thời gian (じかんは ありました) nhưng đau bụng.",
+              "translation": "Nữ: Sáng nay anh ăn sáng chưa? — Nam: Chưa. Có thời gian nhưng tôi bị đau bụng…"
+            },
+            {
+              "id": "MOCK3-L2-5",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おんなの ひとが はなして います。おんなの ひとの へやに なにが ありますか。",
+                "おんな：わたしの へやは ちいさいです。ベッドと つくえが あります。テレビは ありませんが、パソコンが あります。",
+                "ナレーター：おんなの ひとの へやに なにが ありますか。"
+              ],
+              "question": "おんなの ひとの へやに なにが ありますか。",
+              "choices": [
+                "ベッドと つくえと テレビ",
+                "ベッドと つくえと パソコン",
+                "つくえと テレビと パソコン",
+                "ベッドと テレビ"
+              ],
+              "answer": "ベッドと つくえと パソコン",
+              "explanation": "Có giường, bàn, máy tính; KHÔNG có TV.",
+              "translation": "Nữ: Phòng tôi nhỏ. Có giường và bàn. Không có TV nhưng có máy tính."
+            },
+            {
+              "id": "MOCK3-L2-6",
+              "kind": "ポイント理解",
+              "script": [
+                "ナレーター：おとこの ひとと おんなの ひとが はなして います。えいがは なんじに おわりますか。",
+                "おとこ：えいがは なんじからですか。",
+                "おんな：6じはんからです。2じかんぐらいです。",
+                "ナレーター：えいがは なんじに おわりますか。"
+              ],
+              "question": "えいがは なんじに おわりますか。",
+              "choices": [
+                "6じはん",
+                "7じはん",
+                "8じ",
+                "8じはん"
+              ],
+              "answer": "8じはん",
+              "explanation": "Bắt đầu 6 rưỡi + khoảng 2 tiếng → kết thúc 8 rưỡi.",
+              "translation": "Nam: Phim mấy giờ bắt đầu? — Nữ: Từ 6 rưỡi. Dài khoảng 2 tiếng."
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-L3",
+          "title": "もんだい3 · Chọn câu nói (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 6,
+          "type": "listening",
+          "instruction": "ばめんの せつめいを きいて ください。その ひとは なんと いいますか。1から3の なかから いちばん いい ものを ひとつ えらんで ください。",
+          "instructionVi": "Đề thật có tranh; ở đây tình huống được mô tả bằng lời. Chọn câu nói phù hợp.",
+          "questions": [
+            {
+              "id": "MOCK3-L3-1",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：ともだちから プレゼントを もらいました。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "ありがとう。",
+                "どういたしまして。",
+                "おめでとう。"
+              ],
+              "answer": "ありがとう。",
+              "explanation": "Nhận quà → cảm ơn. どういたしまして là câu đáp lại lời cảm ơn.",
+              "translation": "Bạn nhận được quà từ bạn bè. Bạn nói gì?"
+            },
+            {
+              "id": "MOCK3-L3-2",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：よる、ねる まえに かぞくに なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "おやすみなさい。",
+                "こんばんは。",
+                "いってきます。"
+              ],
+              "answer": "おやすみなさい。",
+              "explanation": "Trước khi đi ngủ: おやすみなさい. こんばんは là chào buổi tối khi gặp.",
+              "translation": "Buổi tối, trước khi ngủ bạn nói gì với gia đình?"
+            },
+            {
+              "id": "MOCK3-L3-3",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：みせに おきゃくさんが 入って きました。みせの ひとは なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "いってらっしゃい。",
+                "いらっしゃいませ。",
+                "ただいま。"
+              ],
+              "answer": "いらっしゃいませ。",
+              "explanation": "Nhân viên chào khách vào cửa hàng: いらっしゃいませ.",
+              "translation": "Khách bước vào cửa hàng. Nhân viên nói gì?"
+            },
+            {
+              "id": "MOCK3-L3-4",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：がっこうから うちに かえりました。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "おかえりなさい。",
+                "いってきます。",
+                "ただいま。"
+              ],
+              "answer": "ただいま。",
+              "explanation": "Người về nhà nói ただいま; người ở nhà đáp おかえりなさい.",
+              "translation": "Bạn đi học về đến nhà. Bạn nói gì?"
+            },
+            {
+              "id": "MOCK3-L3-5",
+              "kind": "発話表現",
+              "script": [
+                "ナレーター：ともだちが にもつを たくさん もって います。てつだいたいです。なんと いいますか。"
+              ],
+              "question": "なんと いいますか。",
+              "choices": [
+                "ひとつ もって ください。",
+                "ひとつ もちませんか。",
+                "ひとつ もちましょうか。"
+              ],
+              "answer": "ひとつ もちましょうか。",
+              "explanation": "Đề nghị giúp: Vましょうか (để tôi ~ nhé). もって ください là nhờ người khác cầm.",
+              "translation": "Bạn của bạn đang mang nhiều đồ. Bạn muốn giúp. Bạn nói gì?"
+            }
+          ]
+        },
+        {
+          "id": "MOCK3-L4",
+          "title": "もんだい4 · Phản xạ đáp lời (聴解)",
+          "icon": "🎧",
+          "color": "#f97316",
+          "timeLimit": 8,
+          "type": "listening",
+          "instruction": "えなどが ありません。ぶんを きいて、1から3の なかから いちばん いい へんじを ひとつ えらんで ください。",
+          "instructionVi": "Nghe một câu ngắn, chọn câu đáp lại tự nhiên nhất.",
+          "questions": [
+            {
+              "id": "MOCK3-L4-1",
+              "kind": "即時応答",
+              "script": [
+                "おとこ：いま なんじですか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "3じかんです。",
+                "3じはんです。",
+                "3かいです。"
+              ],
+              "answer": "3じはんです。",
+              "explanation": "なんじ (mấy giờ) → 3じはん. 3じかん là '3 tiếng' (khoảng thời gian).",
+              "translation": "Nam: Bây giờ là mấy giờ?"
+            },
+            {
+              "id": "MOCK3-L4-2",
+              "kind": "即時応答",
+              "script": [
+                "おんな：ごかぞくは なんにんですか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "4さいです。",
+                "4ばんです。",
+                "4にんです。"
+              ],
+              "answer": "4にんです。",
+              "explanation": "なんにん (mấy người) → 4にんです.",
+              "translation": "Nữ: Gia đình bạn có mấy người?"
+            },
+            {
+              "id": "MOCK3-L4-3",
+              "kind": "即時応答",
+              "script": [
+                "おとこ：きょうは いい てんきですね。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "ええ、そうですね。",
+                "いいえ、げんきです。",
+                "はい、てんきです。"
+              ],
+              "answer": "ええ、そうですね。",
+              "explanation": "Câu cảm thán với ね → đồng tình: ええ、そうですね.",
+              "translation": "Nam: Hôm nay thời tiết đẹp nhỉ."
+            },
+            {
+              "id": "MOCK3-L4-4",
+              "kind": "即時応答",
+              "script": [
+                "おんな：おさけは よく のみますか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "いいえ、あまり のみません。",
+                "はい、のみませんでした。",
+                "いいえ、おさけです。"
+              ],
+              "answer": "いいえ、あまり のみません。",
+              "explanation": "よく〜ますか → いいえ、あまり〜ません (không ~ lắm).",
+              "translation": "Nữ: Bạn có hay uống rượu không?"
+            },
+            {
+              "id": "MOCK3-L4-5",
+              "kind": "即時応答",
+              "script": [
+                "おとこ：これ、どうぞ たべて ください。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "どういたしまして。",
+                "ありがとうございます。いただきます。",
+                "ごちそうさまでした。"
+              ],
+              "answer": "ありがとうございます。いただきます。",
+              "explanation": "Được mời ăn → cảm ơn và いただきます. ごちそうさまでした là sau khi ăn xong.",
+              "translation": "Nam: Mời bạn ăn cái này."
+            },
+            {
+              "id": "MOCK3-L4-6",
+              "kind": "即時応答",
+              "script": [
+                "おんな：すみません、この バスは えきへ いきますか。"
+              ],
+              "question": "へんじは どれですか。",
+              "choices": [
+                "はい、えきです。",
+                "いいえ、バスです。",
+                "はい、いきますよ。"
+              ],
+              "answer": "はい、いきますよ。",
+              "explanation": "Hỏi 'xe này có đi ga không?' → はい、いきます.",
+              "translation": "Nữ: Xin lỗi, xe buýt này có đi đến ga không?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

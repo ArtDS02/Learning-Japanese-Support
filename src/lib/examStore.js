@@ -13,11 +13,13 @@
 import { readJSON, writeJSON, dayKey } from "./storage";
 import { rateCard, loadSrs, getStatus, isDue } from "./srs";
 import data from "../data/jlpt-sets.json";
+// Đề soạn theo đúng format đề thi thật (từng もんだい, số câu như bản in).
+import mockData from "../data/jlpt-mock-sets.json";
 
 const STATE_KEY = "exam_state_v1";
 const HISTORY_KEY = "exam_history_v1";
 
-export const { examSets } = data;
+export const examSets = [...data.examSets, ...mockData.examSets];
 
 // Mốc điểm JLPT N5 thật: tổng 180 (Ngôn ngữ+Đọc 120, Nghe 60);
 // đậu khi tổng ≥ 80 VÀ từng phần đạt điểm sàn.

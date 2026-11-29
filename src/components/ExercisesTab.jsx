@@ -35,6 +35,27 @@ import "../styles/common/quiz.css";
 const scriptLines = (script) =>
   Array.isArray(script) ? script : String(script || "").split(/\n+/).filter(Boolean);
 
+// Nhãn người nói ("おとこ：", "ナレーター：") chỉ để hiện chữ — không đọc thành tiếng.
+const stripSpeaker = (line) => line.replace(/^[^：:「」\s]{1,10}[：:]\s*/, "");
+
+/**
+ * Đề bài, gạch chân cụm `underline` như đề JLPT thật (もんだい 1/2/4 phần từ vựng).
+ * Cụm gạch chân KHÔNG gắn furigana: ở dạng "đọc kanji", furigana chính là đáp án.
+ */
+function PromptText({ text, underline, furigana }) {
+  const at = underline ? text.indexOf(underline) : -1;
+  if (at < 0) return <Ruby text={text} on={furigana} />;
+  const before = text.slice(0, at);
+  const after = text.slice(at + underline.length);
+  return (
+    <>
+      {before && <Ruby text={before} on={furigana} />}
+      <u className="q-underline">{underline}</u>
+      {after && <Ruby text={after} on={furigana} />}
+    </>
+  );
+}
+
 /* =========================================================
  * TIMER — chế độ luyện: theo từng phần · chế độ thi: một đồng hồ tổng
  * =======================================================*/
@@ -147,7 +168,7 @@ function QuestionCard({ q, delay = 0, chosen, onAnswer, testMode, locked, furiga
 
   const playScript = () => {
     stopRef.current?.();
-    stopRef.current = speakSequence(lines, {
+    stopRef.current = speakSequence(lines.map(stripSpeaker), {
       onLine: setPlayingIdx,
       onEnd: () => setPlayingIdx(-1),
     });
@@ -210,7 +231,7 @@ function QuestionCard({ q, delay = 0, chosen, onAnswer, testMode, locked, furiga
               {lines.map((line, i) => (
                 <div key={i} className={`lsn-line ${playingIdx === i ? "is-playing" : ""}`}>
                   <Ruby text={line} on={furigana} />
-                  <SpeakButton text={line} size="sm" />
+                  <SpeakButton text={stripSpeaker(line)} size="sm" />
                 </div>
               ))}
             </div>
@@ -221,9 +242,13 @@ function QuestionCard({ q, delay = 0, chosen, onAnswer, testMode, locked, furiga
       {/* Đề bài */}
       {(q.sentence || q.question) && (
         <div className="question-text">
-          <Ruby text={q.sentence || q.question} on={furigana} />
-          {!isListening && (q.sentence || q.question) && (
-            <SpeakButton text={(q.sentence || q.question).replace(/＿+|_+|（\s*）/g, "")} size="sm" />
+          <PromptText text={q.sentence || q.question} underline={q.underline} furigana={furigana} />
+          {/* noSpeak: câu "đọc kanji" — nghe cách đọc là lộ đáp án. */}
+          {!isListening && !q.noSpeak && (
+            <SpeakButton
+              text={(q.sentence || q.question).replace(/＿+|_+|（\s*）|★|［[^］]*］/g, "")}
+              size="sm"
+            />
           )}
         </div>
       )}
@@ -366,6 +391,15 @@ function SectionBlock({
         </div>
         <span className="sec-progress__txt">Đã làm {answered}/{questionCount}</span>
       </div>
+
+      {section.instruction && (
+        <div className="sec-instruction" style={{ "--c": section.color }}>
+          <div className="sec-instruction__jp">{section.instruction}</div>
+          {section.instructionVi && (
+            <div className="sec-instruction__vi">{section.instructionVi}</div>
+          )}
+        </div>
+      )}
 
       <button className="reset-btn" onClick={() => onResetSection(qids)}>
         🔄 Làm lại phần này
@@ -1046,7 +1080,7 @@ export default function ExercisesTab() {
               className={`filter-btn ${activeExam === exam.id ? "filter-btn--active" : ""}`}
               onClick={() => setActiveExam(exam.id)}
             >
-              🎌 {exam.id}
+              🎌 {exam.short || exam.id}
             </button>
           ))}
         </FilterRow>

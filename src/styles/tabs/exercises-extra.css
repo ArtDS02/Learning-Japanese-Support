@@ -802,3 +802,36 @@
     width: 100%;
   }
 }
+
+/* ── Đề chuẩn format JLPT: lời dẫn もんだい · gạch chân · bài đọc nhiều dòng ── */
+
+.sec-instruction {
+  margin: 0 0 0.875rem;
+  padding: 0.75rem 1rem;
+  border-left: 0.1875rem solid var(--c, #a78bfa);
+  border-radius: 0.5rem;
+  background: var(--bg-card);
+  line-height: 1.7;
+}
+
+.sec-instruction__jp {
+  font-size: 0.9375rem;
+  color: var(--text-primary);
+}
+
+.sec-instruction__vi {
+  margin-top: 0.25rem;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.q-underline {
+  text-decoration: underline;
+  text-decoration-thickness: 0.125rem;
+  text-underline-offset: 0.25rem;
+}
+
+/* Bảng tin / thông báo (もんだい6) xuống dòng như bản in. */
+.reading-box__text {
+  white-space: pre-line;
+}
