@@ -4,10 +4,8 @@ import { useEffect, useState } from "react";
  * Màn hình chờ khi tải tab / tải dữ liệu.
  *
  * Hai phần:
- *  - Thanh tiến trình mảnh bám dưới thanh tab. Thanh này thuần CSS
- *    (`.app:has(.tl) .tab-nav::after` trong ui.css): component không phải với
- *    tới DOM của thanh tab, và lần tải đầu — khi thanh tab chưa gắn vào DOM —
- *    vẫn có thanh chạy.
+ *  - Thanh tiến trình mảnh bám mép trên màn hình, vẽ bằng CSS
+ *    (`.app:has(.tl)::after` trong ui.css).
  *  - Vòng tròn đỏ/tím xoay quanh một chữ kana đổi liên tục + một mẹo học ngẫu
  *    nhiên, để vài trăm mili-giây chờ cũng thành một lần ôn nhỏ.
  *

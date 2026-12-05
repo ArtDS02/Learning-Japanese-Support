@@ -7,7 +7,13 @@ import { useEffect, useRef, useState } from "react";
  * báo sai và gây mất niềm tin. Ở đây người học tự so với nét mẫu (bật/tắt được),
  * đúng như cách luyện viết trên giấy kẻ ô.
  */
-export default function WritePad({ strokes = [], char, color = "#a78bfa", size = 240 }) {
+export default function WritePad({
+  strokes = [],
+  char,
+  color = "#a78bfa",
+  size = 240,
+  hint = "Viết bằng chuột hoặc ngón tay",
+}) {
   const canvasRef = useRef(null);
   const drawing = useRef(false);
   const [guide, setGuide] = useState(true);
@@ -71,7 +77,7 @@ export default function WritePad({ strokes = [], char, color = "#a78bfa", size =
     <div className="wp" style={{ "--c": color }}>
       <div className="wp__head">
         ✍️ Tập viết
-        <span className="wp__hint">Viết bằng chuột hoặc ngón tay</span>
+        <span className="wp__hint">{hint}</span>
       </div>
 
       <div className="wp__stage" style={{ width: size, height: size }}>
@@ -125,6 +131,7 @@ export default function WritePad({ strokes = [], char, color = "#a78bfa", size =
         <canvas
           ref={canvasRef}
           className="wp__canvas"
+          aria-label="Ô tập viết"
           style={{ width: size, height: size }}
           onPointerDown={start}
           onPointerMove={move}
@@ -136,9 +143,11 @@ export default function WritePad({ strokes = [], char, color = "#a78bfa", size =
 
       <div className="wp__btns">
         <button className="wp__btn" onClick={clear} disabled={!dirty}>🧹 Xoá</button>
-        <button className={`wp__btn ${guide ? "is-on" : ""}`} onClick={() => setGuide((v) => !v)}>
-          {guide ? "👁 Ẩn nét mẫu" : "👁 Hiện nét mẫu"}
-        </button>
+        {(char || strokes.length > 0) && (
+          <button className={`wp__btn ${guide ? "is-on" : ""}`} onClick={() => setGuide((v) => !v)}>
+            {guide ? "👁 Ẩn nét mẫu" : "👁 Hiện nét mẫu"}
+          </button>
+        )}
         {strokes.length > 0 && (
           <button className={`wp__btn ${numbers ? "is-on" : ""}`} onClick={() => setNumbers((v) => !v)}>
             🔢 Số nét

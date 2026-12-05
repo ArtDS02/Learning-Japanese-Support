@@ -72,7 +72,68 @@
   font-family: var(--font-mono);
   font-size: 0.6875rem;
   color: var(--text-muted);
+}
+
+.exm-question-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
   margin-bottom: 0.375rem;
+}
+
+.exm-unsure-toggle {
+  min-height: 2rem;
+  padding: 0.25rem 0.625rem;
+  border: 0.0625rem solid var(--bg-border);
+  border-radius: 999px;
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+
+.exm-unsure-toggle:hover {
+  color: var(--text-primary);
+}
+
+.exm-unsure-toggle[aria-pressed="true"] {
+  border-color: var(--accent-yellow);
+  background: rgba(250, 204, 21, 0.1);
+  color: var(--accent-yellow);
+}
+
+.exm-unsure-toggle[aria-pressed="true"]::before {
+  content: "✓ ";
+}
+
+.question-card {
+  scroll-margin-top: 7rem;
+}
+
+.question-card--unsure,
+.question-card--unsure:hover {
+  border-color: rgba(250, 204, 21, 0.55);
+}
+
+.question-card:focus-visible {
+  outline: 0.125rem solid var(--accent-yellow);
+  outline-offset: 0.125rem;
+}
+
+.exm-unsure-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+  margin: 0.75rem 1rem;
+  font-size: 0.875rem;
+}
+
+.exm-unsure-list strong {
+  color: var(--accent-yellow);
+  margin-right: 0.25rem;
 }
 
 /* ── Thanh chọn chế độ ── */

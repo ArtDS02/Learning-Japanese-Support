@@ -221,3 +221,320 @@
     display: none;
   }
 }
+
+/* ── Từ Kanji theo chủ đề ── */
+
+.kw-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.kw-stats {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.kw-group {
+  margin-top: 1.5rem;
+}
+
+.kw-group__title {
+  margin: 0 0 0.75rem;
+  font-size: 1.0625rem;
+  color: var(--c);
+}
+
+.kw-group__title span {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.kw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 0.75rem;
+}
+
+.kw-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+  padding: 0.875rem;
+  background: var(--bg-card);
+  border: 0.0625rem solid var(--bg-border);
+  border-radius: var(--radius-md);
+}
+
+.kw-card--learning {
+  border-color: var(--accent-yellow);
+}
+
+.kw-card--mastered {
+  border-color: var(--accent-green);
+}
+
+.kw-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.kw-card__word {
+  font-size: calc(1.625rem * var(--jp-scale));
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.kw-card__reading {
+  color: var(--accent-cyan);
+}
+
+.kw-card__hv {
+  font-size: 0.8125rem;
+  color: var(--accent-orange);
+}
+
+.kw-card__ex {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0.25rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.kw-card__ex span:first-child {
+  color: var(--text-primary);
+}
+
+.kw-card__chars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.kw-card__chars button,
+.kw-card__show {
+  background: var(--bg-surface);
+  border: 0.0625rem solid var(--bg-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 0.8125rem;
+  padding: 0.375rem 0.625rem;
+  cursor: pointer;
+}
+
+.kw-card__chars button:hover,
+.kw-card__show:hover {
+  color: var(--text-primary);
+  background: var(--bg-card-hover);
+}
+
+.kw-card__show {
+  margin-top: 0.25rem;
+  padding: 0.625rem;
+}
+
+.km-words__level {
+  margin-left: 0.5rem;
+  font-size: 0.6875rem;
+  font-weight: 400;
+  color: var(--c);
+}
+
+.kw-intro {
+  margin: 1rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.kw-card__flag {
+  margin-right: auto;
+  font-size: 0.875rem;
+}
+
+.kw-card__note {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--accent-yellow);
+}
+
+/* ── Chữ dễ nhầm ── */
+
+.kl-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  gap: 0.875rem;
+  margin-top: 1.25rem;
+}
+
+.kl-group {
+  min-width: 0;
+  padding: 1rem;
+  background: var(--bg-card);
+  border: 0.0625rem solid var(--bg-border);
+  border-radius: var(--radius-md);
+}
+
+.kl-group__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.kl-group__chars {
+  margin: 0;
+  font-size: calc(1.75rem * var(--jp-scale));
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.kl-group__quiz {
+  flex-shrink: 0;
+}
+
+.kl-group__tip {
+  margin: 0.5rem 0 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--accent-yellow);
+}
+
+.kl-row {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.625rem 0;
+  border-top: 0.0625rem solid var(--bg-border);
+}
+
+.kl-row__char {
+  flex-shrink: 0;
+  width: 3.25rem;
+  height: 3.25rem;
+  background: var(--bg-surface);
+  border: 0.0625rem solid var(--bg-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: calc(2rem * var(--jp-scale));
+  line-height: 1;
+  cursor: pointer;
+}
+
+.kl-row__char:hover {
+  border-color: var(--accent-violet);
+}
+
+.kl-row__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1875rem;
+  min-width: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.kl-row__mean strong {
+  color: var(--accent-orange);
+}
+
+.kl-row__note {
+  color: var(--text-secondary);
+}
+
+.kl-row__ex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--text-secondary);
+}
+
+.kl-row__ex span {
+  color: var(--text-primary);
+}
+
+.km-look {
+  margin-top: 1rem;
+  padding: 0.75rem 0.875rem;
+  background: var(--bg-surface);
+  border: 0.0625rem solid var(--bg-border);
+  border-radius: var(--radius-md);
+}
+
+.km-look + .km-look {
+  margin-top: 0.5rem;
+}
+
+.km-look__tip {
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+  color: var(--accent-yellow);
+}
+
+.km-look__row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.25rem 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.km-look__row button {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.km-look__row.is-self button {
+  color: var(--accent-violet);
+  cursor: default;
+}
+
+.kw-card__head .kw-card__word {
+  margin-right: auto;
+}
+
+.kw-card__flag {
+  margin-right: 0;
+}
+
+.kw-card__mark {
+  flex-shrink: 0;
+  min-width: 2rem;
+  min-height: 2rem;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 1.375rem;
+  line-height: 1;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color var(--transition);
+}
+
+.kw-card__mark:hover {
+  color: #f59e0b;
+}
+
+.kw-card__mark.is-on {
+  color: #f59e0b;
+}

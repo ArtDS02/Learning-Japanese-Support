@@ -60,6 +60,16 @@ export function kanaPool() {
 
 export const kanjiPool = () => kanjiData.kanji;
 
+/** Nhóm Hiragana cơ bản kế tiếp. Giữ trọn nhóm để phiên học dở có thể tiếp tục. */
+export function nextHiraganaGroup() {
+  const basic = kanaData.hiragana.basic;
+  const seen = basic.map((c) => getStatus(getCard("kana", c.char)) !== "new");
+  const firstNew = seen.indexOf(false);
+  if (firstNew === -1) return null;
+  const start = Math.floor(firstNew / 5) * 5;
+  return { chars: basic.slice(start, start + 5), started: seen.some(Boolean) };
+}
+
 // ── Chuẩn hoá về thẻ học ─────────────────────────────────────────────────────
 
 /**
@@ -98,6 +108,8 @@ export function vocabCard(w, { reverse = false } = {}) {
 }
 
 export function kanjiCard(k) {
+  const components = [...new Set([k.radical?.char, ...(k.components || []).map((c) => c.char)])]
+    .filter((char) => char && char !== k.char);
   return {
     deck: "kanji",
     id: k.id,
@@ -107,11 +119,27 @@ export function kanjiCard(k) {
     frontSub: `${k.stroke} nét`,
     back: k.hanviet ? `${k.meaning} (${k.hanviet})` : k.meaning,
     backSub: `On: ${k.on} · Kun: ${k.kun}`,
-    extra: (k.examples || []).map((e) => `${e.word} (${e.reading}) — ${e.meaning}`),
+    extra: [
+      ...(components.length ? [`Thành phần: ${components.join(" · ")}`] : []),
+      ...(k.examples || []).map((e) => `${e.word} (${e.reading}) — ${e.meaning}`),
+    ],
     mnemonic: k.mnemonic,
     speak: k.examples?.[0]?.reading || null,
     tag: "Kanji",
     noteKind: "kanji",
+  };
+}
+
+export function kanjiRecallCard(k) {
+  return {
+    ...kanjiCard(k),
+    tag: "Nghĩa → Kanji",
+    front: k.meaning,
+    frontSub: k.hanviet ? `Hán Việt: ${k.hanviet}` : null,
+    back: k.char,
+    speak: null,
+    speakBack: k.examples?.[0]?.reading || null,
+    writePrompt: true,
   };
 }
 

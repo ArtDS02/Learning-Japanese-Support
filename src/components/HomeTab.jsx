@@ -1,14 +1,12 @@
-import { useState, useEffect } from "react";
-import { todayOverview, buildTodaySession } from "../lib/session";
-import { DECKS, deckMeta, getForecast, allDeckStats } from "../lib/srs";
+import { useState, useEffect, useRef } from "react";
+import { todayOverview, buildTodaySession, kanaCard, nextHiraganaGroup } from "../lib/session";
+import { deckMeta, allDeckStats } from "../lib/srs";
 import {
   loadProgress,
   getStreak,
   studiedToday,
   reviewsToday,
   totalReviews,
-  accuracyOverall,
-  recentActivity,
 } from "../lib/progress";
 import { loadSettings, saveSettings, suggestedExamDates, FONT_SCALES } from "../lib/userdata";
 import { nextLesson, lessonsOverview } from "../lib/lessons";
@@ -19,17 +17,12 @@ import "../styles/tabs/home.css";
 // phải tự import, nếu không mở thẳng trang chủ là các nút hiện ra không style.
 import "../styles/common/quiz.css";
 
-const DECK_TAB = Object.fromEntries(DECKS.map((d) => [d.id, d.tab]));
-
-/**
- * Trang chủ "Học hôm nay".
- * Trước đây mở app là rơi vào tab cũ với 580 từ trước mặt và tự quyết định học gì.
- * Ở đây có đúng một việc cần làm: bấm bắt đầu, phiên trộn mọi deck theo lịch SRS.
- */
+/** Trang chủ "Học hôm nay". */
 export default function HomeTab({ onGoTo }) {
   const [session, setSession] = useState(null);
   const [settings, setSettings] = useState(() => loadSettings());
   const [showSettings, setShowSettings] = useState(false);
+  const settingsRef = useRef(null);
   // Vẽ lại mỗi khi SRS / tiến độ đổi (kể cả từ tab trình duyệt khác).
   const version = useDataVersion();
 
@@ -49,18 +42,24 @@ export default function HomeTab({ onGoTo }) {
     };
   }, [version, session]);
 
+  useEffect(() => {
+    if (showSettings && !session) settingsRef.current?.scrollIntoView({ block: "start" });
+  }, [showSettings, session]);
+
   const start = (opts) => {
     const queue = buildTodaySession({ ...opts, mistakes: exam.mistakes, extra: exam.extra });
-    if (queue.length) setSession(queue);
+    if (queue.length) setSession({
+      items: queue,
+      title: "🔥 Phiên học hôm nay",
+      subtitle: "Trộn mọi phần đang tới hạn theo lịch ôn + thẻ mới",
+      color: "#f97316",
+    });
   };
 
   if (session) {
     return (
       <StudyRunner
-        items={session}
-        title="🔥 Phiên học hôm nay"
-        subtitle="Trộn mọi phần đang tới hạn theo lịch ôn + thẻ mới"
-        color="#f97316"
+        {...session}
         onExit={() => setSession(null)}
       />
     );
@@ -75,19 +74,32 @@ export default function HomeTab({ onGoTo }) {
   const doneToday = reviewsToday(progress);
   const goal = settings.dailyGoal || 30;
   const goalPct = Math.min(100, Math.round((doneToday / goal) * 100));
-  const acc = accuracyOverall(30, progress);
-  const forecast = getForecast(7);
   const deckStats = allDeckStats();
-  const activity = recentActivity(7, progress);
   const lesson = nextLesson();
   const lessonsInfo = lessonsOverview();
+  const hiragana = nextHiraganaGroup();
+  const hasProgress = totalReviews(progress) > 0 || openExams.length > 0 ||
+    Object.values(deckStats).some((s) => s.seen > 0);
+  const hasVocabProgress = lessonsInfo.started > 0 || lessonsInfo.done > 0;
+  const resumeHiragana = hiragana && (!hasProgress || (hiragana.started && !hasVocabProgress));
+  const openLesson = () => onGoTo("vocabulary", { lessonId: lesson.lesson.id });
+  const openExam = (examId) => onGoTo("exercises", { examId });
+  const hiraganaPreview = hiragana?.chars.map((c) => c.char).join(" · ");
+  const startHiragana = () => setSession({
+    items: hiragana.chars.map(kanaCard),
+    title: "あ Học Hiragana",
+    subtitle: hiraganaPreview,
+    color: "#22d3ee",
+  });
+  const startToday = () => start({});
+  const dueMistakes = mistakes.filter((m) => m.due).length;
 
   return (
     <div className="hm">
       {/* ── Khối chính: hôm nay học gì ── */}
       <div className="hm-hero">
         <div className="hm-hero__left">
-          <div className="hm-hero__label">HÔM NAY</div>
+          <h2 className="hm-hero__label">Phiên hôm nay</h2>
           <div className="hm-hero__big">
             {overview.total > 0 ? (
               <>
@@ -95,61 +107,66 @@ export default function HomeTab({ onGoTo }) {
                 <span> thẻ</span>
               </>
             ) : (
-              <>
-                🎉<span> xong hết</span>
-              </>
+              <span>Đã xong</span>
             )}
           </div>
           <div className="hm-hero__meta">
             {overview.total > 0 ? (
               <>
-                📅 {overview.due} tới hạn ôn · 🆕 {overview.new} thẻ mới · ⏱ ~{overview.minutes} phút
+                {overview.due > 0 && `${overview.due} thẻ cần ôn · `}
+                {overview.new > 0 && `${overview.new} thẻ mới · `}
+                ~{overview.minutes} phút
               </>
             ) : (
-              <>Không còn thẻ nào tới hạn. Học thêm thẻ mới hoặc luyện đề nhé!</>
+              <>Bạn có thể học tiếp bài bên dưới hoặc luyện đề.</>
             )}
           </div>
 
           <div className="hm-hero__actions">
-            <button
-              className="hm-start"
-              onClick={() => start({})}
-              disabled={overview.total === 0}
-            >
-              ▶ Bắt đầu học
-            </button>
-            {overview.due > 0 && (
-              <button className="hm-start hm-start--ghost" onClick={() => start({ includeNew: false })}>
-                Chỉ ôn {overview.due} thẻ tới hạn
+            {resumeHiragana && (
+              <button className="hm-start" onClick={startHiragana}>
+                ▶ {hasProgress ? "Học tiếp · Hiragana" : "Học Hiragana · 5 chữ đầu"}
+              </button>
+            )}
+            {overview.total > 0 && (
+              <button className={`hm-start${resumeHiragana ? " hm-start--ghost" : ""}`} onClick={startToday}>
+                {resumeHiragana ? "Mở phiên hôm nay" : "▶ Bắt đầu phiên hôm nay"}
+              </button>
+            )}
+            {overview.total === 0 && !resumeHiragana && (
+              <button className="hm-start hm-start--ghost" onClick={() => onGoTo("exercises")}>
+                Luyện đề →
               </button>
             )}
           </div>
 
-          {/* Phân bổ theo deck */}
-          <div className="hm-breakdown">
-            {Object.entries(overview.breakdown).map(([deck, b]) => {
-              const meta = deckMeta(deck);
-              if (!b.due && !b.new) return null;
-              return (
-                <button
-                  key={deck}
-                  className="hm-chip"
-                  style={{ "--c": meta.color }}
-                  onClick={() => start({ decks: [deck] })}
-                  title={`Chỉ học ${meta.label}`}
-                >
-                  {meta.icon} {meta.label}
-                  <span className="hm-chip__n">
-                    {/* 🆕 = số thẻ chưa học CÒN LẠI của phần đó. Mỗi ngày chỉ
-                        mở tối đa `overview.newPerDay` thẻ mới cho mọi phần cộng lại. */}
-                    {b.due > 0 && `📅${b.due}`}
-                    {b.due > 0 && b.new > 0 && " "}
-                    {b.new > 0 && `🆕${b.new}`}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
+          {overview.total > 0 && (
+            <details className="hm-options">
+              <summary>Tùy chọn ôn tập</summary>
+              <div className="hm-breakdown">
+                {overview.due > 0 && overview.new > 0 && (
+                  <button className="hm-chip" onClick={() => start({ includeNew: false })}>
+                    Chỉ ôn thẻ tới hạn
+                  </button>
+                )}
+                {Object.entries(overview.breakdown).map(([deck, { due, new: fresh }]) => {
+                  if (!due && !(fresh && overview.new)) return null;
+                  const meta = deckMeta(deck);
+                  return (
+                    <button
+                      key={deck}
+                      className="hm-chip"
+                      style={{ "--c": meta.color }}
+                      onClick={() => start({ decks: [deck] })}
+                      title={`Chỉ học ${meta.label}`}
+                    >
+                      {meta.icon} {meta.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </details>
+          )}
         </div>
 
         {/* Vòng tiến độ mục tiêu ngày */}
@@ -176,16 +193,9 @@ export default function HomeTab({ onGoTo }) {
         </div>
       </div>
 
-      {overview.plan && (
-        <ExamCountdown
-          plan={overview.plan}
-          auto={!!settings.autoNewPerDay}
-          onOpenSettings={() => setShowSettings(true)}
-        />
-      )}
-
       {showSettings && (
         <GoalSettings
+          panelRef={settingsRef}
           settings={settings}
           plan={overview.plan}
           onChange={(patch) => setSettings(saveSettings(patch))}
@@ -195,16 +205,29 @@ export default function HomeTab({ onGoTo }) {
 
       {/* ── Học tiếp từ đâu ── */}
       <div className="hm-grid">
-        {mistakes.filter((m) => m.due).length > 0 && (
+        {lesson && (
+          <div className="hm-card">
+            <div className="hm-card__icon">📚</div>
+            <div className="hm-card__title">
+              Bài {lesson.lesson.index} · {lesson.lesson.categoryLabel}
+            </div>
+            <div className="hm-card__sub">
+              {lesson.prog.mastered}/{lesson.prog.total} từ đã thuộc
+              {lesson.prog.learning > 0 && ` · ${lesson.prog.learning} đang học`}
+            </div>
+            <button className="hm-card__btn" onClick={openLesson}>
+              {lesson.prog.started && !lesson.prog.done ? "Học tiếp →" : "Mở bài học →"}
+            </button>
+          </div>
+        )}
+
+        {dueMistakes > 0 && (
           <div className="hm-card hm-card--alert">
             <div className="hm-card__icon">📕</div>
             <div className="hm-card__title">
-              {mistakes.filter((m) => m.due).length} câu sai cần ôn lại
+              {dueMistakes} câu sai cần ôn lại
             </div>
-            <div className="hm-card__sub">
-              Sổ tay lỗi đang giữ {mistakes.length} câu từ các bộ đề bạn đã làm.
-            </div>
-            <button className="hm-card__btn" onClick={() => onGoTo("exercises")}>
+            <button className="hm-card__btn" onClick={() => onGoTo("exercises", { view: "mistakes" })}>
               Mở Sổ tay lỗi →
             </button>
           </div>
@@ -217,33 +240,17 @@ export default function HomeTab({ onGoTo }) {
             <div className="hm-card__sub">
               Đã làm {e.answered}/{e.total} câu · {e.mode === "test" ? "chế độ thi thử" : "chế độ luyện tập"}
             </div>
-            <button className="hm-card__btn" onClick={() => onGoTo("exercises")}>
+            <button className="hm-card__btn" onClick={() => openExam(e.examId)}>
               Tiếp tục làm →
             </button>
           </div>
         ))}
 
-        {lesson && (
-          <div className="hm-card">
-            <div className="hm-card__icon">📚</div>
-            <div className="hm-card__title">
-              Bài {lesson.lesson.index} · {lesson.lesson.categoryLabel}
-            </div>
-            <div className="hm-card__sub">
-              {lesson.prog.mastered}/{lesson.prog.total} từ đã thuộc · toàn bộ chương trình{" "}
-              {lessonsInfo.done}/{lessonsInfo.total} bài xong
-            </div>
-            <button className="hm-card__btn" onClick={() => onGoTo("vocabulary")}>
-              Mở bài học →
-            </button>
-          </div>
-        )}
-
         <div className="hm-card">
           <div className="hm-card__icon">🎧</div>
           <div className="hm-card__title">Luyện nghe</div>
           <div className="hm-card__sub">
-            Phần 聴解 chiếm ~1/3 điểm N5 · nghe từ, nghe câu, chép chính tả
+            Nghe từ, nghe câu và chép chính tả
           </div>
           <button className="hm-card__btn" onClick={() => onGoTo("listening")}>
             Vào luyện nghe →
@@ -251,97 +258,16 @@ export default function HomeTab({ onGoTo }) {
         </div>
       </div>
 
-      {/* ── Dự báo 7 ngày ── */}
-      <div className="hm-panel">
-        <div className="hm-panel__head">
-          <h3>📅 Dự báo 7 ngày tới</h3>
-          <span className="hm-panel__meta">
-            {forecast.overdue > 0
-              ? `${forecast.overdue} thẻ đang quá hạn`
-              : "Không có thẻ quá hạn"}
-          </span>
-        </div>
-        <div className="hm-forecast">
-          {forecast.buckets.map((b, i) => {
-            const max = Math.max(1, ...forecast.buckets.map((x) => x.count));
-            return (
-              <div key={b.date} className="hm-fc" title={`${b.date}: ${b.count} thẻ`}>
-                <div className="hm-fc__barwrap">
-                  <div
-                    className={`hm-fc__bar ${i === 0 ? "is-today" : ""}`}
-                    style={{ height: `${b.count === 0 ? 3 : 10 + (b.count / max) * 85}%` }}
-                  />
-                </div>
-                <div className="hm-fc__n">{b.count}</div>
-                <div className="hm-fc__d">{i === 0 ? "Nay" : b.date.slice(8)}</div>
-              </div>
-            );
-          })}
-        </div>
-        <div className="hm-panel__note">
-          Nhìn trước để không bị dồn thẻ: ngày nào cột cao thì hôm nay ôn thêm một ít.
-        </div>
-      </div>
-
-      {/* ── Tổng quan mọi deck ── */}
-      <div className="hm-panel">
-        <div className="hm-panel__head">
-          <h3>🗂 Tình hình các phần</h3>
-          <span className="hm-panel__meta">
-            {totalReviews(progress)} lượt ôn tổng cộng
-            {acc.pct != null && ` · độ chính xác 30 ngày ${acc.pct}%`}
-          </span>
-        </div>
-        <div className="hm-decks">
-          {DECKS.map((d) => {
-            const s = deckStats[d.id];
-            if (!s || s.seen === 0) return null;
-            return (
-              <button
-                key={d.id}
-                className="hm-deck"
-                style={{ "--c": d.color }}
-                onClick={() => onGoTo(DECK_TAB[d.id])}
-              >
-                <span className="hm-deck__icon">{d.icon}</span>
-                <span className="hm-deck__name">{d.label}</span>
-                <span className="hm-deck__nums">
-                  ✅ {s.mastered} · 📚 {s.learning}
-                  {s.due > 0 && <em> · 📅 {s.due}</em>}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-        {Object.values(deckStats).every((s) => s.seen === 0) && (
-          <div className="hm-panel__note">
-            Chưa có dữ liệu học. Bấm <strong>Bắt đầu học</strong> ở trên để mở phiên đầu tiên.
-          </div>
-        )}
-      </div>
-
-      {/* ── 7 ngày qua ── */}
-      <div className="hm-panel">
-        <div className="hm-panel__head">
-          <h3>🗓️ 7 ngày qua</h3>
-        </div>
-        <div className="hm-week">
-          {activity.map((a) => {
-            const max = Math.max(1, ...activity.map((x) => x.count));
-            return (
-              <div key={a.date} className="hm-day" title={`${a.date}: ${a.count} lượt`}>
-                <div className="hm-day__barwrap">
-                  <div
-                    className={`hm-day__bar ${a.count === 0 ? "is-empty" : ""} ${a.offset === 0 ? "is-today" : ""}`}
-                    style={{ height: `${a.count === 0 ? 4 : 12 + (a.count / max) * 85}%` }}
-                  />
-                </div>
-                <div className="hm-day__d">{a.date.slice(8)}</div>
-              </div>
-            );
-          })}
-        </div>
-      </div>
+      {overview.plan && (
+        <ExamCountdown
+          plan={overview.plan}
+          auto={!!settings.autoNewPerDay}
+          onOpenSettings={() => {
+            if (showSettings) settingsRef.current?.scrollIntoView({ block: "start" });
+            else setShowSettings(true);
+          }}
+        />
+      )}
     </div>
   );
 }
@@ -390,7 +316,7 @@ function ExamCountdown({ plan, auto, onOpenSettings }) {
 
 /* ── Cài đặt mục tiêu & nhắc học ─────────────────────────────────────────── */
 
-function GoalSettings({ settings, plan, onChange, onClose }) {
+function GoalSettings({ settings, plan, panelRef, onChange, onClose }) {
   const suggested = suggestedExamDates();
   const autoActive = settings.autoNewPerDay && !!plan;
   const [notifState, setNotifState] = useState(
@@ -405,7 +331,7 @@ function GoalSettings({ settings, plan, onChange, onClose }) {
   };
 
   return (
-    <div className="hm-settings">
+    <div className="hm-settings" ref={panelRef}>
       <div className="hm-settings__head">
         <span>⚙️ Mục tiêu &amp; nhắc học</span>
         <button className="hm-settings__close" onClick={onClose}>✕</button>

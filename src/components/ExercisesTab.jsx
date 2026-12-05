@@ -5,6 +5,7 @@ import {
   getQuestions,
   loadExam,
   answerQuestion,
+  toggleUnsureQuestion,
   resetExam,
   resetSection,
   startExam,
@@ -153,7 +154,9 @@ function ExamTimer({ startedAt, totalMinutes, onTimeUp }) {
 /* =========================================================
  * CÂU HỎI
  * =======================================================*/
-function QuestionCard({ q, delay = 0, chosen, onAnswer, testMode, locked, furigana, num }) {
+const questionAnchor = (id) => `exam-question-${id}`;
+
+function QuestionCard({ q, delay = 0, chosen, onAnswer, unsure, onToggleUnsure, testMode, locked, furigana, num }) {
   const revealed = !testMode && chosen != null;
   const isCorrect = chosen === q.answer;
   const audible = ttsSupported() && hasJaVoice();
@@ -191,8 +194,25 @@ function QuestionCard({ q, delay = 0, chosen, onAnswer, testMode, locked, furiga
   };
 
   return (
-    <div className="question-card" style={{ animationDelay: `${delay}ms` }}>
-      {num != null && <div className="question-num">Câu {num}</div>}
+    <div
+      className={`question-card${unsure ? " question-card--unsure" : ""}`}
+      id={questionAnchor(q.id)}
+      tabIndex={-1}
+      role="group"
+      aria-label={`Câu ${num}`}
+      style={{ animationDelay: `${delay}ms` }}
+    >
+      <div className="exm-question-meta">
+        {num != null && <div className="question-num">Câu {num}</div>}
+        <button
+          type="button"
+          className="exm-unsure-toggle"
+          aria-pressed={unsure}
+          onClick={() => onToggleUnsure(q.id)}
+        >
+          Phân vân
+        </button>
+      </div>
 
       {/* Câu nghe: chỉ có nút phát, script ẩn cho tới khi được phép xem */}
       {isListening ? (
@@ -304,7 +324,7 @@ function QuestionCard({ q, delay = 0, chosen, onAnswer, testMode, locked, furiga
 /* =========================================================
  * BÀI ĐỌC
  * =======================================================*/
-function ReadingPassage({ passage, answers, onAnswer, testMode, locked, furigana, numberOf }) {
+function ReadingPassage({ passage, answers, onAnswer, unsure, onToggleUnsure, testMode, locked, furigana, numberOf }) {
   return (
     <div className="reading-passage">
       <div className="reading-box">
@@ -332,8 +352,10 @@ function ReadingPassage({ passage, answers, onAnswer, testMode, locked, furigana
             delay={idx * 60}
             chosen={answers[q.id]}
             onAnswer={onAnswer}
+            unsure={!!unsure[q.id]}
+            onToggleUnsure={onToggleUnsure}
             testMode={testMode}
-              locked={locked}
+            locked={locked}
             furigana={furigana}
           />
         ))}
@@ -350,6 +372,8 @@ function SectionBlock({
   startDelay = 0,
   answers,
   onAnswer,
+  unsure,
+  onToggleUnsure,
   onResetSection,
   testMode,
   locked,
@@ -415,6 +439,8 @@ function SectionBlock({
               delay={startDelay + idx * 80}
               chosen={answers[q.id]}
               onAnswer={onAnswer}
+              unsure={!!unsure[q.id]}
+              onToggleUnsure={onToggleUnsure}
               testMode={testMode}
               locked={locked}
               furigana={furigana}
@@ -428,6 +454,8 @@ function SectionBlock({
               passage={passage}
               answers={answers}
               onAnswer={onAnswer}
+              unsure={unsure}
+              onToggleUnsure={onToggleUnsure}
               testMode={testMode}
               locked={locked}
               furigana={furigana}
@@ -454,6 +482,29 @@ function SectionBlock({
  * luôn hiện và chấm cả đề (trước đây lọc "Từ vựng" rồi thi thử là chỉ chấm phần
  * từ vựng /120, lẫn vào lịch sử với các lần thi đủ đề).
  */
+function UnsureQuestions({ ids, numberOf }) {
+  if (!ids.length) return null;
+  return (
+    <nav className="exm-unsure-list" aria-label="Xem lại các câu phân vân">
+      <strong>Câu phân vân ({ids.length})</strong>
+      {ids.map((id) => (
+        <button
+          key={id}
+          type="button"
+          className="filter-btn"
+          onClick={() => {
+            const question = document.getElementById(questionAnchor(id));
+            question?.focus({ preventScroll: true });
+            question?.scrollIntoView({ block: "start" });
+          }}
+        >
+          Câu {numberOf(id)}
+        </button>
+      ))}
+    </nav>
+  );
+}
+
 function ExamCard({ exam, sectionFilter, globalMode, furigana }) {
   const [expanded, setExpanded] = useState(true);
   // Đề thi thử dở dang từ bản cũ: chuyển sang đồng hồ thật trước lần vẽ đầu.
@@ -468,6 +519,7 @@ function ExamCard({ exam, sectionFilter, globalMode, furigana }) {
   const visibleSections =
     testMode || !sectionFilter ? exam.sections : exam.sections.filter(sectionFilter);
   const hiddenCount = exam.sections.length - visibleSections.length;
+  const unsureIds = visibleSections.flatMap(getQuestionIds).filter((id) => state.unsure[id]);
 
   const numbering = useMemo(() => {
     const map = new Map();
@@ -497,6 +549,8 @@ function ExamCard({ exam, sectionFilter, globalMode, furigana }) {
     if (!testMode) recordReview(1, ok);
     setState(loadExam(exam.id));
   };
+
+  const onToggleUnsure = (qid) => setState(toggleUnsureQuestion(exam.id, qid));
 
   const onResetSection = (qids) => {
     if (locked) return;
@@ -547,7 +601,8 @@ function ExamCard({ exam, sectionFilter, globalMode, furigana }) {
   };
 
   const doReset = () => {
-    if (answeredCount > 0 && !window.confirm("Xoá toàn bộ bài làm của đề này?")) return;
+    if ((answeredCount > 0 || Object.keys(state.unsure).length > 0) &&
+      !window.confirm("Xoá toàn bộ bài làm của đề này?")) return;
     resetExam(exam.id);
     setResult(null);
     setHideResult(false);
@@ -655,6 +710,8 @@ function ExamCard({ exam, sectionFilter, globalMode, furigana }) {
             </button>
           )}
 
+          <UnsureQuestions ids={unsureIds} numberOf={numberOf} />
+
           <div className="exam-card__sections">
             {visibleSections.map((section, idx) => (
               <SectionBlock
@@ -663,6 +720,8 @@ function ExamCard({ exam, sectionFilter, globalMode, furigana }) {
                 startDelay={idx * 80}
                 answers={state.answers}
                 onAnswer={onAnswer}
+                unsure={state.unsure}
+                onToggleUnsure={onToggleUnsure}
                 onResetSection={onResetSection}
                 testMode={testMode}
                 locked={locked}
@@ -671,6 +730,7 @@ function ExamCard({ exam, sectionFilter, globalMode, furigana }) {
               />
             ))}
           </div>
+          <UnsureQuestions ids={unsureIds} numberOf={numberOf} />
           {hiddenCount > 0 && (
             <div className="exm-hidden-note">
               Đang ẩn {hiddenCount} phần khác của đề theo bộ lọc “Phần thi”.
@@ -981,10 +1041,10 @@ function ExamHistory({ onBack }) {
 /* =========================================================
  * TAB CHÍNH
  * =======================================================*/
-export default function ExercisesTab() {
-  const [activeExam, setActiveExam] = useState("all");
+export default function ExercisesTab({ initialExamId, initialView = "exams" }) {
+  const [activeExam, setActiveExam] = useState(initialExamId || "all");
   const [activeSectionType, setActiveSectionType] = useState("all");
-  const [view, setView] = useState("exams"); // exams | mistakes | history
+  const [view, setView] = useState(initialView); // exams | mistakes | history
   const [globalMode, setGlobalMode] = useState(null);
   const [furigana, setFurigana] = useState(() => loadSettings().showFurigana);
 

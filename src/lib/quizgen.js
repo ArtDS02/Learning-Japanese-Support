@@ -24,6 +24,8 @@ import kanaData from "../data/kana.json";
 import pairsData from "../data/minimal-pairs.json";
 import { shuffle } from "./random";
 import { similarKanji } from "./kanjiSimilar";
+import { kanjiWords, wordLevels, wordTopics } from "./kanjiWords";
+import { lookalikeGroups } from "./kanjiLookalikes";
 import { loadSrs, replaceState } from "./srs";
 import { readJSON, writeJSON } from "./storage";
 
@@ -593,6 +595,170 @@ export function kanjiConfusable() {
     .filter(Boolean);
 }
 
+/**
+ * Từ Kanji → cách đọc. Nhiễu ưu tiên từ có chung chữ (学校 ↔ 学生, 高校), vì cách đọc
+ * khác hẳn thì nhận ra một chữ là loại được hết.
+ */
+export function kanjiWordReading() {
+  return kanjiWords.map((w) => {
+    const near = kanjiWords.filter((o) => o.reading !== w.reading && w.kanji.some((k) => o.word.includes(k.char)));
+    const sameTopic = kanjiWords.filter((o) => o.topic === w.topic);
+    const wrong = distractors(near, w.reading, 3, (o) => o.reading).map((o) => o.reading);
+    for (const o of shuffle(sameTopic)) {
+      if (wrong.length >= 3) break;
+      if (o.reading !== w.reading && !wrong.includes(o.reading)) wrong.push(o.reading);
+    }
+    const topic = wordTopics.find((t) => t.id === w.topic);
+    return {
+      id: w.id,
+      deck: "kanji",
+      kind: "choice",
+      prompt: "Từ này đọc là gì?",
+      question: w.word,
+      sub: `${topic.label} · ${wordLevels.find((l) => l.id === w.level).label}`,
+      choices: mcChoices(w.reading, wrong),
+      answer: w.reading,
+      explanation: `${w.word} (${w.reading}) — ${w.meaning}${w.hanviet ? ` · Hán Việt: ${w.hanviet}` : ""}`,
+      asksReading: true,
+      reveal: w.word,
+      speakBack: w.reading,
+      tag: "Từ Kanji → Cách đọc",
+    };
+  });
+}
+
+/**
+ * Phân biệt chữ dễ nhầm: điền chữ còn thiếu vào một từ ví dụ (＿校 · がっこう), chọn
+ * trong chính nhóm chữ trông giống nhau. Cách đọc và nghĩa của từ cho biết đó là từ
+ * nào, nên chỉ có một chữ đúng.
+ */
+export function kanjiLookalike() {
+  return lookalikeGroups.flatMap((g) =>
+    g.items.filter((it) => it.example).map(({ kanji, note, example }) => ({
+      id: `look:${g.id}:${kanji.char}`,
+      group: g.id,
+      deck: "kanji",
+      kind: "choice",
+      prompt: "Chữ nào đúng?",
+      question: example.word.replace(kanji.char, BLANK),
+      sub: `${example.reading} — ${example.meaning}`,
+      choices: shuffle([...g.chars]),
+      answer: kanji.char,
+      reveal: example.word,
+      speakBack: example.reading,
+      explanation: `${kanji.char} (${kanji.hanviet}) — ${kanji.meaning}: ${note} · 💡 ${g.tip}`,
+      tag: "Chữ dễ nhầm",
+    })),
+  );
+}
+
+// ── Luyện thi N5: hai dạng câu của phần chữ Hán ─────────────────────────────
+
+const examWords = () => kanjiWords.filter((w) => w.n5);
+
+// Nhóm âm đổi qua lại được: thanh ↔ đục ↔ bán đục.
+const VOICING = ["かが", "きぎ", "くぐ", "けげ", "こご", "さざ", "しじ", "すず", "せぜ", "そぞ",
+  "ただ", "てで", "とど", "はばぱ", "ひびぴ", "ふぶぷ", "へべぺ", "ほぼぽ"];
+const O_ROW = "おこごそぞとどのほぼぽもよょろ";
+const U_ROW = "うくぐすずつぬふぶぷむゆゅる";
+const E_ROW = "えけげせぜてでねへべぺめれ";
+const GEMINATE_BEFORE = "かきくけこさしすせそたちつてとぱぴぷぺぽ";
+
+/**
+ * Cách đọc SAI kiểu đề thi: sửa đúng MỘT chỗ — thêm/bớt âm dài, thêm/bớt っ, đổi
+ * âm thanh ↔ đục. Chỉ sửa một chỗ để không vô tình ra một cách đọc đúng khác
+ * (日本: にほん → にっぽん cần hai chỗ nên không bao giờ sinh ra).
+ */
+function trapReadings(reading) {
+  const r = [...reading];
+  const out = new Set();
+  const put = (arr) => out.add(arr.join(""));
+  r.forEach((ch, i) => {
+    const prev = r[i - 1] || "";
+    const next = r[i + 1] || "";
+    const group = VOICING.find((g) => g.includes(ch));
+    if (group) [...group].filter((c) => c !== ch).forEach((c) => put([...r.slice(0, i), c, ...r.slice(i + 1)]));
+    if (ch === "っ") put([...r.slice(0, i), ...r.slice(i + 1)]);
+    if (prev && GEMINATE_BEFORE.includes(ch) && !"っんーゃゅょ".includes(prev)) put([...r.slice(0, i), "っ", ...r.slice(i)]);
+    if (prev && ((ch === "う" && (O_ROW + U_ROW).includes(prev)) || (ch === "い" && E_ROW.includes(prev)))) {
+      put([...r.slice(0, i), ...r.slice(i + 1)]);
+    }
+    if (O_ROW.includes(ch) && !"うっん".includes(next)) put([...r.slice(0, i + 1), "う", ...r.slice(i + 1)]);
+  });
+  out.delete(reading);
+  return [...out].filter((s) => s && !/^[っゃゅょー]/.test(s));
+}
+
+/** 漢字読み: nhìn từ Kanji, chọn cách đọc. Nhiễu là cách đọc gài bẫy như đề thật. */
+export function n5KanjiReading() {
+  const readings = new Set(kanjiWords.map((w) => w.reading));
+  return examWords().map((w) => {
+    const wrong = shuffle(trapReadings(w.reading)).slice(0, 3);
+    // Từ quá ngắn sinh không đủ bẫy (見る) → bù bằng cách đọc của từ thật: trước hết từ
+    // có chung chữ (見せる, 見える), rồi từ cùng chủ đề có cùng đuôi kana.
+    const tail = w.reading.slice(-1);
+    const near = shuffle(kanjiWords.filter((x) => x.kanji.some((k) => w.word.includes(k.char))));
+    const sameTail = shuffle(kanjiWords.filter((x) => x.topic === w.topic && x.reading.endsWith(tail)));
+    for (const o of [...near, ...sameTail, ...shuffle(kanjiWords.filter((x) => x.topic === w.topic))]) {
+      if (wrong.length >= 3) break;
+      if (o.reading !== w.reading && !wrong.includes(o.reading)) wrong.push(o.reading);
+    }
+    return {
+      id: w.id,
+      deck: "kanji",
+      kind: "choice",
+      prompt: "漢字読み · Từ này đọc là gì?",
+      question: w.word,
+      sub: "Chọn cách đọc đúng",
+      choices: mcChoices(w.reading, wrong),
+      answer: w.reading,
+      explanation: [
+        `${w.word} (${w.reading}) — ${w.meaning}`,
+        w.note && `⚠️ ${w.note}`,
+        wrong.some((x) => !readings.has(x)) && "Đáp án bẫy chỉ lệch âm dài, っ hoặc âm đục so với cách đọc đúng — giống đề thi thật.",
+      ].filter(Boolean).join(" · "),
+      asksReading: true,
+      reveal: w.word,
+      speakBack: w.reading,
+      tag: "N5 · 漢字読み",
+    };
+  });
+}
+
+/** 表記: nhìn hiragana, chọn chữ Kanji. Nhiễu thay một chữ bằng chữ trông giống (学校 → 学枚). */
+export function n5KanjiWriting() {
+  return examWords().map((w) => {
+    // Không lấy chữ nào cũng đọc như vậy — đó sẽ là một đáp án đúng thứ hai.
+    const homophones = new Set(kanjiWords.filter((o) => o.reading === w.reading).map((o) => o.word));
+    const fakes = [];
+    for (const k of w.kanji) {
+      for (const { kanji: s } of similarKanji(k.id, 4)) fakes.push(w.word.split(k.char).join(s.char));
+    }
+    const wrong = shuffle([...new Set(fakes)].filter((f) => !homophones.has(f))).slice(0, 3);
+    for (const o of shuffle(kanjiWords.filter((x) => x.kanji.some((k) => w.word.includes(k.char))))) {
+      if (wrong.length >= 3) break;
+      if (!homophones.has(o.word) && !wrong.includes(o.word)) wrong.push(o.word);
+    }
+    for (const o of shuffle(kanjiWords.filter((x) => x.topic === w.topic))) {
+      if (wrong.length >= 3) break;
+      if (!homophones.has(o.word) && !wrong.includes(o.word)) wrong.push(o.word);
+    }
+    return {
+      id: `kwh:${w.word}`,
+      deck: "kanji",
+      kind: "choice",
+      prompt: "表記 · Từ này viết bằng Kanji thế nào?",
+      question: w.reading,
+      sub: w.meaning,
+      choices: mcChoices(w.word, wrong),
+      answer: w.word,
+      explanation: `${w.word} (${w.reading}) — ${w.meaning}${w.hanviet ? ` · Hán Việt: ${w.hanviet}` : ""}`,
+      speak: w.reading,
+      tag: "N5 · 表記",
+    };
+  });
+}
+
 // ── Nghe (sinh từ chính data — dùng TTS thay vì file audio) ──────────────────
 
 export function listenWordToMeaning() {
@@ -742,9 +908,13 @@ export const QUIZ_SETS = [
   { id: "vocab-type", tab: "vocabulary", deck: "vocab", icon: "⌨️", label: "Nghĩa → gõ từ", desc: "Recall chủ động, chấp nhận kana hoặc romaji", gen: vocabTyping },
 
   // Kanji
+  { id: "kanji-n5-read", tab: "kanji", deck: "kanji", icon: "🎯", label: "N5 · 漢字読み (chọn cách đọc)", desc: "Đáp án nhiễu gài bẫy âm dài, っ, âm đục như đề thật", gen: n5KanjiReading },
+  { id: "kanji-n5-write", tab: "kanji", deck: "kanji", icon: "✍️", label: "N5 · 表記 (chọn chữ Kanji)", desc: "Nhìn hiragana, chọn chữ đúng giữa các chữ trông giống nhau", gen: n5KanjiWriting },
+  { id: "kanji-word-read", tab: "kanji", deck: "kanji", icon: "📚", label: "Từ Kanji → cách đọc", desc: `${kanjiWords.length} từ theo chủ đề, thông dụng đến nâng cao`, gen: kanjiWordReading },
   { id: "kanji-mean-char", tab: "kanji", deck: "kanji", icon: "🔎", label: "Nghĩa → chọn Kanji", desc: "Đảo chiều so với flashcard", gen: kanjiMeaningToChar },
   { id: "kanji-char-mean", tab: "kanji", deck: "kanji", icon: "🈳", label: "Kanji → chọn nghĩa", desc: `Kiểm tra nhanh ${kanjiData.kanji.length} kanji`, gen: kanjiCharToMeaning },
   { id: "kanji-read-char", tab: "kanji", deck: "kanji", icon: "🔉", label: "Cách đọc → chọn Kanji", desc: "Luyện âm On/Kun", gen: kanjiReadingToChar },
+  { id: "kanji-lookalike", tab: "kanji", deck: "kanji", icon: "🔍", label: "Phân biệt chữ dễ nhầm", desc: `${lookalikeGroups.length} nhóm chữ trông giống nhau (人・入・八, 待・持・時) — điền đúng chữ vào từ`, gen: kanjiLookalike },
   { id: "kanji-confusable", tab: "kanji", deck: "kanji", icon: "⚠️", label: "Kanji dễ nhầm", desc: "Phân biệt các chữ chung bộ thủ / thành phần (休・体, 大・犬・太)", gen: kanjiConfusable },
 
   // Nghe

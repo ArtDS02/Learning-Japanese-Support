@@ -13,6 +13,7 @@ export const OWNED_KEYS = [
   "tts_cfg_v1", // cấu hình giọng đọc
   "vocab_marked_ids", // từ đã đánh dấu
   "kanji_marked", // kanji đã đánh dấu
+  "kanji_word_marked", // từ Kanji (tab Từ Kanji theo chủ đề) đã đánh dấu
   "kanji_learned", // (cũ) kanji đánh dấu tay — giữ để không mất dữ liệu người dùng
   "kana:quiz:cfg", // cấu hình quiz kana
   "minna1_v1", // Minna no Nihongo 1: tiến độ từng bài, câu sai, romaji/furigana

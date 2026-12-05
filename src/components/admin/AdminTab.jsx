@@ -10,6 +10,7 @@ const FILES = [
   { id: "grammar",        icon: "⚙️", label: "Ngữ pháp" },
   { id: "kanji",          icon: "🈳", label: "Kanji" },
   { id: "kanji-strokes",  icon: "✍️", label: "Nét kanji" },
+  { id: "kanji-words",    icon: "📚", label: "Từ Kanji" },
   { id: "kana",           icon: "🔤", label: "Kana" },
   { id: "numbers",        icon: "🔢", label: "Số đếm" },
   { id: "modifiers",      icon: "🎨", label: "Từ bổ nghĩa" },

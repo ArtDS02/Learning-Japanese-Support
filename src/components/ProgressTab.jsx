@@ -26,6 +26,7 @@ import { deckPoolStats, describeCard, buildHardSession, kanaPool } from "../lib/
 // ngay khi mở app nên không được kéo thêm ~80KB data của tab Từ bổ nghĩa vào
 // lần tải đầu (xem ghi chú trong lib/modifiers.js).
 import { describeModifier, modifierPoolStats } from "../lib/modifiers";
+import { kanjiWordById, kanjiWordCard } from "../lib/kanjiWords";
 import { loadSettings } from "../lib/userdata";
 import { loadHistory, mistakeEntries } from "../lib/examStore";
 import { noteCount, loadCustomCards } from "../lib/userdata";
@@ -384,8 +385,10 @@ export default function ProgressTab({ onGoTo }) {
           <>
             <div className="pgx-hard">
               {hardest.map(({ deck, id, card }) => {
-                const info =
-                  deck === "modifiers" ? describeModifier(id) : describeCard(deck, id, mistakes);
+                const word = deck === "kanji" ? kanjiWordById(id) : null;
+                const info = word
+                  ? { title: word.word, sub: `${word.reading} — ${word.meaning}` }
+                  : deck === "modifiers" ? describeModifier(id) : describeCard(deck, id, mistakes);
                 const meta = deckMeta(deck);
                 return (
                   <div key={`${deck}:${id}`} className="pgx-hardrow" style={{ "--c": meta.color }}>
@@ -397,7 +400,10 @@ export default function ProgressTab({ onGoTo }) {
                 );
               })}
             </div>
-            <button className="pgx-hardbtn" onClick={() => setHardItems(buildHardSession(hardest, mistakes))}>
+            <button className="pgx-hardbtn" onClick={() => setHardItems([
+              ...buildHardSession(hardest, mistakes),
+              ...hardest.map((h) => h.deck === "kanji" && kanjiWordById(h.id)).filter(Boolean).map(kanjiWordCard),
+            ])}>
               🎯 Ôn ngay {hardest.length} thẻ khó nhất
             </button>
           </>

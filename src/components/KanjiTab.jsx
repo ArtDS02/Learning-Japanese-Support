@@ -1,13 +1,16 @@
 import { useState, useMemo, useRef, useEffect } from "react";
 import kanjiData from "../data/kanji.json";
-import { getCard, getStatus, getStats, orderForStudy, rateCard, MASTERED_BOX } from "../lib/srs";
-import { kanjiCard } from "../lib/session";
+import { getCard, getStatus, getStats, needsReview, orderForStudy, rateCard, MASTERED_BOX } from "../lib/srs";
+import { kanjiCard, kanjiRecallCard, newQuotaLeft } from "../lib/session";
 import { vocabWithKanji } from "../lib/searchIndex";
 import { similarKanji } from "../lib/kanjiSimilar";
-import { shuffle } from "../lib/random";
+import { kanjiWords, wordLevels, wordsWithKanji } from "../lib/kanjiWords";
 import { openKanjiPracticeSheet } from "../lib/kanjiSheet";
 import { exportKanjiPdf } from "../lib/kanjiPdf";
 import { loadStrokes, strokesReady, withStrokes, useKanjiStrokes } from "../lib/kanjiStrokes";
+import KanjiWords from "./KanjiWords";
+import KanjiLookalikes from "./KanjiLookalikes";
+import { groupsWithKanji, lookalikeGroups } from "../lib/kanjiLookalikes";
 import StudyRunner from "./common/StudyRunner";
 import QuizHub from "./common/QuizHub";
 import SpeakButton from "./common/SpeakButton";
@@ -16,11 +19,13 @@ import WritePad from "./common/WritePad";
 import Modal from "./common/Modal";
 import FilterRow from "./common/FilterRow";
 import { useDataVersion } from "../lib/useDataVersion";
-import { readJSON, writeJSON } from "../lib/storage";
+import { dayKey, readJSON, writeJSON } from "../lib/storage";
 import "../styles/tabs/kanji.css";
 import "../styles/tabs/kanji-extra.css";
 
 const MARKED_KEY = "kanji_marked";
+const SHORT_SESSION_SIZE = 5;
+const kanjiId = (kanji) => kanji.id;
 
 /**
  * "Đã học" nay được SUY RA từ SRS (box >= MASTERED_BOX) thay vì là một set đánh
@@ -44,7 +49,8 @@ export default function KanjiTab({ initialSearch }) {
       return new Set();
     }
   });
-  const [study, setStudy] = useState(null); // { list, label }
+  const [study, setStudy] = useState(null);
+  const [view, setView] = useState("chars"); // chars | words | look
   const [showQuiz, setShowQuiz] = useState(false);
   const [printMode, setPrintMode] = useState(false); // chọn kanji để xuất tập viết
   const [printSel, setPrintSel] = useState(() => new Set());
@@ -226,18 +232,16 @@ export default function KanjiTab({ initialSearch }) {
 
   const selectedKanji = () => kanjiData.kanji.filter((k) => printSel.has(k.id));
 
-  const startStudy = (list, label, { random = false } = {}) => {
+  const startStudy = (list, label, { write = false, daily = false } = {}) => {
     if (!list.length) return;
+    const ordered = write || daily ? list : orderForStudy(list, "kanji", kanjiId);
     setStudy({
       label,
-      list: random ? shuffle(list) : orderForStudy(list, "kanji", (k) => k.id),
+      items: ordered.map(write ? kanjiRecallCard : kanjiCard),
+      write,
+      daily,
     });
   };
-
-  const studyItems = useMemo(
-    () => (study ? study.list.map(kanjiCard) : []),
-    [study],
-  );
 
   // Điều hướng bàn phím trong modal (Esc do <Modal> lo).
   useEffect(() => {
@@ -260,9 +264,15 @@ export default function KanjiTab({ initialSearch }) {
   if (study) {
     return (
       <StudyRunner
-        items={studyItems}
+        items={study.items}
         title={`🃏 ${study.label}`}
-        subtitle="Chấm 3 mức: Quên · Mơ hồ · Nhớ — thẻ lên L4 là tính đã thuộc"
+        subtitle={study.hint
+          ? study.hint
+          : study.write
+          ? "Nhìn nghĩa, viết chữ theo trí nhớ rồi lật thẻ để đối chiếu."
+          : "Nghĩ ra nghĩa hoặc một từ có chữ này trước khi lật thẻ."}
+        sessionScope={study.write ? "kanji-write" : undefined}
+        persistSession={!study.daily && !study.hint}
         color="#a78bfa"
         onExit={() => {
           setStudy(null);
@@ -270,6 +280,23 @@ export default function KanjiTab({ initialSearch }) {
       />
     );
   }
+
+  const today = dayKey();
+  const ordered = orderForStudy(filtered, "kanji", kanjiId);
+  const studied = ordered
+    .map((kanji) => ({ kanji, card: getCard("kanji", kanji.id) }))
+    .filter(({ card }) => card.box)
+    .sort((a, b) => (b.card.lapses || 0) - (a.card.lapses || 0));
+  const due = studied.filter(({ card }) => needsReview("kanji", card, today))
+    .slice(0, SHORT_SESSION_SIZE).map(({ kanji }) => kanji);
+  const newLimit = Math.min(SHORT_SESSION_SIZE - due.length, newQuotaLeft());
+  const unseen = newLimit > 0 ? filtered.filter((kanji) => !getCard("kanji", kanji.id).box) : [];
+  const fresh = [
+    ...unseen.filter((kanji) => kanji.level === "N5"),
+    ...unseen.filter((kanji) => kanji.level !== "N5"),
+  ].slice(0, newLimit);
+  const daily = [...due, ...fresh];
+  const writing = studied.slice(0, SHORT_SESSION_SIZE).map(({ kanji }) => kanji);
 
   return (
     <div>
@@ -288,10 +315,81 @@ export default function KanjiTab({ initialSearch }) {
         </p>
       </div>
 
+      <div className="kw-switch" role="group" aria-label="Cách xem">
+        <button
+          className={`filter-btn ${view === "chars" ? "filter-btn--active" : ""}`}
+          style={{ "--c": "#a78bfa" }}
+          aria-pressed={view === "chars"}
+          onClick={() => setView("chars")}
+        >
+          🈳 Từng chữ ({kanjiData.kanji.length})
+        </button>
+        <button
+          className={`filter-btn ${view === "words" ? "filter-btn--active" : ""}`}
+          style={{ "--c": "#a78bfa" }}
+          aria-pressed={view === "words"}
+          onClick={() => setView("words")}
+        >
+          📚 Từ Kanji theo chủ đề ({kanjiWords.length})
+        </button>
+        <button
+          className={`filter-btn ${view === "look" ? "filter-btn--active" : ""}`}
+          style={{ "--c": "#a78bfa" }}
+          aria-pressed={view === "look"}
+          onClick={() => setView("look")}
+        >
+          🔍 Chữ dễ nhầm ({lookalikeGroups.length} nhóm)
+        </button>
+      </div>
+
+      {view === "look" && (
+        <KanjiLookalikes
+          onStudy={(items, label, hint) => setStudy({ label, items, hint })}
+          onOpenKanji={openKanji}
+        />
+      )}
+
+      {view === "words" && (
+        <KanjiWords
+          onStudy={(items, label, hint) => setStudy({ label, items, hint })}
+          onOpenKanji={openKanji}
+        />
+      )}
+
+      {view === "chars" && (
+        <>
       {/* Hành động học */}
       <div className="voc-actions">
         <button
           className="voc-act voc-act--primary"
+          style={{ "--c": "#a78bfa" }}
+          disabled={!daily.length}
+          onClick={() => startStudy(daily, "Ôn Kanji hôm nay", { daily: true })}
+        >
+          <span className="voc-act__icon" aria-hidden="true">📅</span>
+          <span className="voc-act__body">
+            <span className="voc-act__title">Ôn Kanji hôm nay</span>
+            <span className="voc-act__sub">
+              {daily.length ? `${due.length} chữ cần ôn · ${fresh.length} chữ mới` : "Bộ lọc này chưa có chữ cần ôn hoặc chữ mới theo lịch"}
+            </span>
+          </span>
+        </button>
+        <button
+          className="voc-act"
+          style={{ "--c": "#22d3ee" }}
+          disabled={!writing.length}
+          onClick={() => startStudy(writing, "Viết Kanji từ trí nhớ", { write: true })}
+        >
+          <span className="voc-act__icon" aria-hidden="true">✍️</span>
+          <span className="voc-act__body">
+            <span className="voc-act__title">Viết từ trí nhớ</span>
+            <span className="voc-act__sub">
+              {writing.length ? `${writing.length} chữ đã học · ưu tiên chữ hay quên` : "Học vài chữ trước để mở bài viết"}
+            </span>
+          </span>
+        </button>
+        <button
+          className="voc-act"
           style={{ "--c": "#a78bfa" }}
           onClick={() => startStudy(filtered, `Flashcard (${filtered.length} kanji)`)}
         >
@@ -325,7 +423,7 @@ export default function KanjiTab({ initialSearch }) {
           <span className="voc-act__icon" aria-hidden="true">🎯</span>
           <span className="voc-act__body">
             <span className="voc-act__title">Luyện tập</span>
-            <span className="voc-act__sub">Nghĩa → Kanji · cách đọc → Kanji · chữ dễ nhầm</span>
+            <span className="voc-act__sub">Từ Kanji → cách đọc · nghĩa → Kanji · chữ dễ nhầm</span>
           </span>
         </button>
       </div>
@@ -615,6 +713,9 @@ export default function KanjiTab({ initialSearch }) {
         </div>
       )}
 
+        </>
+      )}
+
       {selectedIdx !== null && filtered[selectedIdx] && (
         <KanjiModal
           kanji={filtered[selectedIdx]}
@@ -630,6 +731,7 @@ export default function KanjiTab({ initialSearch }) {
           onToggleMark={() => toggleMark(filtered[selectedIdx].id)}
           onFilterRadical={(ch) => {
             setSelectedIdx(null);
+            setView("chars");
             setActiveCategory("all");
             setRadicalFilter(ch);
           }}
@@ -810,10 +912,22 @@ function KanjiModal({
 }) {
   const [tab, setTab] = useState("info"); // info | write
   const strokes = useKanjiStrokes(kanji.id);
-  const similar = similarKanji(kanji.id, 4); // đã cache trong kanjiSimilar.js
+  const looks = groupsWithKanji(kanji.char);
+  // Chữ đã có trong nhóm soạn sẵn thì không lặp lại ở danh sách tự tìm.
+  const inLooks = new Set(looks.flatMap((g) => [...g.chars]));
+  const similar = similarKanji(kanji.id, 4).filter(({ kanji: o }) => !inLooks.has(o.char));
   const card = getCard("kanji", kanji.id);
   const status = getStatus(card);
-  const related = useMemo(() => vocabWithKanji(kanji.char), [kanji.char]);
+  // Từ đã nằm ở "Ví dụ từ ghép" thì không lặp lại ở hai mục dưới.
+  const { common, related } = useMemo(() => {
+    const seen = new Set(kanji.examples.map((e) => e.word));
+    const fresh = wordsWithKanji(kanji.char).filter((w) => !seen.has(w.word));
+    fresh.forEach((w) => seen.add(w.word));
+    return {
+      common: fresh,
+      related: vocabWithKanji(kanji.char).filter((w) => !seen.has(w.kanji || w.japanese)),
+    };
+  }, [kanji]);
 
   // Tách chữ thành các mảnh có nghĩa. Đảm bảo bộ thủ luôn xuất hiện: nếu bộ là
   // một chữ khác mà KanjiVG không tách ra ở cấp 1 (来→木, 合→人) thì chèn thêm;
@@ -944,6 +1058,30 @@ function KanjiModal({
             </div>
           )}
 
+          {looks.length > 0 && (
+            <div className="km-similar">
+              <div className="km-examples-label">🔍 Cách phân biệt với chữ giống</div>
+              {looks.map((g) => (
+                <div key={g.id} className="km-look">
+                  <p className="km-look__tip">💡 {g.tip}</p>
+                  {g.items.map(({ kanji: o, note }) => (
+                    <div key={o.id} className={`km-look__row ${o.id === kanji.id ? "is-self" : ""}`}>
+                      <button
+                        lang="ja"
+                        disabled={o.id === kanji.id}
+                        onClick={() => onOpenKanji?.(o.id)}
+                        title={o.id === kanji.id ? undefined : `Mở chữ ${o.char}`}
+                      >
+                        {o.char}
+                      </button>
+                      <span>{note}</span>
+                    </div>
+                  ))}
+                </div>
+              ))}
+            </div>
+          )}
+
           {/* ⚠️ Chữ trông giống — ẩn khi không có chữ nào đủ giống (không ghép gượng). */}
           {similar.length > 0 && (
             <div className="km-similar">
@@ -984,6 +1122,30 @@ function KanjiModal({
               </div>
             ))}
           </div>
+
+          {common.length > 0 && (
+            <div className="km-related">
+              <div className="km-examples-label">Từ thường gặp có chữ {kanji.char}</div>
+              <div className="kanji-modal__examples">
+                {common.map((w) => {
+                  const level = wordLevels.find((l) => l.id === w.level);
+                  return (
+                    <div key={w.id} className="kanji-modal__example">
+                      <div>
+                        <div className="kanji-modal__example-word">
+                          {w.word}
+                          <SpeakButton text={w.reading} size="sm" />
+                          <span className="km-words__level" style={{ "--c": level.color }}>{level.label}</span>
+                        </div>
+                        <div className="kanji-modal__example-reading">{w.reading}</div>
+                      </div>
+                      <div className="kanji-modal__example-meaning">{w.meaning}</div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
 
           {/* Liên kết chéo: từ vựng N5 dùng kanji này */}
           {related.length > 0 && (

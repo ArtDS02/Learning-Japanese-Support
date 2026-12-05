@@ -8,6 +8,7 @@ import { writeRaw } from "../../lib/storage";
 import { cardKey, sessionKey, loadRun, saveRun, clearRun } from "../../lib/runstate";
 import { speak, ttsSupported, hasJaVoice } from "../../lib/tts";
 import SpeakButton from "./SpeakButton";
+import WritePad from "./WritePad";
 import NoteBox from "./NoteBox";
 import Ruby from "./Ruby";
 import "../../styles/common/runner.css";
@@ -34,9 +35,10 @@ const FRESH = (items) => ({ queue: items, graded: [], stats: EMPTY_STATS, missed
  * nguyên điểm. Lọc theo ID nên không phụ thuộc thứ tự — SRS có sắp lại thẻ giữa
  * hai lần vào vẫn nối tiếp đúng chỗ.
  */
-function resumeSession(items) {
+function resumeSession(items, scope) {
   if (!items.length) return { key: null, ...FRESH(items) };
-  const key = sessionKey(items);
+  const cardsKey = sessionKey(items);
+  const key = scope ? `${scope}:${cardsKey}` : cardsKey;
   const saved = loadRun(key);
   if (!saved) return { key, ...FRESH(items) };
 
@@ -77,14 +79,21 @@ function Runner({
   onExit,
   srs = true,
   color = "#a78bfa",
+  sessionScope,
+  persistSession = true,
 }) {
   const settings = loadSettings();
   // Chạy trong lúc render (không phải effect) để phiên học dở hiện ra ngay từ lượt
   // vẽ đầu, không nháy qua thẻ số 1.
-  const session = useMemo(() => resumeSession(items), [items]);
+  // Phiên dựng từ lịch ôn mới nhất có thể cần hỏi lại chữ vừa chấm Quên.
+  const session = useMemo(
+    () => persistSession ? resumeSession(items, sessionScope) : { key: null, ...FRESH(items) },
+    [items, sessionScope, persistSession],
+  );
   const [queue, setQueue] = useState(session.queue);
   const [pos, setPos] = useState(0);
   const [revealed, setRevealed] = useState(false);
+  const [firstFlash, setFirstFlash] = useState(null);
   const [selected, setSelected] = useState(null);
   const [typed, setTyped] = useState("");
   const [typeOk, setTypeOk] = useState(null);
@@ -100,6 +109,11 @@ function Runner({
 
   const item = queue[pos];
   const audible = ttsSupported() && hasJaVoice();
+
+  const revealFlash = () => {
+    if (!firstFlash) setFirstFlash({ item, pos });
+    setRevealed(true);
+  };
 
   /** Ghi nhớ tiến độ — gọi sau mỗi lượt chấm, payload chỉ gồm id nên rất nhẹ. */
   const remember = useCallback(
@@ -260,6 +274,7 @@ function Runner({
     setQueue(shuffled ? shuffle(base) : base);
     setPos(0);
     setRevealed(false);
+    setFirstFlash(null);
     setSelected(null);
     setTyped("");
     setTypeOk(null);
@@ -306,13 +321,15 @@ function Runner({
       if (item.kind === "flash") {
         // e.code phòng trường hợp layout/IME báo e.key khác " "
         if (e.key === " " || e.code === "Space" || e.key === "Enter") {
+          if (tag === "BUTTON") return;
           e.preventDefault();
-          setRevealed((v) => !v);
+          if (revealed) setRevealed(false);
+          else revealFlash();
         } else if (e.key === "ArrowRight") {
           // → : chưa lật thì hiện đáp án, đã lật thì sang thẻ sau (không chấm)
           e.preventDefault();
           if (revealed) goTo(pos + 1);
-          else setRevealed(true);
+          else revealFlash();
         } else if (e.key === "ArrowLeft") {
           e.preventDefault();
           goTo(pos - 1);
@@ -435,7 +452,7 @@ function Runner({
     queue.length - (revealed && item.kind !== "flash" ? pos + 1 : pos) > 1;
 
   return (
-    <div className="runner" style={{ "--c": item.color || color }}>
+    <div className={`runner${item.writePrompt ? " runner--write" : ""}`} style={{ "--c": item.color || color }}>
       {/* Thanh trên */}
       <div className="run-top">
         <button className="run-exit" onClick={onExit} title="Thoát (Esc)">✕</button>
@@ -511,7 +528,7 @@ function Runner({
         <FlashBody
           item={item}
           revealed={revealed}
-          onFlip={() => setRevealed((v) => !v)}
+          onFlip={revealed ? () => setRevealed(false) : revealFlash}
           onRate={(rating) => commit(rating)}
           furigana={furigana}
         />
@@ -545,8 +562,26 @@ function Runner({
       {/* Điều khiển */}
       {item.kind === "flash" && (
         <>
+          {item.writePrompt && (
+            <div className="run-write">
+              <WritePad
+                key={`${pos}:${item.id}`}
+                color={color}
+                size={160}
+                hint={revealed
+                  ? <>Chữ mẫu <strong lang="ja" className="run-write__sample">{item.back}</strong></>
+                  : "Viết theo trí nhớ rồi hiện đáp án"}
+              />
+            </div>
+          )}
           {revealed && (
             <div className="run-rate">
+              {firstFlash?.item === item && firstFlash.pos === pos && (
+                <p className="run-rate__hint">
+                  Chọn <strong>Quên</strong>, <strong>Mơ hồ</strong> hoặc <strong>Nhớ</strong> để lưu
+                  mức độ nhớ và sang thẻ tiếp theo.
+                </p>
+              )}
               <button className="run-rate__btn is-forget" onClick={() => commit("forget")}>
                 😟 Quên <kbd>1</kbd>
               </button>
@@ -571,17 +606,17 @@ function Runner({
             </button>
             {revealed ? (
               <button
-                className="run-navbtn"
+                className="run-navbtn run-navbtn--skip"
                 onClick={() => goTo(pos + 1)}
                 disabled={pos + 1 >= queue.length}
-                title="Sang thẻ sau, không chấm nhớ (phím →)"
+                title="Sang thẻ sau, không lưu mức độ nhớ (phím →)"
               >
-                Tiếp →
+                Bỏ qua thẻ này
               </button>
             ) : (
               <button
                 className="run-navbtn run-navbtn--reveal"
-                onClick={() => setRevealed(true)}
+                onClick={revealFlash}
                 title="Hiện đáp án (phím → hoặc Space)"
               >
                 👁 Hiện đáp án
@@ -757,7 +792,7 @@ function FlashFaces({ item, revealed, furigana }) {
               <SpeakButton text={item.speakBack || item.speak} />
             )}
           </div>
-          <div className="run-card__back">{item.back}</div>
+          <div className="run-card__back" lang={item.writePrompt ? "ja" : undefined}>{item.back}</div>
           {item.backSub && <div className="run-card__backsub">{item.backSub}</div>}
           {item.mnemonic && <div className="run-card__mnemonic">💡 {item.mnemonic}</div>}
           {item.example && (
@@ -805,7 +840,8 @@ function ChoiceBody({ item, revealed, selected, onPick, furigana, audible }) {
       ) : (
         <>
           <div className="run-q__text">
-            <Ruby text={item.question} on={furigana} />
+            {/* Câu hỏi cách đọc: furigana chính là đáp án nên chỉ hiện sau khi chọn. */}
+            <Ruby text={item.question} on={furigana && (revealed || !item.asksReading)} />
             {item.speak && <SpeakButton text={item.speak} />}
           </div>
           {item.sub && <div className="run-q__sub">{item.sub}</div>}
@@ -834,7 +870,7 @@ function ChoiceBody({ item, revealed, selected, onPick, furigana, audible }) {
           {item.reveal && (
             <div className="run-reveal__jp">
               <Ruby text={item.reveal} on={furigana} />
-              <SpeakButton text={item.audio || item.reveal} />
+              <SpeakButton text={item.audio || item.speakBack || item.reveal} />
             </div>
           )}
           {item.explanation && <div className="run-reveal__ex">{item.explanation}</div>}

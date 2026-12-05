@@ -65,6 +65,7 @@
   --z-content: 1;
   --z-nav: 90;
   --z-header: 100;
+  --z-menu: 110;
   --z-overlay: 500;
   /* Preloader phủ lên tất cả, kể cả lớp phủ — nó là màn hình đầu tiên. */
   --z-preloader: 900;
@@ -157,7 +158,7 @@ body {
   opacity: 1;
 }
 
-/* Nhảy thẳng tới nội dung, bỏ qua 12 nút tab — chỉ hiện khi tab tới bằng phím. */
+/* Nhảy thẳng tới nội dung, bỏ qua menu — chỉ hiện khi tab tới bằng phím. */
 .skip-link {
   position: fixed;
   top: 0.5rem;
@@ -300,6 +301,7 @@ body {
 }
 
 .header__badge {
+  flex-shrink: 0;
   font-family: var(--font-mono);
   font-size: 0.6875rem;
   font-weight: 700;
@@ -313,266 +315,8 @@ body {
 }
 
 @keyframes pulse-border {
-  0%,
-  100% {
-    box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.3);
-  }
-
-  50% {
-    box-shadow: 0 0 0 0.25rem rgba(52, 211, 153, 0);
-  }
-}
-
-.tab-nav {
-  position: sticky;
-  /* +1px viền dưới của header, nếu không sẽ hở một vệt nội dung chạy qua khe. */
-  top: 0;
-  z-index: var(--z-nav);
-  background: rgba(10, 11, 15, 0.9);
-  backdrop-filter: blur(1.25rem);
-  -webkit-backdrop-filter: blur(1.25rem);
-  border-bottom: 0.0625rem solid var(--bg-border);
-  padding: 0 1.5rem;
-  transition: transform 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-
-/* Cuộn xuống → trượt khỏi màn hình (xem useHideOnScroll trong App.jsx). Đang
-   có tiêu điểm bàn phím bên trong thì luôn hiện, không để người dùng Tab vào
-   một thanh vô hình. */
-.tab-nav.is-hidden {
-  transform: translateY(-100%);
-}
-
-.tab-nav.is-hidden:focus-within,
-.bnav.is-hidden:focus-within {
-  transform: none;
-}
-
-/* ── Hàng nhóm (5 mục chính) ──
-   Màn rộng: nằm trên cùng thanh tab. Điện thoại: bản .gnav--top ẩn, bản
-   .gnav--bottom nằm trong .bnav dính đáy màn hình (xem khối max-width 768px). */
-.gnav {
-  display: flex;
-  justify-content: center;
-  gap: 0.25rem;
-  max-width: var(--container);
-  margin: 0 auto;
-  padding: 0.4375rem 0;
-}
-
-.gnav__btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4375rem;
-  background: transparent;
-  border: 0.0625rem solid transparent;
-  border-radius: var(--radius-md);
-  color: var(--text-secondary);
-  font-family: var(--font-body);
-  font-size: 0.9375rem;
-  font-weight: 600;
-  padding: 0.5rem 1.125rem;
-  white-space: nowrap;
-  cursor: pointer;
-  transition:
-    color var(--transition),
-    background var(--transition),
-    border-color var(--transition);
-}
-
-.gnav__icon {
-  font-size: 1.0625rem;
-  line-height: 1;
-}
-
-.gnav__btn:hover {
-  color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.06);
-  border-color: var(--bg-border);
-}
-
-.gnav__btn:focus-visible {
-  outline: none;
-  box-shadow: var(--focus-ring);
-}
-
-.gnav__btn--on,
-.gnav__btn--on:hover {
-  color: var(--text-primary);
-  background: var(--gradient-card);
-  border-color: rgba(167, 139, 250, 0.3);
-  box-shadow: 0 0 1rem rgba(167, 139, 250, 0.1);
-}
-
-/* Thanh đáy chỉ dùng trên điện thoại. */
-.bnav {
-  display: none;
-}
-
-/* ── Hàng tab con của nhóm đang chọn ── */
-.tab-nav__wrap {
-  position: relative;
-  max-width: var(--container);
-  margin: 0 auto;
-  border-top: 0.0625rem solid var(--bg-border);
-}
-
-/* Vệt mờ hai mép: dấu hiệu duy nhất cho biết còn tab nằm ngoài khung. Chỉ bật
-   theo class do JS đo được, nếu không thì mép trái luôn mờ dù đã ở đầu danh sách. */
-.tab-nav__wrap::before,
-.tab-nav__wrap::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 2.25rem;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity var(--transition);
-  z-index: 2;
-}
-
-.tab-nav__wrap::before {
-  left: 0;
-  background: linear-gradient(90deg, var(--bg-base), transparent);
-}
-
-.tab-nav__wrap::after {
-  right: 0;
-  background: linear-gradient(270deg, var(--bg-base), transparent);
-}
-
-.tab-nav__wrap.is-l::before,
-.tab-nav__wrap.is-r::after {
-  opacity: 1;
-}
-
-.tab-nav__inner {
-  display: flex;
-  gap: 0.25rem;
-  overflow-x: auto;
-  scrollbar-width: none;
-  padding: 0.5rem 0;
-  scroll-padding-inline: 2.5rem;
-  -webkit-overflow-scrolling: touch;
-}
-
-.tab-nav__inner::-webkit-scrollbar {
-  display: none;
-}
-
-/* Nút cuộn cho người dùng chuột — thiết bị cảm ứng vuốt được nên không cần. */
-.tab-nav__arrow {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 3;
-  width: 1.75rem;
-  height: 1.75rem;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  background: var(--bg-card);
-  border: 0.0625rem solid var(--bg-border);
-  border-radius: 50%;
-  color: var(--text-secondary);
-  font-size: 1rem;
-  line-height: 1;
-  cursor: pointer;
-  transition:
-    background var(--transition),
-    color var(--transition);
-}
-
-.tab-nav__arrow:hover {
-  background: var(--bg-card-hover);
-  color: var(--text-primary);
-}
-
-.tab-nav__arrow--l {
-  left: -0.375rem;
-}
-
-.tab-nav__arrow--r {
-  right: -0.375rem;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .tab-nav__wrap.is-l > .tab-nav__arrow--l,
-  .tab-nav__wrap.is-r > .tab-nav__arrow--r {
-    display: flex;
-  }
-}
-
-.tab-btn {
-  flex-shrink: 0;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.375rem;
-  background: transparent;
-  border: 0.0625rem solid transparent;
-  color: var(--text-secondary);
-  /* Tab con nhỏ hơn và bo tròn hẳn: nhìn là biết cấp dưới của hàng nhóm. */
-  padding: 0.3125rem 0.8125rem;
-  border-radius: 999px;
-  cursor: pointer;
-  font-family: var(--font-body);
-  font-size: 0.8125rem;
-  font-weight: 600;
-  transition:
-    color var(--transition),
-    background var(--transition),
-    border-color var(--transition);
-  white-space: nowrap;
-}
-
-.tab-btn__icon {
-  font-size: 0.9375rem;
-  line-height: 1;
-}
-
-/* Nhãn rút gọn chỉ dùng trên điện thoại. */
-.tab-btn__short {
-  display: none;
-}
-
-.tab-btn:hover {
-  color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.06);
-  border-color: var(--bg-border);
-}
-
-.tab-btn:focus-visible {
-  outline: none;
-  box-shadow: var(--focus-ring);
-}
-
-.tab-btn--active,
-.tab-btn--active:hover {
-  color: var(--text-primary);
-  background: rgba(167, 139, 250, 0.16);
-  border-color: rgba(167, 139, 250, 0.4);
-}
-
-/* Từ tablet trở lên: nhóm đông nhất cũng chỉ 6 tab, luôn vừa một hàng — tắt
-   cuộn ngang, mờ mép và mũi tên. Trừ màn hình thấp: rơi về nhánh cuộn mặc định. */
-@media (min-width: 48.0625rem) and (min-height: 34.0625rem) {
-  .tab-nav__inner {
-    flex-wrap: wrap;
-    justify-content: center;
-    overflow-x: visible;
-    row-gap: 0.25rem;
-    padding: 0.4375rem 0;
-  }
-
-  .tab-nav__wrap::before,
-  .tab-nav__wrap::after {
-    content: none;
-  }
-
-  .tab-nav__arrow {
-    display: none !important;
-  }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.3); }
+  50% { box-shadow: 0 0 0 0.25rem rgba(52, 211, 153, 0); }
 }
 
 .main-content {
@@ -1028,8 +772,8 @@ body {
    dùng gần hết màn hình, nếu không nội dung bị bó vào ~60% giữa trang. */
   :root {
     --container: 100%;
-    /* Khai báo ở đây thay vì đặt cứng `top` cho .tab-nav — một nguồn sự thật,
-     header cao bao nhiêu thì thanh tab dính đúng dưới đó. */
+    --text-secondary: #bdc3d2;
+    --text-muted: #a6adbf;
     --header-h: 3.0469rem;
   }
 
@@ -1062,11 +806,6 @@ body {
     padding: 0 0.9375rem;
   }
 
-  .header__inner {
-    height: 3.0469rem;
-    padding: 0;
-  }
-
   .header__title {
     font-size: 1.1719rem;
   }
@@ -1077,138 +816,6 @@ body {
 
   .header__flag {
     font-size: 1.3125rem;
-  }
-
-  .header__badge {
-    font-size: 0.6797rem;
-    padding: 0.1875rem 0.4688rem;
-  }
-
-  .tab-nav {
-    padding: 0 0.5859rem;
-  }
-
-  /* Hàng nhóm chuyển xuống thanh đáy → thanh trên chỉ còn hàng tab con. */
-  .gnav--top {
-    display: none;
-  }
-
-  .tab-nav__wrap {
-    border-top: 0;
-  }
-
-  /* Nhóm một tab (Hôm nay, Tiến độ): thanh trên không còn gì để hiện. Vẫn giữ
-     phần tử với chiều cao 0 vì thanh tiến trình tải tab vẽ bằng ::after của nó. */
-  .tab-nav--solo {
-    padding: 0;
-    border-bottom: 0;
-    background: none;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-  }
-
-  .tab-nav__inner {
-    gap: 0.3125rem;
-    padding: 0.4375rem 0;
-  }
-
-  .tab-btn {
-    gap: 0.3125rem;
-    padding: 0.375rem 0.75rem;
-  }
-
-  .tab-btn__label {
-    display: none;
-  }
-
-  .tab-btn__short {
-    display: inline;
-  }
-
-  /* Thanh nhóm dính đáy: ngón cái với tới, luôn thấy mình đang ở khu nào. */
-  .bnav {
-    display: block;
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: var(--z-nav);
-    background: rgba(10, 11, 15, 0.94);
-    backdrop-filter: blur(1.25rem);
-    -webkit-backdrop-filter: blur(1.25rem);
-    border-top: 0.0625rem solid var(--bg-border);
-    padding-bottom: env(safe-area-inset-bottom, 0);
-    transition: transform 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
-  }
-
-  .bnav.is-hidden {
-    transform: translateY(100%);
-  }
-
-  .gnav--bottom {
-    max-width: none;
-    gap: 0;
-    padding: 0;
-  }
-
-  .gnav--bottom .gnav__btn {
-    position: relative;
-    flex: 1 1 0;
-    min-width: 0;
-    flex-direction: column;
-    justify-content: center;
-    gap: 0.1875rem;
-    min-height: 3.5rem;
-    padding: 0.375rem 0.25rem;
-    border: 0;
-    border-radius: 0;
-    font-size: 0.6875rem;
-    color: var(--text-secondary);
-  }
-
-  .gnav--bottom .gnav__icon {
-    font-size: 1.25rem;
-    filter: grayscale(0.6);
-    opacity: 0.75;
-    transition:
-      filter var(--transition),
-      opacity var(--transition),
-      transform var(--transition);
-  }
-
-  .gnav--bottom .gnav__btn:hover {
-    background: none;
-    color: var(--text-secondary);
-  }
-
-  .gnav--bottom .gnav__btn--on,
-  .gnav--bottom .gnav__btn--on:hover {
-    background: none;
-    box-shadow: none;
-    color: var(--text-primary);
-  }
-
-  .gnav--bottom .gnav__btn--on .gnav__icon {
-    filter: none;
-    opacity: 1;
-    transform: translateY(-0.0625rem) scale(1.08);
-  }
-
-  /* Vạch sáng trên mục đang chọn. */
-  .gnav--bottom .gnav__btn--on::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 28%;
-    right: 28%;
-    height: 0.1875rem;
-    border-radius: 0 0 999px 999px;
-    background: var(--gradient-primary);
-  }
-
-  /* Chừa chỗ cho thanh đáy để footer không bị che. */
-  .app {
-    padding-bottom: calc(3.5rem + env(safe-area-inset-bottom, 0px));
   }
 
   .main-content {
@@ -1389,20 +996,6 @@ body {
   }
 }
 
-/* Máy rất hẹp: chỉ ẩn badge & siết nhẹ tab — KHÔNG thu nhỏ chữ đọc */
-@media (max-width: 360px) {
-  .header__badge {
-    display: none;
-  }
-
-  .tab-btn {
-    padding: 0.375rem 0.625rem;
-  }
-}
-
-/* Màn hình thấp (cửa sổ bị kéo dẹt, laptop 768p chia đôi màn): header + thanh
-   tab đang ăn mất ~27% chiều cao. Nén chúng lại để nội dung còn chỗ thở.
-   Đặt TRƯỚC khối (pointer: coarse) để thiết bị cảm ứng vẫn giữ vùng chạm 44px. */
 @media (max-height: 34rem) {
   :root {
     --header-h: 2.75rem;
@@ -1418,37 +1011,6 @@ body {
 
   .header__flag {
     font-size: 1.25rem;
-  }
-
-  .header__badge {
-    display: none;
-  }
-
-  .tab-nav__inner {
-    padding: 0.25rem 0;
-    row-gap: 0.25rem;
-  }
-
-  .gnav {
-    padding: 0.25rem 0;
-  }
-
-  .gnav__btn {
-    padding: 0.3125rem 0.75rem;
-    font-size: 0.8125rem;
-  }
-
-  .tab-btn {
-    flex-direction: row;
-    gap: 0.3125rem;
-    min-width: 0;
-    min-height: 2.125rem;
-    padding: 0.3125rem 0.625rem;
-  }
-
-  .tab-btn__short,
-  .tab-btn__label {
-    font-size: 0.75rem;
   }
 
   .main-content {
@@ -1478,7 +1040,6 @@ body {
 
   /* Tăng vùng chạm cho buttons */
 
-  .tab-btn,
   .filter-btn,
   .choice-btn,
   .flashcard-actions button {
@@ -1580,11 +1141,6 @@ body {
   .header {
     padding-left: max(1rem, env(safe-area-inset-left));
     padding-right: max(1rem, env(safe-area-inset-right));
-  }
-
-  .tab-nav {
-    padding-left: max(0.75rem, env(safe-area-inset-left));
-    padding-right: max(0.75rem, env(safe-area-inset-right));
   }
 
   .main-content {

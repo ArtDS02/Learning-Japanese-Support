@@ -96,6 +96,7 @@ export function loadExam(examId) {
   const s = all[examId];
   return {
     answers: s?.answers || {},
+    unsure: s?.unsure || {},
     mode: s?.mode || "practice",
     startedAt: s?.startedAt || null,
     submitted: !!s?.submitted,
@@ -134,6 +135,14 @@ export function answerQuestion(examId, qid, choice, { rate = true } = {}) {
   return ok;
 }
 
+export function toggleUnsureQuestion(examId, qid) {
+  const state = loadExam(examId);
+  const unsure = { ...state.unsure };
+  if (unsure[qid]) delete unsure[qid];
+  else unsure[qid] = true;
+  return writeExam(examId, { unsure });
+}
+
 /** Số giây đã trôi qua kể từ lúc bắt đầu thi (theo đồng hồ thật, không dừng). */
 export function examElapsed(state, now = Date.now()) {
   if (!state?.startedAt) return state?.elapsed || 0;
@@ -148,6 +157,7 @@ export function startExam(examId, mode = "test") {
   const all = loadAll();
   all[examId] = {
     answers: {},
+    unsure: {},
     mode,
     startedAt: Date.now(),
     submitted: false,
@@ -178,20 +188,27 @@ export function resetExam(examId) {
 export function resetSection(examId, qids) {
   const state = loadExam(examId);
   const answers = { ...state.answers };
-  qids.forEach((id) => delete answers[id]);
-  return writeExam(examId, { answers, submitted: false });
+  const unsure = { ...state.unsure };
+  for (const id of qids) {
+    delete answers[id];
+    delete unsure[id];
+  }
+  return writeExam(examId, { answers, unsure, submitted: false });
 }
 
-/** Đề nào đang làm dở (có đáp án nhưng chưa nộp/chưa xong). */
+/** Đề luyện chưa xong hoặc đề thi thử chưa nộp. */
 export function inProgressExams() {
   const all = loadAll();
   return examSets
     .map((exam) => {
       const s = all[exam.id];
-      if (!s) return null;
+      if (!s || s.submitted) return null;
       const answered = Object.keys(s.answers || {}).length;
       const total = exam.sections.reduce((a, sec) => a + getQuestionIds(sec).length, 0);
-      if (!answered || answered >= total) return null;
+      const inProgress = s.mode === "test"
+        ? s.startedAt || s.elapsed || answered
+        : answered < total && (answered || Object.keys(s.unsure || {}).length);
+      if (!inProgress) return null;
       return { examId: exam.id, title: exam.title, answered, total, mode: s.mode };
     })
     .filter(Boolean);

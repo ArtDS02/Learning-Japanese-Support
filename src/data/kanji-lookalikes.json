@@ -1,0 +1,378 @@
+{
+  "meta": {
+    "description": "Nhóm kanji trông giống nhau và cách phân biệt. Nghĩa, âm Hán Việt và ví dụ lấy từ kanji.json."
+  },
+  "groups": [
+    {
+      "id": "k18-k52-k8",
+      "chars": "人入八",
+      "tip": "Nhìn xem nét nào dài hơn và hai nét có chạm nhau không.",
+      "notes": {
+        "人": "Nét trái dài, nét phải ngắn tựa vào giữa nét trái — như người đứng.",
+        "入": "Ngược với 人: nét phải dài, nét trái ngắn tựa vào — như mũi tên chui vào.",
+        "八": "Hai nét tách rời, không chạm nhau — như hai bên chia ra."
+      }
+    },
+    {
+      "id": "kn16-kx72ac-kx592a-kn9",
+      "chars": "大犬太天",
+      "tip": "Cùng gốc 大 (người dang tay). Chỉ cần nhìn chỗ có thêm nét.",
+      "notes": {
+        "大": "Người dang rộng hai tay — to, lớn.",
+        "犬": "大 thêm một chấm ở góc TRÊN bên phải — tai con chó.",
+        "太": "大 thêm một chấm ở DƯỚI, giữa hai chân — béo, to dày.",
+        "天": "大 thêm một nét ngang trên đầu — bầu trời trên đầu người."
+      }
+    },
+    {
+      "id": "k15-k56-k11-k77-kx81ea",
+      "chars": "日白百目自",
+      "tip": "Đếm nét ngang bên trong ô và xem có nét phẩy trên đầu không.",
+      "notes": {
+        "日": "Ô vuông có MỘT nét ngang ở giữa — mặt trời.",
+        "白": "日 thêm nét phẩy nhỏ trên đầu — tia sáng trắng.",
+        "百": "一 đặt trên 白 — một trăm.",
+        "目": "Ô dài có HAI nét ngang bên trong — con mắt dựng đứng.",
+        "自": "目 thêm nét phẩy nhỏ trên đầu (như 日 → 白) — chỉ vào mũi mình: tự mình."
+      }
+    },
+    {
+      "id": "k26-kn14-k54-kx4f53",
+      "chars": "木本休体",
+      "tip": "本 là 木 có thêm vạch đánh dấu gốc; thêm 亻 bên trái thành 休 và 体.",
+      "notes": {
+        "木": "Cái cây: ngang, sổ, hai nét xòe ra như rễ.",
+        "本": "木 thêm vạch ngang ngắn ở gốc — gốc rễ, cuốn sách.",
+        "休": "亻 (người) + 木 (cây): người tựa gốc cây nghỉ.",
+        "体": "亻 (người) + 本 (gốc): gốc của con người là cơ thể. Khác 休 đúng một vạch ngang ngắn."
+      }
+    },
+    {
+      "id": "k30-kx5de5-kn20",
+      "chars": "土工上",
+      "tip": "Xem nét sổ có xuyên qua nét ngang trên không, và nét ngang nào dài.",
+      "notes": {
+        "土": "Nét sổ xuyên qua nét ngang trên (ngắn) và đứng trên nét ngang dưới (dài) — mầm cây trên mặt đất.",
+        "工": "Nét sổ nằm GIỮA hai nét ngang, không xuyên qua — cái thước thợ.",
+        "上": "Nét ngang ngắn chỉ chìa sang PHẢI từ nét sổ, ngang dài ở dưới — chỉ lên trên."
+      }
+    },
+    {
+      "id": "k12-kn2-kx725b",
+      "chars": "千午牛",
+      "tip": "Đếm nét ngang và xem nét sổ có trồi lên trên không.",
+      "notes": {
+        "千": "Phẩy trên đầu + MỘT nét ngang + sổ — một nghìn.",
+        "午": "Phẩy + HAI nét ngang + sổ không trồi lên trên — giờ Ngọ, buổi trưa.",
+        "牛": "Giống 午 nhưng nét sổ trồi lên quá nét ngang trên — cái sừng con bò."
+      }
+    },
+    {
+      "id": "kn27-kn28-kx6709-k74",
+      "chars": "右左有友",
+      "tip": "Phần trên giống hệt nhau (ナ). Chỉ cần nhìn phần dưới.",
+      "notes": {
+        "右": "ナ + 口 (miệng): tay phải đưa thức ăn lên miệng. Viết nét phẩy trước.",
+        "左": "ナ + 工 (thước thợ): tay trái giữ thước. Viết nét ngang trước.",
+        "有": "ナ + 月 (thịt): tay cầm miếng thịt — có, sở hữu.",
+        "友": "ナ + 又 (bàn tay): hai bàn tay nắm lấy nhau — bạn bè."
+      }
+    },
+    {
+      "id": "kx5f85-kx6301-k16-kx7279",
+      "chars": "待持時特",
+      "tip": "Phần bên phải cùng là 寺. Nhìn bộ bên trái để đoán nghĩa.",
+      "notes": {
+        "待": "彳 (bước đi) + 寺: đi tới rồi đứng đợi — chờ.",
+        "持": "扌 (tay) + 寺: cầm trong tay — cầm, có.",
+        "時": "日 (mặt trời) + 寺: đo bóng mặt trời — thời gian, giờ.",
+        "特": "牛 (con bò) + 寺: con bò đặc biệt để tế lễ — đặc biệt."
+      }
+    },
+    {
+      "id": "kx4e3b-kx4f4f-kx6ce8-kx4ed5",
+      "chars": "主住注仕",
+      "tip": "住 và 注 cùng có 主; 仕 có 士 (không có chấm trên đầu).",
+      "notes": {
+        "主": "Chấm trên đầu + 王 — ngọn đèn ở giữa nhà: chủ.",
+        "住": "亻 (người) + 主: người ở lại một chỗ — sống, cư trú.",
+        "注": "氵 (nước) + 主: rót nước vào — rót, chú ý.",
+        "仕": "亻 (người) + 士 (không có chấm, nét ngang dưới ngắn hơn trên): người làm việc — phục vụ."
+      }
+    },
+    {
+      "id": "kx6c60-kx5730",
+      "chars": "池地",
+      "tip": "Phần phải cùng là 也. Bộ trái quyết định nghĩa.",
+      "notes": {
+        "池": "氵 (nước) + 也: chỗ có nước — cái ao.",
+        "地": "土 (đất) + 也: mặt đất — đất, địa điểm."
+      }
+    },
+    {
+      "id": "kx9580-k69-k34-kx958b-kx554f",
+      "chars": "門間聞開問",
+      "tip": "Cùng có 門 (cổng). Nhìn thứ nằm bên trong cổng.",
+      "notes": {
+        "門": "Hai cánh cổng — cổng, cửa.",
+        "間": "日 trong cổng: ánh nắng lọt qua khe — khoảng, giữa.",
+        "聞": "耳 (tai) trong cổng: áp tai vào cửa — nghe.",
+        "開": "开 (hai tay đẩy then cửa) trong cổng — mở.",
+        "問": "口 (miệng) trong cổng: đứng ngoài cửa hỏi — hỏi."
+      }
+    },
+    {
+      "id": "k21-kx5b57-k38",
+      "chars": "子字学",
+      "tip": "Cùng có 子 ở dưới. Nhìn phần mái phía trên.",
+      "notes": {
+        "子": "Đứa trẻ quấn tã — con, trẻ.",
+        "字": "宀 (mái nhà, có chấm trên đầu) + 子: trẻ trong nhà học chữ — chữ.",
+        "学": "Ba nét ngắn + 冖 (mái không có chấm) + 子 — học."
+      }
+    },
+    {
+      "id": "k35-k40-k45-kx8a08-kx8a66-kx8aac",
+      "chars": "話語読計試説",
+      "tip": "Bên trái cùng là 言 (lời nói). Phân biệt bằng phần bên phải.",
+      "notes": {
+        "話": "言 + 舌 (cái lưỡi): nói chuyện.",
+        "語": "言 + 吾 (五 trên 口): ngôn ngữ.",
+        "読": "言 + 売 (bán): đọc.",
+        "計": "言 + 十: đếm, tính toán.",
+        "試": "言 + 式: thử, kỳ thi.",
+        "説": "言 + 兑: giải thích."
+      }
+    },
+    {
+      "id": "kx5915-kn7-kx591a-kn26",
+      "chars": "夕名多外",
+      "tip": "Đều bắt đầu từ 夕 (trăng khuyết lúc chiều tối).",
+      "notes": {
+        "夕": "Mặt trăng khuyết — buổi chiều tối.",
+        "名": "夕 + 口: trời tối không thấy mặt nên phải gọi tên — tên.",
+        "多": "Hai chữ 夕 chồng lên nhau — nhiều.",
+        "外": "夕 + 卜 (vạch bói): bói buổi tối thì làm ngoài trời — bên ngoài."
+      }
+    },
+    {
+      "id": "kn17-kx5c11",
+      "chars": "小少",
+      "tip": "少 là 小 có thêm nét phẩy dài phía dưới.",
+      "notes": {
+        "小": "Nét sổ có móc ở giữa + hai chấm hai bên — nhỏ.",
+        "少": "小 thêm nét phẩy dài kéo xuống bên trái — ít."
+      }
+    },
+    {
+      "id": "k65-k55-kx5408",
+      "chars": "今会合",
+      "tip": "Cùng có mái 人 ở trên. Nhìn phần dưới mái.",
+      "notes": {
+        "今": "Mái + một ngang + nét gập (㇇) — bây giờ.",
+        "会": "Mái + 云 (hai ngang và ム) — gặp gỡ, hội.",
+        "合": "Mái + một ngang + 口 — hợp, khớp."
+      }
+    },
+    {
+      "id": "kn1-kx65b9",
+      "chars": "万方",
+      "tip": "方 có chấm trên đầu, 万 thì không.",
+      "notes": {
+        "万": "Một ngang + nét gập có móc + nét phẩy — vạn, mười nghìn.",
+        "方": "Chấm trên đầu + nét ngang + phần dưới giống 万 — phương hướng, cách."
+      }
+    },
+    {
+      "id": "kn12-k9",
+      "chars": "力九",
+      "tip": "Xem nét móc cuối quay về đâu.",
+      "notes": {
+        "力": "Nét gập kéo thẳng xuống, móc vào trong ở dưới; nét phẩy cắt qua — sức lực.",
+        "九": "Nét cuối cong ra bên PHẢI rồi móc lên — số chín."
+      }
+    },
+    {
+      "id": "kn22-k61",
+      "chars": "東車",
+      "tip": "Giữa đều giống 田 có nét sổ xuyên qua. Nhìn phần chân.",
+      "notes": {
+        "東": "Có hai nét xòe như chân của 木 — mặt trời mọc sau cái cây: phía Đông.",
+        "車": "Không có nét xòe, chỉ có ngang dài ở dưới — cái xe nhìn từ trên xuống."
+      }
+    },
+    {
+      "id": "k23-k70",
+      "chars": "母毎",
+      "tip": "毎 là 母 có thêm 𠂉 (phẩy + ngang) trên đầu.",
+      "notes": {
+        "母": "Hai chấm bên trong — người mẹ.",
+        "毎": "𠂉 + 母 — mỗi, hằng."
+      }
+    },
+    {
+      "id": "kx4eac-k80",
+      "chars": "京高",
+      "tip": "Cùng có 亠 + 口 ở trên. Nhìn phần dưới.",
+      "notes": {
+        "京": "亠 + 口 + 小 — kinh đô.",
+        "高": "亠 + 口 + 冂 + 口 — cao (ngôi lầu nhiều tầng)."
+      }
+    },
+    {
+      "id": "kx59c9-kx59b9-kx59cb-kx597d",
+      "chars": "姉妹始好",
+      "tip": "Cùng bộ 女. Nhìn phần bên phải.",
+      "notes": {
+        "姉": "女 + 市 (chợ, có chấm trên đầu) — chị gái.",
+        "妹": "女 + 未 (nét ngang trên NGẮN hơn nét dưới) — em gái.",
+        "始": "女 + 台 (ム trên 口) — bắt đầu.",
+        "好": "女 + 子: mẹ ôm con — thích, yêu."
+      }
+    },
+    {
+      "id": "kx79cb-kx79c1",
+      "chars": "秋私",
+      "tip": "Cùng bộ 禾 (cây lúa) bên trái.",
+      "notes": {
+        "秋": "禾 + 火 (lửa): lúa chín vàng như lửa — mùa thu.",
+        "私": "禾 + ム: phần lúa của riêng mình — tôi, riêng tư."
+      }
+    },
+    {
+      "id": "kx8005-kx6691-kx90fd",
+      "chars": "者暑都",
+      "tip": "Cùng có 者.",
+      "notes": {
+        "者": "Người (giả) — người làm việc gì đó.",
+        "暑": "日 (mặt trời) trên 者 — nóng (thời tiết).",
+        "都": "者 + 阝 bên phải — thủ đô, đô thị."
+      }
+    },
+    {
+      "id": "kx65b0-kx89aa",
+      "chars": "新親",
+      "tip": "Bên trái giống nhau (立 + 木). Nhìn bên phải.",
+      "notes": {
+        "新": "立 + 木 + 斤 (cái rìu): rìu chặt cây mới — mới.",
+        "親": "立 + 木 + 見 (nhìn): đứng trên cây trông con — cha mẹ, thân thiết."
+      }
+    },
+    {
+      "id": "kx54e1-k47-kx8cb8-kx8cea",
+      "chars": "員買貸質",
+      "tip": "Cùng có 貝 (vỏ sò, ngày xưa là tiền) ở dưới.",
+      "notes": {
+        "員": "口 + 貝 — nhân viên, thành viên.",
+        "買": "罒 (cái lưới) + 貝: lấy lưới vớt tiền hàng — mua.",
+        "貸": "代 (thay thế) + 貝: đưa tiền cho người khác dùng thay — cho mượn.",
+        "質": "Hai chữ 斤 + 貝 — chất lượng, hỏi."
+      }
+    },
+    {
+      "id": "kx6b62-kx6b63-kx6b69",
+      "chars": "止正歩",
+      "tip": "Đều có 止 (bàn chân dừng lại).",
+      "notes": {
+        "止": "Bàn chân — dừng lại.",
+        "正": "一 + 止: dừng đúng ở vạch — đúng, chính.",
+        "歩": "止 ở trên + phần dưới như 少 — bước đi bộ."
+      }
+    },
+    {
+      "id": "k26-kx6797-kx68ee",
+      "chars": "木林森",
+      "tip": "Một cây, hai cây, ba cây.",
+      "notes": {
+        "木": "Một cây — cây, gỗ.",
+        "林": "Hai cây — rừng thưa.",
+        "森": "Ba cây — rừng rậm."
+      }
+    },
+    {
+      "id": "kx8336-kx83dc-kn11-kx85ac",
+      "chars": "茶菜花薬",
+      "tip": "Cùng bộ 艹 (cỏ) trên đầu. Nhìn phần dưới.",
+      "notes": {
+        "茶": "艹 + mái 人 + phần dưới giống 木 — trà.",
+        "菜": "艹 + 采 (tay hái trên cây) — rau.",
+        "花": "艹 + 化 (biến đổi) — hoa.",
+        "薬": "艹 + 楽 (vui): cỏ làm người khỏe vui — thuốc."
+      }
+    },
+    {
+      "id": "kx4f7f-kx4fbf",
+      "chars": "使便",
+      "tip": "Cùng bộ 亻. Phần phải rất giống nhau: 吏 và 更.",
+      "notes": {
+        "使": "亻 + 吏 (ở giữa là 口, chỉ một ô) — sử dụng.",
+        "便": "亻 + 更 (ở giữa là 日, ô có vạch ngang) — tiện lợi."
+      }
+    },
+    {
+      "id": "kx982d-kx984c-kx9854",
+      "chars": "頭題顔",
+      "tip": "Cùng có 頁 (cái đầu) bên phải. Nhìn bên trái.",
+      "notes": {
+        "頭": "豆 + 頁 — cái đầu.",
+        "題": "是 + 頁 — đề mục, chủ đề.",
+        "顔": "彦 + 頁 — khuôn mặt."
+      }
+    },
+    {
+      "id": "kx52d5-kx50cd",
+      "chars": "動働",
+      "tip": "働 là 動 có thêm 亻 (người).",
+      "notes": {
+        "動": "重 (nặng) + 力 (sức): dùng sức đẩy vật nặng — chuyển động.",
+        "働": "亻 + 動: người chuyển động — làm việc (chữ do Nhật tạo)."
+      }
+    },
+    {
+      "id": "k4-kn23",
+      "chars": "四西",
+      "tip": "Xem có nét ngang trên đầu không.",
+      "notes": {
+        "四": "Ô vuông, bên trong là hai nét cong như chân — số bốn.",
+        "西": "Có thêm nét ngang trên đầu, hai nét bên trong nối từ nét ngang đó xuống — phía Tây."
+      }
+    },
+    {
+      "id": "kx9b5a-kx9ce5",
+      "chars": "魚鳥",
+      "tip": "Cùng có bốn chấm (灬) ở dưới.",
+      "notes": {
+        "魚": "Đầu nhọn ⺈ + 田 ở giữa + 灬 — con cá.",
+        "鳥": "Phần trên như 白, có nét móc dài vòng xuống + 灬 — con chim."
+      }
+    },
+    {
+      "id": "kx9662-kx90fd",
+      "chars": "院都",
+      "tip": "Bộ 阝 bên TRÁI là \"đồi\" (phụ), bên PHẢI là \"thành\" (ấp).",
+      "notes": {
+        "院": "阝 bên trái + 完 — viện (bệnh viện, học viện).",
+        "都": "者 + 阝 bên phải — đô thị, thủ đô."
+      }
+    },
+    {
+      "id": "kx5144-k33-kn13",
+      "chars": "兄見元",
+      "tip": "Cùng có 儿 (hai chân người) ở dưới. Nhìn phần trên.",
+      "notes": {
+        "兄": "口 + 儿: người lớn hay nói — anh trai.",
+        "見": "目 + 儿: con mắt có chân — nhìn.",
+        "元": "二 + 儿 — gốc, nguyên."
+      }
+    },
+    {
+      "id": "k59-k60",
+      "chars": "雨電",
+      "tip": "電 là 雨 ở trên + 申 (tia chớp) ở dưới.",
+      "notes": {
+        "雨": "Mưa rơi từ đám mây — mưa.",
+        "電": "雨 + phần dưới giống 申 nhưng nét sổ cong móc sang phải (tia chớp) — điện."
+      }
+    }
+  ]
+}

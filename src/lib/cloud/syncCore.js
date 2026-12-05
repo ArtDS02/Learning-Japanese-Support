@@ -28,6 +28,7 @@ const MEANINGFUL_KEYS = [
   "custom_cards_v1",
   "vocab_marked_ids",
   "kanji_marked",
+  "kanji_word_marked",
   "minna1_v1",
   "studyplan_checks_v1",
 ];

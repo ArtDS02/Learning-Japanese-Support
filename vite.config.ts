@@ -13,6 +13,7 @@ const DATA_FILES = [
   'kana',
   'kanji',
   'kanji-strokes',
+  'kanji-words',
   'vocabulary',
   'grammar',
   'numbers',

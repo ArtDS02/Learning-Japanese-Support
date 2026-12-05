@@ -27,6 +27,13 @@
   .kn-cell__tools {
     opacity: 0.7;
   }
+
+  /* Vùng chạm mở rộng vào trong ô để không lấn sang lề điều hướng. */
+  .kn-cell__tools .spk--sm::after {
+    left: auto;
+    right: -0.1875rem;
+    transform: translateY(-50%);
+  }
 }
 
 .kana-cell.kn-learning::after,

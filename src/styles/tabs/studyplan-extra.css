@@ -176,3 +176,21 @@
   text-decoration: line-through;
   text-decoration-color: var(--text-muted);
 }
+
+@media (max-width: 420px) {
+  .schedule-item {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    row-gap: 0.25rem;
+  }
+
+  .schedule-item__body,
+  .schedule-item .spx-check {
+    grid-column: 2;
+  }
+
+  .schedule-item .spx-check {
+    justify-self: start;
+    min-height: 44px;
+  }
+}

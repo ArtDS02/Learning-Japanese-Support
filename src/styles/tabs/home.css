@@ -26,9 +26,9 @@
 }
 
 .hm-hero__label {
+  margin: 0 0 0.25rem;
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.12em;
+  font-size: 0.8125rem;
   color: var(--accent-orange);
 }
 
@@ -97,11 +97,27 @@
   filter: none;
 }
 
+.hm-options {
+  margin-top: 0.75rem;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.hm-options summary {
+  width: fit-content;
+  padding: 0.375rem 0;
+  cursor: pointer;
+}
+
+.hm-options summary:hover {
+  color: var(--text-primary);
+}
+
 .hm-breakdown {
   display: flex;
   gap: 0.375rem;
   flex-wrap: wrap;
-  margin-top: 1rem;
+  margin-top: 0.375rem;
 }
 
 .hm-chip {
@@ -110,7 +126,7 @@
   gap: 0.375rem;
   background: var(--bg-card);
   border: 0.0625rem solid var(--bg-border);
-  border-left: 0.1875rem solid var(--c);
+  border-left: 0.1875rem solid var(--c, var(--bg-border));
   border-radius: var(--radius-sm);
   color: var(--text-secondary);
   font-family: inherit;
@@ -123,12 +139,6 @@
 .hm-chip:hover {
   background: var(--bg-card-hover);
   color: var(--text-primary);
-}
-
-.hm-chip__n {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  color: var(--c);
 }
 
 /* ── Vòng mục tiêu ngày ── */
@@ -257,6 +267,7 @@
   border: 0.0625rem solid var(--bg-border);
   border-radius: var(--radius-lg);
   padding: 1.125rem;
+  scroll-margin-top: 6rem;
 }
 
 .hm-settings__head {
@@ -372,155 +383,6 @@
 
 .hm-card__btn:hover {
   background: rgba(255, 255, 255, 0.14);
-}
-
-/* ── Panel chung ── */
-
-.hm-panel {
-  background: var(--bg-card);
-  border: 0.0625rem solid var(--bg-border);
-  border-radius: var(--radius-lg);
-  padding: 1.125rem 1.25rem;
-}
-
-.hm-panel__head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.75rem;
-  flex-wrap: wrap;
-  margin-bottom: 0.875rem;
-}
-
-.hm-panel__head h3 {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
-}
-
-.hm-panel__meta {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  color: var(--text-muted);
-}
-
-.hm-panel__note {
-  font-size: 0.6875rem;
-  color: var(--text-muted);
-  margin-top: 0.625rem;
-  line-height: 1.5;
-}
-
-/* ── Dự báo & hoạt động ── */
-
-.hm-forecast,
-.hm-week {
-  display: flex;
-  align-items: flex-end;
-  gap: 0.375rem;
-  height: 6.25rem;
-}
-
-.hm-fc,
-.hm-day {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  height: 100%;
-}
-
-.hm-fc__barwrap,
-.hm-day__barwrap {
-  flex: 1;
-  width: 100%;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-}
-
-.hm-fc__bar,
-.hm-day__bar {
-  width: 100%;
-  max-width: 2.25rem;
-  background: var(--accent-cyan);
-  border-radius: 0.25rem 0.25rem 0 0;
-  transition: height 0.4s ease;
-}
-
-.hm-fc__bar.is-today,
-.hm-day__bar.is-today {
-  background: var(--accent-orange);
-}
-
-.hm-day__bar.is-empty {
-  background: rgba(255, 255, 255, 0.08);
-}
-
-.hm-fc__n {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  color: var(--text-secondary);
-  margin-top: 0.25rem;
-}
-
-.hm-fc__d,
-.hm-day__d {
-  font-family: var(--font-mono);
-  font-size: 0.625rem;
-  color: var(--text-muted);
-}
-
-/* ── Tổng quan deck ── */
-
-.hm-decks {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
-  gap: 0.5rem;
-}
-
-.hm-deck {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  text-align: left;
-  background: var(--bg-surface);
-  border: 0.0625rem solid var(--bg-border);
-  border-left: 0.1875rem solid var(--c);
-  border-radius: var(--radius-sm);
-  padding: 0.5rem 0.75rem;
-  font-family: inherit;
-  cursor: pointer;
-  transition: background var(--transition);
-  width: max-content;
-}
-
-.hm-deck:hover {
-  background: var(--bg-card-hover);
-}
-
-.hm-deck__icon {
-  font-size: 1rem;
-}
-
-.hm-deck__name {
-  flex: 1;
-  font-size: 0.8125rem;
-  color: var(--text-primary);
-}
-
-.hm-deck__nums {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  color: var(--text-muted);
-  white-space: nowrap;
-}
-
-.hm-deck__nums em {
-  font-style: normal;
-  color: var(--accent-cyan);
 }
 
 @media (max-width: 768px) {

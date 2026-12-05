@@ -42,15 +42,27 @@ const STATUS_META = {
   mastered: { label: "✅", title: "Đã thuộc", color: "#34d399" },
 };
 
-export default function VocabularyTab({ initialSearch }) {
+function makeStudy(words, label, { reverse = false, random = false } = {}) {
+  return {
+    label,
+    reverse,
+    words: random ? shuffle(words) : orderForStudy(words, "vocab", (w) => w.id),
+  };
+}
+
+export default function VocabularyTab({ initialSearch, initialLessonId }) {
   const [activeCategory, setActiveCategory] = useState("all");
   const [search, setSearch] = useState(initialSearch || "");
   const [expandedCard, setExpandedCard] = useState(null);
   const [markedIds, setMarkedIds] = useState(() => loadMarked());
   const [hideMeanings, setHideMeanings] = useState(false);
-  const [view, setView] = useState("cards"); // cards | lessons
+  const [view, setView] = useState(initialLessonId ? "lessons" : "cards"); // cards | lessons
   const [minnaLesson, setMinnaLesson] = useState(null); // null | 1..25
-  const [study, setStudy] = useState(null); // { words, label, reverse }
+  const [study, setStudy] = useState(() => {
+    if (!initialLessonId) return null;
+    const lesson = lessons().find((item) => item.id === initialLessonId);
+    return lesson ? makeStudy(lesson.words, `Bài ${lesson.index} · ${lesson.categoryLabel}`) : null;
+  });
   const [showQuiz, setShowQuiz] = useState(false);
   const [showAdd, setShowAdd] = useState(false);
   // Vẽ lại khi SRS / thẻ tự tạo đổi — thống kê đầu tab luôn khớp sau phiên học.
@@ -143,11 +155,7 @@ export default function VocabularyTab({ initialSearch }) {
 
   const startStudy = (words, label, opts = {}) => {
     if (!words.length) return;
-    setStudy({
-      label,
-      reverse: !!opts.reverse,
-      words: opts.random ? shuffle(words) : orderForStudy(words, "vocab", (w) => w.id),
-    });
+    setStudy(makeStudy(words, label, opts));
   };
 
   const studyItems = useMemo(
